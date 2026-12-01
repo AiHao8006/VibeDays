@@ -71,7 +71,7 @@ export async function verifyReleaseArchive(archive, { root = scriptsRoot, platfo
   const directory = await fs.mkdtemp(path.join(parent, 'isolated-')), extracted = path.join(directory, 'package');
   try {
     if (platform === 'win32') {
-      execFileSync(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', "$ErrorActionPreference='Stop'; $taskOptions=$env:VIBEDAYS_ARCHIVE_TEST | ConvertFrom-Json; Expand-Archive -LiteralPath $taskOptions.archive -DestinationPath $taskOptions.destination -ErrorAction Stop"], { env: { ...process.env, VIBEDAYS_ARCHIVE_TEST: JSON.stringify({ archive: path.resolve(archive), destination: extracted }) }, windowsHide: true });
+      execFileSync(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', "$ErrorActionPreference='Stop'; Add-Type -AssemblyName System.IO.Compression.FileSystem; $taskOptions=$env:VIBEDAYS_ARCHIVE_TEST | ConvertFrom-Json; [IO.Compression.ZipFile]::ExtractToDirectory([string]$taskOptions.archive, [string]$taskOptions.destination)"], { env: { ...process.env, VIBEDAYS_ARCHIVE_TEST: JSON.stringify({ archive: path.resolve(archive), destination: extracted }) }, windowsHide: true });
     } else {
       await fs.mkdir(extracted);
       execFileSync('/usr/bin/tar', ['-xzf', path.resolve(archive), '-C', extracted]);

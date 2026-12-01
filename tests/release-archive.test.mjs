@@ -54,7 +54,7 @@ function zipEntries(bytes) {
 
 function extract(archive, destination, env = process.env) {
   if (process.platform === 'win32') {
-    execFileSync(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', "$ErrorActionPreference='Stop'; $taskOptions=$env:VIBEDAYS_ARCHIVE_TEST | ConvertFrom-Json; Expand-Archive -LiteralPath $taskOptions.archive -DestinationPath $taskOptions.destination -ErrorAction Stop"], { env: { ...env, VIBEDAYS_ARCHIVE_TEST: JSON.stringify({ archive, destination }) }, windowsHide: true });
+    execFileSync(windowsPowerShell(), ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', "$ErrorActionPreference='Stop'; Add-Type -AssemblyName System.IO.Compression.FileSystem; $taskOptions=$env:VIBEDAYS_ARCHIVE_TEST | ConvertFrom-Json; [IO.Compression.ZipFile]::ExtractToDirectory([string]$taskOptions.archive, [string]$taskOptions.destination)"], { env: { ...env, VIBEDAYS_ARCHIVE_TEST: JSON.stringify({ archive, destination }) }, windowsHide: true });
   } else execFileSync('/usr/bin/tar', ['-xzf', archive, '-C', destination]);
 }
 
