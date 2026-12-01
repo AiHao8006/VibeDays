@@ -8,6 +8,7 @@ import { scriptsRoot } from '../shared/paths.mjs';
 import { preparePublicRelease, assertDocumentClosure } from './release-prepare.mjs';
 import { packageDesktop } from './package-desktop.mjs';
 import { smokeDesktopPackage } from './smoke-desktop-package.mjs';
+import { createReleaseArchive } from './release-archive.mjs';
 
 const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const fail = message => Object.assign(new Error(message), { code: 'CI_PACKAGE_INVALID' });
@@ -75,8 +76,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const evidence = { candidate: identity?.candidate || null, version: identity?.version || null, platform, arch: process.arch, package_arch: arch, smoke: result.smoke };
   if (process.argv.includes('--archive')) {
     const archive = path.join(directory, name + '.tar.gz');
-    execFileSync(platform === 'win32' ? path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'tar.exe') : '/usr/bin/tar', ['-czf', archive, '-C', output, '.'], { stdio: 'inherit' });
-    if ((await fs.stat(archive)).size > RELEASE_ARCHIVE_LIMITS[platform]) throw fail('Compressed release package exceeds its platform storage bound.');
+    const archived = await createReleaseArchive({ source: output, destination: archive, maximumBytes: RELEASE_ARCHIVE_LIMITS[platform] });
+    evidence.archive_backend = archived.backend;
     evidence.archive_sha256 = sha(await fs.readFile(archive));
   }
   await fs.writeFile(path.join(directory, name + '.verification.json'), JSON.stringify(evidence, null, 2) + '\n');
