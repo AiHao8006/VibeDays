@@ -13,10 +13,11 @@ const identity = releaseIdentity(candidate, '0.1.0', 'example/VibeDays');
 const digest = bytes => 'sha256:' + crypto.createHash('sha256').update(bytes).digest('hex');
 function assets() {
   const files = new Map();
-  for (const label of ['windows-x64', 'macos-universal', 'linux-uploader']) files.set(`vibedays-v0.1.0-${label}.tar.gz`, Buffer.from('synthetic archive ' + label));
+  for (const name of ['windows-x64.zip', 'macos-universal.tar.gz', 'linux-uploader.tar.gz']) files.set(`vibedays-v0.1.0-${name}`, Buffer.from('synthetic archive ' + name));
   for (const [platform, arch] of [['win32', 'x64'], ['darwin', 'arm64'], ['darwin', 'x64'], ['linux', 'x64']]) {
     const label = platform === 'win32' ? 'windows-x64' : platform === 'darwin' ? 'macos-universal' : 'linux-uploader';
-    files.set(`verification-${platform}-${arch}.json`, Buffer.from(JSON.stringify({ candidate, version: '0.1.0', platform, arch, archive_sha256: digest(files.get(`vibedays-v0.1.0-${label}.tar.gz`)).slice(7), exact_downloaded_archive: platform === 'darwin' && arch === 'x64', smoke: { passed: true, model_calls: false, uploads: false } })));
+    const extension = platform === 'win32' ? 'zip' : 'tar.gz';
+    files.set(`verification-${platform}-${arch}.json`, Buffer.from(JSON.stringify({ candidate, version: '0.1.0', platform, arch, archive_sha256: digest(files.get(`vibedays-v0.1.0-${label}.${extension}`)).slice(7), exact_downloaded_archive: platform === 'darwin' && arch === 'x64', archive_verification: { extracted: true, manifest_hashes: true, verified_files: 1 }, smoke: { passed: true, model_calls: false, uploads: false } })));
   }
   return files;
 }
@@ -80,6 +81,8 @@ test('release requires all platform reports from the exact candidate and refuses
   const missing = assets(); missing.delete('verification-darwin-x64.json'); assert.throws(() => verifyAssetSet(missing, identity), /Missing/);
   const stale = assets(); stale.set('verification-linux-x64.json', Buffer.from(JSON.stringify({ candidate: previous, version: '0.1.0', platform: 'linux', arch: 'x64', smoke: { passed: true, model_calls: false, uploads: false } }))); assert.throws(() => verifyAssetSet(stale, identity), /does not belong/);
   const corrupt = assets(); corrupt.set('vibedays-v0.1.0-macos-universal.tar.gz', Buffer.from('different archive')); assert.throws(() => verifyAssetSet(corrupt, identity), /final archive bytes/);
+  const oldWindowsFormat = assets(); oldWindowsFormat.set('vibedays-v0.1.0-windows-x64.tar.gz', oldWindowsFormat.get('vibedays-v0.1.0-windows-x64.zip')); oldWindowsFormat.delete('vibedays-v0.1.0-windows-x64.zip'); assert.throws(() => verifyAssetSet(oldWindowsFormat, identity), /Missing/);
+  const directoryOnly = assets(); const report = JSON.parse(directoryOnly.get('verification-win32-x64.json')); delete report.archive_verification; directoryOnly.set('verification-win32-x64.json', Buffer.from(JSON.stringify(report))); assert.throws(() => verifyAssetSet(directoryOnly, identity), /extracted final archive/);
 });
 test('divergent stable history and version mismatch fail before release writes', async () => {
   const divergent = fakeGitHub({ divergent: true }); await assert.rejects(validateCandidate(divergent.api, identity, { readPackage }), /descend/);
