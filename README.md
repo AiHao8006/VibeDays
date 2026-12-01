@@ -75,6 +75,4 @@ Supported today: [Codex](agents/codex/README.md), [Cursor](agents/cursor/README.
 
 <sub>[Architecture](docs/ARCHITECTURE.md) · [Browser-free frontend checks](docs/FRONTEND_TESTING.md) · [Workspace and delivery guide](docs/WORKSPACE_HANDOFF.md)</sub>
 
-[Privacy](PRIVACY.md) · [MIT License](LICENSE)
-
-Code contributions: [AiHao8006 and Codex](CONTRIBUTORS.md). Software is [MIT licensed](LICENSE); companion artwork requires attribution and noncommercial use, with separate terms in [Third-party notices](THIRD_PARTY_NOTICES.md).
+[Privacy](PRIVACY.md) · [MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Contributors](CONTRIBUTORS.md)

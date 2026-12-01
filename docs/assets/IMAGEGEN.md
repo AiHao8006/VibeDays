@@ -6,4 +6,4 @@ The current README overview images are rendered by `scripts/render-readme-overvi
 
 The screenshot crop used in the current overview originated in an earlier composite containing ImageGen-created computer frames. Those frames are absent from the current images. The remaining screenshot shows the ordinary application running its frozen demo, rather than an AI-generated interface.
 
-Companion character artwork has its own generation specifications and attribution in [the feature's character credits](../../features/companion/characters/CREDITS.md). Its artwork terms are separate from the software license.
+Companion character artwork has its own generation specifications and attribution in [the source repository's character credits](https://github.com/AiHao8006/VibeDays/blob/stable/features/companion/characters/CREDITS.md). Its artwork terms are separate from the software license.

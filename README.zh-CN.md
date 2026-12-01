@@ -75,6 +75,4 @@ Windows 和 macOS 上，上传和整理都由托盘里的 VibeDays 小图标负�
 
 <sub>[中文架构与维护规范](docs/ARCHITECTURE.zh-CN.md) · [数据架构图](docs/architecture/data-architecture.zh-CN.svg) · [代码架构图](docs/architecture/code-architecture.zh-CN.svg) · [前端免浏览器检查](docs/FRONTEND_TESTING.md) · [工作区交接](docs/WORKSPACE_HANDOFF.md)</sub>
 
-[隐私说明](PRIVACY.zh-CN.md) · [MIT 许可证](LICENSE)
-
-代码贡献：[AiHao8006 与 Codex](CONTRIBUTORS.md)。软件采用 [MIT](LICENSE)；桌宠美术要求署名、非商业使用，单独条款见[第三方声明](THIRD_PARTY_NOTICES.md)。
+[隐私说明](PRIVACY.zh-CN.md) · [MIT 许可证](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [贡献者](CONTRIBUTORS.md)
