@@ -1,0 +1,54 @@
+name: Prepare native binaries
+on:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: Full source commit SHA (import resulting files before selecting a release candidate)
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: prepare-native-${{ inputs.candidate }}
+  cancel-in-progress: true
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: win32
+          - os: macos-26
+            platform: darwin
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ inputs.candidate }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - name: Build and record matching source and file hashes
+        run: node scripts/build-desktop.mjs --arch ${{ matrix.platform == 'darwin' && 'universal' || 'x64' }}
+      - run: node scripts/verify-repository-bundle.mjs
+      - run: node scripts/ci-package.mjs
+      - name: Archive only reviewed native files and their manifest
+        shell: bash
+        run: |
+          mkdir -p .local/native-import
+          if [ '${{ matrix.platform }}' = win32 ]; then
+            tar -czf .local/native-import/native-win32.tar.gz desktop/prebuilt-manifest.json VibeDays.exe
+          else
+            tar -czf .local/native-import/native-darwin.tar.gz desktop/prebuilt-manifest.json VibeDays.app
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: native-bundle-${{ matrix.platform }}
+          path: .local/native-import/*.tar.gz
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error

@@ -1,0 +1,42 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { spawn } from 'node:child_process';
+import { scriptsRoot } from '../shared/paths.mjs';
+import { copyRuntimeInstall } from './helpers/install.mjs';
+
+test('public configuration commands inspect, export, validate and apply without a model or source reinitialization', async t => {
+  const parent = path.join(scriptsRoot, '.local/tests'); await fs.mkdir(parent, { recursive: true });
+  const root = await fs.mkdtemp(path.join(parent, 'configuration-entry-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const installation = path.join(root, 'VibeDaysScripts'); await copyRuntimeInstall(installation);
+  const local = path.join(installation, '.local'), data = path.join(root, 'VibeDaysData');
+  await fs.mkdir(local, { recursive: true }); await fs.mkdir(data);
+  const profile = { sourceId: 'codex-configuration-entry', sourceKind: 'codex', writerId: 'fixture-writer', dataDirectory: 'VibeDaysData', codexHome: path.join(root, 'synthetic-history'), processing: null };
+  const configFile = path.join(local, 'config.json'), file = path.join(local, 'user-configuration.json');
+  await fs.writeFile(configFile, JSON.stringify(profile));
+  const run = args => new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, [path.join(installation, 'agent.mjs'), ...args], { cwd: root, windowsHide: true, env: { ...process.env, XAI_API_KEY: '' }, stdio: ['ignore', 'pipe', 'pipe'] });
+    let stdout = '', stderr = ''; child.stdout.on('data', chunk => { stdout += chunk; }); child.stderr.on('data', chunk => { stderr += chunk; });
+    child.on('error', reject); child.on('close', code => resolve({ code, stdout, stderr }));
+  });
+  const read = await run(['configuration']); assert.equal(read.code, 0, read.stderr);
+  assert.equal(JSON.parse(read.stdout).state, 'current');
+  await assert.rejects(fs.access(file), { code: 'ENOENT' });
+  const exported = await run(['configuration', '--export']); assert.equal(exported.code, 0, exported.stderr);
+  const document = JSON.parse(await fs.readFile(file, 'utf8'));
+  assert.equal(document.settings.desktop.processing, null);
+  document.settings.desktop.browser = 'chrome'; document.notes = { retained: 'Personal explanatory note' };
+  await fs.writeFile(file, JSON.stringify(document));
+  const checked = await run(['configuration', '--check']); assert.equal(checked.code, 0, checked.stderr);
+  assert.equal(JSON.parse(checked.stdout).changes.some(change => change.section === 'desktop' && change.key === 'browser'), true);
+  const applied = await run(['configuration', '--apply']); assert.equal(applied.code, 0, applied.stderr);
+  assert.equal(JSON.parse(applied.stdout).state, 'applied');
+  assert.equal(JSON.parse(await fs.readFile(path.join(local, 'desktop-settings.json'), 'utf8')).browser, 'chrome');
+  assert.equal(JSON.parse(await fs.readFile(file, 'utf8')).notes.retained, 'Personal explanatory note');
+  assert.deepEqual(JSON.parse(await fs.readFile(configFile, 'utf8')), profile);
+  for (const args of [['configuration', '--export', '--apply'], ['configuration', '--file', file]]) assert.notEqual((await run(args)).code, 0);
+  assert.equal(await fs.stat(path.join(local, 'snapshot.json')).catch(() => null), null);
+  assert.equal(await fs.stat(path.join(local, 'server.lock')).catch(() => null), null);
+});

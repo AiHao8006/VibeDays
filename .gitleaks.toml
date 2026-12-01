@@ -1,0 +1,15 @@
+title = "VibeDays secret scanning"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Ignored private test output and reviewed literal synthetic values"
+paths = ['''(^|[\\/])\.local([\\/]|$)''']
+regexTarget = "secret"
+regexes = [
+  '''^vibedays-companion-position-v1$''', # Browser storage key, not a credential.
+  '''^xai-fixture-private-key-0123456789$''', # Mocked API tests.
+  '''^xai-test-sensitive-0123456789$''', # Mocked API error redaction tests.
+  '''^aB7Qk2M9vZ4x8L0r6W3t5Y1u$''', # Deterministic record redaction fixture.
+]

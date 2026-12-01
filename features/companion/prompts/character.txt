@@ -1,0 +1,7 @@
+Use case: stylized-concept.
+Asset: transparent PNG sprite sheet for a draggable Web companion.
+Generate the same cute chibi white-haired GPT dragon girl in four equal square quadrants. Keep consistent full-body framing, size, clothing and identity. Silver-white hair, pale-lavender eyes, small white curved segmented horns, pointed ears, white dragon tail, tiny pale wings, white dress with lavender trim and a small interwoven knot hair ornament. Friendly two-and-a-half-head proportions, polished 2D anime cel shading and muted purple outlines, legible at a small Web size.
+Top left: idle gentle smile. Top right: happy encouraging wave. Bottom left: concerned attentive face with hand on chest. Bottom right: thoughtful face with hand near chin and small lavender thought dots.
+Actual transparent background and clear inter-cell margins. No borders, labels, text, watermark, scenery, platforms or opaque shadows. Keep horns, feet and tail visible. Wholesome clothing and pose.
+
+Generated with built-in ImageGen on 2026-11-07 and copied to web/character.png. No external raster asset was copied. Community identity reference: the white-haired dragon-girl design by ZipZipPipe; original AI gijinka collection: https://www.pixiv.net/artworks/148186519 .

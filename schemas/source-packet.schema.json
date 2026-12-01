@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidiary.local/schemas/source-packet-v1",
+  "title": "AIdiary producer publication packet v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["protocol_version", "source", "projects", "days", "display"],
+  "properties": {
+    "protocol_version": { "const": 1 },
+    "source": { "$ref": "#/$defs/source" },
+    "projects": { "type": "array", "maxItems": 10000, "items": { "$ref": "#/$defs/project" } },
+    "days": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/day" } },
+    "display": { "$ref": "#/$defs/display" },
+    "retired_dates": { "type": "array", "uniqueItems": true, "items": { "type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,127}$" },
+    "sourceId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,79}$" },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "kind", "writer_id", "timezone", "day_boundary_hour"],
+      "properties": {
+        "schema_version": { "const": 1 }, "protocol_version": { "const": 1 },
+        "source_id": { "$ref": "#/$defs/sourceId" }, "kind": { "$ref": "#/$defs/id" },
+        "label": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "writer_id": { "$ref": "#/$defs/id" }, "timezone": { "const": "Asia/Shanghai" },
+        "day_boundary_hour": { "const": 4 }, "day_boundary_version": { "const": "asia-shanghai-0400-v1" }
+      }
+    },
+    "project": {
+      "type": "object", "additionalProperties": false, "required": ["id", "name", "paths"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "paths": { "type": "array", "items": { "type": "string" } },
+        "kind": { "type": "string" }, "codex_project_id": { "type": ["string", "null"] },
+        "repository": { "type": ["string", "null"] }, "logical_project_id": { "type": ["string", "null"], "maxLength": 300 },
+        "topic_redirect": { "$ref": "#/$defs/id" }, "topic_redirect_evidence": { "type": "object" }
+      }
+    },
+    "day": {
+      "type": "object", "additionalProperties": false,
+      "required": ["schema_version", "source_id", "date", "timezone", "day_boundary_hour", "day_boundary_version", "input_hash", "generated_at", "model", "reasoning_effort", "provisional", "coverage", "projects"],
+      "properties": {
+        "schema_version": { "const": 1 }, "source_id": { "$ref": "#/$defs/sourceId" },
+        "date": { "type": "string", "format": "date" }, "timezone": { "const": "Asia/Shanghai" },
+        "day_boundary_hour": { "const": 4 }, "day_boundary_version": { "const": "asia-shanghai-0400-v1" },
+        "input_hash": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "model": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "reasoning_effort": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "provisional": { "type": "boolean" }, "coverage": { "type": "object", "required": ["status"], "properties": { "status": { "enum": ["complete", "partial", "unknown"] }, "errors": { "type": "array" }, "user_message_counts": { "$ref": "#/$defs/userMessageCounts" } } },
+        "summary_version": { "type": "string" }, "schema_hash": { "type": "string" },
+        "projects": { "allOf": [{ "$ref": "summary.schema.json#/properties/projects" }, { "minItems": 1 }] },
+        "topic_resolution_version": { "type": "string" }, "topic_resolution_source_input_hash": { "type": "string" },
+        "topic_resolution_input_hash": { "type": "string" }, "topic_resolution_schema_hash": { "type": "string" },
+        "resolved_at": { "type": "string", "format": "date-time" },
+        "topic_resolution_receipt_ids": { "type": "array", "items": { "type": "string" } },
+        "topic_resolution_aliases": { "type": "array" }, "membership_repair": { "type": "object" }
+      }
+    },
+    "displayProject": {
+      "type": "object", "additionalProperties": false, "required": ["project_id", "kind"],
+      "properties": {
+        "project_id": { "$ref": "#/$defs/id" }, "kind": { "enum": ["codex_project", "external", "unknown"] },
+        "codex_project_id": { "type": ["string", "null"] }, "membership_status": { "type": "string" },
+        "pinned": { "type": "boolean" }, "pinned_order": { "type": ["number", "null"] },
+        "latest_activity": { "type": ["number", "null"] }, "order": { "type": "number" },
+        "repository": { "type": ["string", "null"] }, "logical_project_id": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "userMessageCounts": {
+      "type": "object", "additionalProperties": false, "required": ["version", "projects"],
+      "properties": {
+        "version": { "const": 1 },
+        "projects": {
+          "type": "object", "additionalProperties": {
+            "type": "object", "additionalProperties": false, "required": ["count", "input_hash", "summary_hash"],
+            "properties": {
+              "count": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+              "input_hash": { "type": "string", "minLength": 1, "maxLength": 256 },
+              "summary_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+            }
+          }
+        }
+      }
+    },
+    "anchor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["summary_hash", "input_hash", "fraction", "source", "approximate", "count", "kind"],
+      "properties": {
+        "summary_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }, "input_hash": { "type": "string" },
+        "fraction": { "type": "number", "minimum": 0, "maximum": 1 },
+        "source": { "enum": ["missing", "message", "session", "producer"] }, "approximate": { "type": "boolean" },
+        "count": { "type": "integer", "minimum": 0 }, "kind": { "enum": ["codex_project", "external", "unknown"] },
+        "membership_status": { "type": "string" }
+      }
+    },
+    "display": {
+      "type": "object", "additionalProperties": false,
+      "required": ["protocol_version", "source_id", "timezone", "day_boundary_hour", "day_boundary_version", "projects", "anchors"],
+      "properties": {
+        "protocol_version": { "const": 1 }, "source_id": { "$ref": "#/$defs/sourceId" }, "timezone": { "const": "Asia/Shanghai" },
+        "day_boundary_hour": { "const": 4 }, "day_boundary_version": { "const": "asia-shanghai-0400-v1" },
+        "projects": { "type": "array", "items": { "$ref": "#/$defs/displayProject" } },
+        "anchors": { "type": "object", "propertyNames": { "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }, "additionalProperties": { "type": "object", "additionalProperties": { "$ref": "#/$defs/anchor" } } }
+      }
+    }
+  }
+}

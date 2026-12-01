@@ -1,0 +1,6 @@
+interface:
+  display_name: "VibeDays"
+  short_description: "Set up diaries, add coding agents, read and sync"
+  default_prompt: "$vibedays"
+policy:
+  allow_implicit_invocation: true

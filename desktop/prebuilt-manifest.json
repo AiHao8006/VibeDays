@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "platforms": {
+    "win32": {
+      "provenance": "node scripts/build-desktop.mjs",
+      "sources": [
+        {
+          "path": "desktop/windows/VibeDays.cs",
+          "bytes": 27922,
+          "sha256": "e14100a17760ff5c3d7837d09304eb20843a8812f2b14a0f9c40460c9a958ad4"
+        },
+        {
+          "path": "desktop/windows/TrayIcons.cs",
+          "bytes": 6116,
+          "sha256": "6a8f1e71ad7306a6e662be9f9c80227490108c72bd7e145651f0dc47e5315b13"
+        },
+        {
+          "path": "desktop/windows/app.manifest",
+          "bytes": 920,
+          "sha256": "6b772ab4b998c10a902e2cbf75d3a1434b97d870a875f0963dc9a42ba7c83128"
+        },
+        {
+          "path": "desktop/assets/tray-light.ico",
+          "bytes": 99262,
+          "sha256": "774635cfb09b233ba16d059aac65e9b8cb94e1046c95884db74726952f992899"
+        },
+        {
+          "path": "desktop/assets/tray-dark.ico",
+          "bytes": 99262,
+          "sha256": "a65e07ff06a1783abfeed6ee1b59bbed63b0d5b4eaa4b04d872b4b4c5aca8faa"
+        }
+      ],
+      "files": [
+        {
+          "path": "VibeDays.exe",
+          "bytes": 234496,
+          "sha256": "69f9c8af1ccec5e51a98d0aebab5a1509755089b4ad15e5034e666eefce80f8c"
+        }
+      ]
+    },
+    "darwin": {
+      "provenance": "AppKit universal build; ad-hoc signed",
+      "sources": [
+        {
+          "path": "desktop/macos/VibeDays.m",
+          "bytes": 18981,
+          "sha256": "e44b420a833754afe380ea2d11364607bfb6ff9925f2c00400eb046929484697"
+        },
+        {
+          "path": "desktop/macos/BundledNode.m",
+          "bytes": 5512,
+          "sha256": "7e52479050ee686ae1c1bb43144fc4dd8e476121872cc9e187013cf4996cd468"
+        },
+        {
+          "path": "desktop/macos/BundledNode.h",
+          "bytes": 114,
+          "sha256": "6a90eea04ca0362090481c71d591bd94f21a059d6d8f75a5d4b558c7afd2e58e"
+        },
+        {
+          "path": "desktop/macos/Info.plist",
+          "bytes": 694,
+          "sha256": "27c36e8fda4d43626b67e948f88638b64a4b9b3d24dd5f28d10a5e1bf869f463"
+        },
+        {
+          "path": "desktop/assets/tray-template.png",
+          "bytes": 1208,
+          "sha256": "76a7c2141ce26e7b64e3bc1730509e88a77a11251d653dceb34572fffcf21ba5"
+        }
+      ],
+      "files": [
+        {
+          "path": "VibeDays.app/Contents/Info.plist",
+          "bytes": 694,
+          "sha256": "27c36e8fda4d43626b67e948f88638b64a4b9b3d24dd5f28d10a5e1bf869f463"
+        },
+        {
+          "path": "VibeDays.app/Contents/MacOS/VibeDays",
+          "bytes": 271024,
+          "sha256": "6c0b58cc6929218a5863696b044705b67d486a1e7b5b906e16cde3541ab64bca"
+        },
+        {
+          "path": "VibeDays.app/Contents/Resources/tray-template.png",
+          "bytes": 1208,
+          "sha256": "76a7c2141ce26e7b64e3bc1730509e88a77a11251d653dceb34572fffcf21ba5"
+        },
+        {
+          "path": "VibeDays.app/Contents/_CodeSignature/CodeResources",
+          "bytes": 2456,
+          "sha256": "b2d0018a14f8b0b9bd36098f85190262de8067debc15625e06919812d4c505c4"
+        }
+      ]
+    }
+  }
+}

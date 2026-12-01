@@ -1,0 +1,5979 @@
+{
+  "checks": [
+    {
+      "id": "en-1280",
+      "locale": "en",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "standard": true,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 119.2327880859375,
+          "scaleY": 119.2327880859375,
+          "outer": {
+            "x": 397.328125,
+            "y": 315.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 412.16067602417684,
+            "top": 321.79687501825214,
+            "right": 494.8819883326024,
+            "bottom": 437.7968761863891,
+            "centerX": 453.3281219350542,
+            "width": 82.72131230842558,
+            "height": 116.00000116813698
+          },
+          "expectedCenterX": 453.328125,
+          "expectedBaseline": 437.796875,
+          "centerError": -0.000003064945815367537,
+          "baselineError": 0.0000011863891131724813,
+          "normalized": {
+            "centerX": 0.49999997263441237,
+            "bottom": 0.953125009268665,
+            "height": 0.9062500091260701
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 117.49919128417969,
+          "scaleY": 117.49919128417969,
+          "outer": {
+            "x": 770.65625,
+            "y": 315.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 786.1042238947307,
+            "top": 322.3590718479248,
+            "right": 868.9345947840568,
+            "bottom": 437.79687381132936,
+            "centerX": 826.6562597144139,
+            "width": 82.8303708893261,
+            "height": 115.43780196340458
+          },
+          "expectedCenterX": 826.65625,
+          "expectedBaseline": 437.796875,
+          "centerError": 0.000009714413863548543,
+          "baselineError": -0.0000011886706374752976,
+          "normalized": {
+            "centerX": 0.5000000867358381,
+            "bottom": 0.9531249907135106,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 120.41722106933594,
+          "scaleY": 120.41722106933594,
+          "outer": {
+            "x": 583.984375,
+            "y": 315.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 603.6358523749088,
+            "top": 321.79687499885927,
+            "right": 674.1192975622234,
+            "bottom": 437.7968774324779,
+            "centerX": 639.9843843339438,
+            "width": 70.4834451873146,
+            "height": 116.00000243361865
+          },
+          "expectedCenterX": 639.984375,
+          "expectedBaseline": 437.796875,
+          "centerError": 0.000009333943808087497,
+          "baselineError": 0.0000024324779133166885,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.9062500190126457
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.4888010241768,
+                "top": 530.0000000182522,
+                "right": 1131.2101133326023,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562469350542,
+                "width": 82.72131230842547,
+                "height": 116.00000116813692
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000003064945758524118,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.953125009268665,
+                "height": 0.9062500091260697
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.699004451624,
+                "top": 530.1901639545933,
+                "right": 1130.8990052693198,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562812764514,
+                "width": 81.20000081769581,
+                "height": 115.80983723179577
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000031276451409212314,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.5000002792540305,
+                "bottom": 0.953125009268665,
+                "height": 0.9047643533734044
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.103600951473,
+                "top": 530.5704916744141,
+                "right": 1130.4937657055102,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562902370133,
+                "width": 81.39016475403719,
+                "height": 115.42950935911324
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00004023701330879703,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.5000003592590474,
+                "bottom": 0.9531250080744327,
+                "height": 0.9017930418680722
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.3051026084206,
+                "top": 530.3803277380729,
+                "right": 1131.026414916846,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562322490747,
+                "width": 82.72131230842547,
+                "height": 115.6196732954545
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000017750925280779484,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.4999998415095957,
+                "bottom": 0.9531250080744327,
+                "height": 0.9032786976207383
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.1042238947307,
+                "top": 530.5621968479247,
+                "right": 1131.9345947840568,
+                "bottom": 645.9999988113294,
+                "centerX": 1089.6562597144139,
+                "width": 82.8303708893261,
+                "height": 115.4378019634047
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009714413863548543,
+              "baselineError": -0.0000011886705806318787,
+              "normalized": {
+                "centerX": 0.5000000867358381,
+                "bottom": 0.9531249907135111,
+                "height": 0.9018578278390992
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.200960701162,
+                "top": 530.7495962352843,
+                "right": 1134.966711202877,
+                "bottom": 645.9999991695277,
+                "centerX": 1089.6563201986032,
+                "width": 86.76575050171482,
+                "height": 115.25040293424331
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00007019860322543536,
+              "baselineError": -8.304723451146856e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9531249935119348,
+                "height": 0.9003937729237759
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1050.8037455481206,
+                "top": 529.9999998790796,
+                "right": 1131.947525174994,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.6561912587326,
+                "width": 81.14377962687354,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000058741267366713146,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.4999994755243985,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.8251869108117,
+                "top": 529.9999998790796,
+                "right": 1133.716947120913,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.656223492712,
+                "width": 84.89176021010121,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002650728811204317,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.49999976332778473,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3077273749088,
+                "top": 529.9999999988593,
+                "right": 1123.7911725622234,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562593339438,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009333943808087497,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.500000083338784,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.4193101309513,
+                "top": 529.9999999988593,
+                "right": 1123.902755318266,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6561614493053,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00008855069472701871,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.4999992093687971,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3121447943424,
+                "top": 529.9999999988593,
+                "right": 1123.795589981657,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562534909137,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000003490913741188706,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.5000000311688727,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3094559096073,
+                "top": 529.9999999988593,
+                "right": 1123.792901096922,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562200188346,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002998116542585194,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.49999973231102296,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "en-390",
+      "locale": "en",
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1,
+      "standard": true,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 99.35095354914665,
+          "scaleY": 99.35095354914665,
+          "outer": {
+            "x": 38,
+            "y": 348.953125,
+            "width": 93.328125,
+            "height": 106.65625
+          },
+          "visible": {
+            "left": 50.361205235721584,
+            "top": 353.9526367339586,
+            "right": 119.28890028178027,
+            "bottom": 450.60986426981106,
+            "centerX": 84.66405994612794,
+            "width": 68.92769504605869,
+            "height": 96.65722753585243
+          },
+          "expectedCenterX": 84.6640625,
+          "expectedBaseline": 450.60986328125,
+          "centerError": -0.000002553872064936513,
+          "baselineError": 9.885610552373691e-7,
+          "normalized": {
+            "centerX": 0.499999972635558,
+            "bottom": 0.9531250092686651,
+            "height": 0.9062500091260702
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 97.92077379114926,
+          "scaleY": 97.92077379114926,
+          "outer": {
+            "x": 258.65625,
+            "y": 348.953125,
+            "width": 93.34375,
+            "height": 106.671875
+          },
+          "visible": {
+            "left": 271.5331198461092,
+            "top": 354.42188938974397,
+            "right": 340.5617992969672,
+            "bottom": 450.6247548687678,
+            "centerX": 305.3281330957402,
+            "width": 69.02867945085802,
+            "height": 96.20286547902384
+          },
+          "expectedCenterX": 305.328125,
+          "expectedBaseline": 450.624755859375,
+          "centerError": 0.000008095740213320823,
+          "baselineError": -9.906071909426828e-7,
+          "normalized": {
+            "centerX": 0.500000086730394,
+            "bottom": 0.953124990713511,
+            "height": 0.9018578278390985
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 100.33788464590907,
+          "scaleY": 100.33788464590907,
+          "outer": {
+            "x": 148.328125,
+            "y": 348.953125,
+            "width": 93.328125,
+            "height": 106.65625
+          },
+          "visible": {
+            "left": 164.70471002943452,
+            "top": 353.95263671779946,
+            "right": 223.43517839474333,
+            "bottom": 450.609865308117,
+            "centerX": 194.99219527752692,
+            "width": 58.73046836530881,
+            "height": 96.65722859031752
+          },
+          "expectedCenterX": 194.9921875,
+          "expectedBaseline": 450.60986328125,
+          "centerError": 0.000007777526917607247,
+          "baselineError": 0.0000020268669800316275,
+          "normalized": {
+            "centerX": 0.500000083335296,
+            "bottom": 0.9531250190037338,
+            "height": 0.9062500190126459
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.9190142158564,
+                "top": 286.392857157524,
+                "right": 322.3914973208412,
+                "bottom": 379.60714381049127,
+                "centerX": 288.99999753709716,
+                "width": 66.4724831049848,
+                "height": 93.21428665296725
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.0000024629028416711662,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.948145613562416,
+                "height": 0.8962912178169927
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.89149911291213,
+                "top": 286.5456674635125,
+                "right": 322.1414997699892,
+                "bottom": 379.60714381049127,
+                "centerX": 289.0000251328628,
+                "width": 65.25000065707707,
+                "height": 93.0614763469788
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.00002513286278826854,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.500000279254031,
+                "bottom": 0.948145613562416,
+                "height": 0.8948218879517191
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.41304987171947,
+                "top": 286.85128795265416,
+                "right": 321.815860834785,
+                "bottom": 379.60714368765593,
+                "centerX": 289.0000323333143,
+                "width": 65.40281096306552,
+                "height": 92.75585573500177
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000032333314322841034,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.5000003592590481,
+                "bottom": 0.948145612381307,
+                "height": 0.8918832282211709
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.7713994174809,
+                "top": 286.6984776466657,
+                "right": 322.2438825224657,
+                "bottom": 379.60714368765593,
+                "centerX": 288.9999857358637,
+                "width": 66.4724831049848,
+                "height": 92.90866604099023
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000014264136325436994,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.49999984150959637,
+                "bottom": 0.948145612381307,
+                "height": 0.8933525580864445
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.4135504511229,
+                "top": 286.8446224670824,
+                "right": 322.9736699157599,
+                "bottom": 379.6071419019611,
+                "centerX": 289.0000078062255,
+                "width": 66.56011946463701,
+                "height": 92.7625194348787
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000007806225482909213,
+              "baselineError": -9.551817470310198e-7,
+              "normalized": {
+                "centerX": 0.5000000867358387,
+                "bottom": 0.9481455952111643,
+                "height": 0.891947302258449
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.68771395629102,
+                "top": 286.9952112604964,
+                "right": 325.41019203802614,
+                "bottom": 379.607142189799,
+                "centerX": 289.0000564095919,
+                "width": 69.72247808173512,
+                "height": 92.61193092930262
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.00005640959187758199,
+              "baselineError": -6.673438406323839e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9481455979788365,
+                "height": 0.890499335858679
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 257.77923749402544,
+                "top": 286.3928570456889,
+                "right": 322.9840604084775,
+                "bottom": 379.6071419972959,
+                "centerX": 288.9999527971959,
+                "width": 65.20482291445205,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.00004720280412584543,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999994755243986,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.1893243033309,
+                "top": 286.3928570456889,
+                "right": 324.405917329305,
+                "bottom": 379.6071419972959,
+                "centerX": 288.9999786995006,
+                "width": 68.21659302597408,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000021300499383869465,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999997633277846,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.7913657476946,
+                "top": 286.39285714194045,
+                "right": 316.42984848750103,
+                "bottom": 379.6071448118126,
+                "centerX": 289.00000750049054,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000007500490539769089,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000833387838,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.8810304623716,
+                "top": 286.39285714194045,
+                "right": 316.519513202178,
+                "bottom": 379.6071448118126,
+                "centerX": 288.9999288431917,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.00007115680830338533,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.4999992093687966,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.79491545973946,
+                "top": 286.39285714194045,
+                "right": 316.4333981995459,
+                "bottom": 379.6071448118126,
+                "centerX": 289.00000280519845,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000002805198448641022,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000311688717,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.7927547487916,
+                "top": 286.39285714194045,
+                "right": 316.431237488598,
+                "bottom": 379.6071448118126,
+                "centerX": 288.99997590799205,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000024092007947729144,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.4999997323110228,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "zh-1280",
+      "locale": "zh",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 1,
+      "standard": true,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 119.2327880859375,
+          "scaleY": 119.2327880859375,
+          "outer": {
+            "x": 397.328125,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 412.16067602417684,
+            "top": 317.79687501825214,
+            "right": 494.8819883326024,
+            "bottom": 433.7968761863891,
+            "centerX": 453.3281219350542,
+            "width": 82.72131230842558,
+            "height": 116.00000116813698
+          },
+          "expectedCenterX": 453.328125,
+          "expectedBaseline": 433.796875,
+          "centerError": -0.000003064945815367537,
+          "baselineError": 0.0000011863891131724813,
+          "normalized": {
+            "centerX": 0.49999997263441237,
+            "bottom": 0.953125009268665,
+            "height": 0.9062500091260701
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 117.49919128417969,
+          "scaleY": 117.49919128417969,
+          "outer": {
+            "x": 770.65625,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 786.1042238947307,
+            "top": 318.3590718479248,
+            "right": 868.9345947840568,
+            "bottom": 433.79687381132936,
+            "centerX": 826.6562597144139,
+            "width": 82.8303708893261,
+            "height": 115.43780196340458
+          },
+          "expectedCenterX": 826.65625,
+          "expectedBaseline": 433.796875,
+          "centerError": 0.000009714413863548543,
+          "baselineError": -0.0000011886706374752976,
+          "normalized": {
+            "centerX": 0.5000000867358381,
+            "bottom": 0.9531249907135106,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 120.41722106933594,
+          "scaleY": 120.41722106933594,
+          "outer": {
+            "x": 583.984375,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 603.6358523749088,
+            "top": 317.79687499885927,
+            "right": 674.1192975622234,
+            "bottom": 433.7968774324779,
+            "centerX": 639.9843843339438,
+            "width": 70.4834451873146,
+            "height": 116.00000243361865
+          },
+          "expectedCenterX": 639.984375,
+          "expectedBaseline": 433.796875,
+          "centerError": 0.000009333943808087497,
+          "baselineError": 0.0000024324779133166885,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.9062500190126457
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.4888010241768,
+                "top": 530.0000000182522,
+                "right": 1131.2101133326023,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562469350542,
+                "width": 82.72131230842547,
+                "height": 116.00000116813692
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000003064945758524118,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.953125009268665,
+                "height": 0.9062500091260697
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.699004451624,
+                "top": 530.1901639545933,
+                "right": 1130.8990052693198,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562812764514,
+                "width": 81.20000081769581,
+                "height": 115.80983723179577
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000031276451409212314,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.5000002792540305,
+                "bottom": 0.953125009268665,
+                "height": 0.9047643533734044
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.103600951473,
+                "top": 530.5704916744141,
+                "right": 1130.4937657055102,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562902370133,
+                "width": 81.39016475403719,
+                "height": 115.42950935911324
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00004023701330879703,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.5000003592590474,
+                "bottom": 0.9531250080744327,
+                "height": 0.9017930418680722
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.3051026084206,
+                "top": 530.3803277380729,
+                "right": 1131.026414916846,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562322490747,
+                "width": 82.72131230842547,
+                "height": 115.6196732954545
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000017750925280779484,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.4999998415095957,
+                "bottom": 0.9531250080744327,
+                "height": 0.9032786976207383
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.1042238947307,
+                "top": 530.5621968479247,
+                "right": 1131.9345947840568,
+                "bottom": 645.9999988113294,
+                "centerX": 1089.6562597144139,
+                "width": 82.8303708893261,
+                "height": 115.4378019634047
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009714413863548543,
+              "baselineError": -0.0000011886705806318787,
+              "normalized": {
+                "centerX": 0.5000000867358381,
+                "bottom": 0.9531249907135111,
+                "height": 0.9018578278390992
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.200960701162,
+                "top": 530.7495962352843,
+                "right": 1134.966711202877,
+                "bottom": 645.9999991695277,
+                "centerX": 1089.6563201986032,
+                "width": 86.76575050171482,
+                "height": 115.25040293424331
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00007019860322543536,
+              "baselineError": -8.304723451146856e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9531249935119348,
+                "height": 0.9003937729237759
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1050.8037455481206,
+                "top": 529.9999998790796,
+                "right": 1131.947525174994,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.6561912587326,
+                "width": 81.14377962687354,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000058741267366713146,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.4999994755243985,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.8251869108117,
+                "top": 529.9999998790796,
+                "right": 1133.716947120913,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.656223492712,
+                "width": 84.89176021010121,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002650728811204317,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.49999976332778473,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3077273749088,
+                "top": 529.9999999988593,
+                "right": 1123.7911725622234,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562593339438,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009333943808087497,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.500000083338784,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.4193101309513,
+                "top": 529.9999999988593,
+                "right": 1123.902755318266,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6561614493053,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00008855069472701871,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.4999992093687971,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3121447943424,
+                "top": 529.9999999988593,
+                "right": 1123.795589981657,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562534909137,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000003490913741188706,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.5000000311688727,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3094559096073,
+                "top": 529.9999999988593,
+                "right": 1123.792901096922,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562200188346,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002998116542585194,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.49999973231102296,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "zh-390",
+      "locale": "zh",
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 1,
+      "standard": true,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 99.35095354914665,
+          "scaleY": 99.35095354914665,
+          "outer": {
+            "x": 38,
+            "y": 345.453125,
+            "width": 93.328125,
+            "height": 106.65625
+          },
+          "visible": {
+            "left": 50.361205235721584,
+            "top": 350.4526367339586,
+            "right": 119.28890028178027,
+            "bottom": 447.10986426981106,
+            "centerX": 84.66405994612794,
+            "width": 68.92769504605869,
+            "height": 96.65722753585243
+          },
+          "expectedCenterX": 84.6640625,
+          "expectedBaseline": 447.10986328125,
+          "centerError": -0.000002553872064936513,
+          "baselineError": 9.885610552373691e-7,
+          "normalized": {
+            "centerX": 0.499999972635558,
+            "bottom": 0.9531250092686651,
+            "height": 0.9062500091260702
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 97.92077379114926,
+          "scaleY": 97.92077379114926,
+          "outer": {
+            "x": 258.65625,
+            "y": 345.453125,
+            "width": 93.34375,
+            "height": 106.671875
+          },
+          "visible": {
+            "left": 271.5331198461092,
+            "top": 350.92188938974397,
+            "right": 340.5617992969672,
+            "bottom": 447.1247548687678,
+            "centerX": 305.3281330957402,
+            "width": 69.02867945085802,
+            "height": 96.20286547902384
+          },
+          "expectedCenterX": 305.328125,
+          "expectedBaseline": 447.124755859375,
+          "centerError": 0.000008095740213320823,
+          "baselineError": -9.906071909426828e-7,
+          "normalized": {
+            "centerX": 0.500000086730394,
+            "bottom": 0.953124990713511,
+            "height": 0.9018578278390985
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 100.33788464590907,
+          "scaleY": 100.33788464590907,
+          "outer": {
+            "x": 148.328125,
+            "y": 345.453125,
+            "width": 93.328125,
+            "height": 106.65625
+          },
+          "visible": {
+            "left": 164.70471002943452,
+            "top": 350.45263671779946,
+            "right": 223.43517839474333,
+            "bottom": 447.109865308117,
+            "centerX": 194.99219527752692,
+            "width": 58.73046836530881,
+            "height": 96.65722859031752
+          },
+          "expectedCenterX": 194.9921875,
+          "expectedBaseline": 447.10986328125,
+          "centerError": 0.000007777526917607247,
+          "baselineError": 0.0000020268669800316275,
+          "normalized": {
+            "centerX": 0.500000083335296,
+            "bottom": 0.9531250190037338,
+            "height": 0.9062500190126459
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.9190142158564,
+                "top": 286.392857157524,
+                "right": 322.3914973208412,
+                "bottom": 379.60714381049127,
+                "centerX": 288.99999753709716,
+                "width": 66.4724831049848,
+                "height": 93.21428665296725
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.0000024629028416711662,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.948145613562416,
+                "height": 0.8962912178169927
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.89149911291213,
+                "top": 286.5456674635125,
+                "right": 322.1414997699892,
+                "bottom": 379.60714381049127,
+                "centerX": 289.0000251328628,
+                "width": 65.25000065707707,
+                "height": 93.0614763469788
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.00002513286278826854,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.500000279254031,
+                "bottom": 0.948145613562416,
+                "height": 0.8948218879517191
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.41304987171947,
+                "top": 286.85128795265416,
+                "right": 321.815860834785,
+                "bottom": 379.60714368765593,
+                "centerX": 289.0000323333143,
+                "width": 65.40281096306552,
+                "height": 92.75585573500177
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000032333314322841034,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.5000003592590481,
+                "bottom": 0.948145612381307,
+                "height": 0.8918832282211709
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.7713994174809,
+                "top": 286.6984776466657,
+                "right": 322.2438825224657,
+                "bottom": 379.60714368765593,
+                "centerX": 288.9999857358637,
+                "width": 66.4724831049848,
+                "height": 92.90866604099023
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000014264136325436994,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.49999984150959637,
+                "bottom": 0.948145612381307,
+                "height": 0.8933525580864445
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.4135504511229,
+                "top": 286.8446224670824,
+                "right": 322.9736699157599,
+                "bottom": 379.6071419019611,
+                "centerX": 289.0000078062255,
+                "width": 66.56011946463701,
+                "height": 92.7625194348787
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000007806225482909213,
+              "baselineError": -9.551817470310198e-7,
+              "normalized": {
+                "centerX": 0.5000000867358387,
+                "bottom": 0.9481455952111643,
+                "height": 0.891947302258449
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 255.68771395629102,
+                "top": 286.9952112604964,
+                "right": 325.41019203802614,
+                "bottom": 379.607142189799,
+                "centerX": 289.0000564095919,
+                "width": 69.72247808173512,
+                "height": 92.61193092930262
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.00005640959187758199,
+              "baselineError": -6.673438406323839e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9481455979788365,
+                "height": 0.890499335858679
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 257.77923749402544,
+                "top": 286.3928570456889,
+                "right": 322.9840604084775,
+                "bottom": 379.6071419972959,
+                "centerX": 288.9999527971959,
+                "width": 65.20482291445205,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.00004720280412584543,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999994755243986,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 256.1893243033309,
+                "top": 286.3928570456889,
+                "right": 324.405917329305,
+                "bottom": 379.6071419972959,
+                "centerX": 288.9999786995006,
+                "width": 68.21659302597408,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000021300499383869465,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999997633277846,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.7913657476946,
+                "top": 286.39285714194045,
+                "right": 316.42984848750103,
+                "bottom": 379.6071448118126,
+                "centerX": 289.00000750049054,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000007500490539769089,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000833387838,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.8810304623716,
+                "top": 286.39285714194045,
+                "right": 316.519513202178,
+                "bottom": 379.6071448118126,
+                "centerX": 288.9999288431917,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.00007115680830338533,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.4999992093687966,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.79491545973946,
+                "top": 286.39285714194045,
+                "right": 316.4333981995459,
+                "bottom": 379.6071448118126,
+                "centerX": 289.00000280519845,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": 0.000002805198448641022,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000311688717,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 244,
+                "y": 281,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 259.7927547487916,
+                "top": 286.39285714194045,
+                "right": 316.431237488598,
+                "bottom": 379.6071448118126,
+                "centerX": 288.99997590799205,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 289,
+              "expectedBaseline": 379.60714285714283,
+              "centerError": -0.000024092007947729144,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.4999997323110228,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "zh-320-short-dpr2",
+      "locale": "zh",
+      "width": 320,
+      "height": 480,
+      "deviceScaleFactor": 2,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 74.52049255371094,
+          "scaleY": 74.52049255371094,
+          "outer": {
+            "x": 38,
+            "y": 176.796875,
+            "width": 70,
+            "height": 80
+          },
+          "visible": {
+            "left": 47.27034439011054,
+            "top": 180.5468750114076,
+            "right": 98.9711645828765,
+            "bottom": 253.04687574149318,
+            "centerX": 72.99999808440887,
+            "width": 51.70082019276596,
+            "height": 72.50000073008559
+          },
+          "expectedCenterX": 73,
+          "expectedBaseline": 253.046875,
+          "centerError": -0.000001915591127499283,
+          "baselineError": 7.414931815219461e-7,
+          "normalized": {
+            "centerX": 0.4999999726344125,
+            "bottom": 0.9531250092686647,
+            "height": 0.9062500091260699
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 73.4369945526123,
+          "scaleY": 73.4369945526123,
+          "outer": {
+            "x": 212,
+            "y": 176.796875,
+            "width": 70,
+            "height": 80
+          },
+          "visible": {
+            "left": 221.65498368420668,
+            "top": 180.89824802995298,
+            "right": 273.42396549003547,
+            "bottom": 253.04687425708084,
+            "centerX": 247.00000607150872,
+            "width": 51.76898180582879,
+            "height": 72.14862622712786
+          },
+          "expectedCenterX": 247,
+          "expectedBaseline": 253.046875,
+          "centerError": 0.0000060715087215612584,
+          "baselineError": -7.429191555274883e-7,
+          "normalized": {
+            "centerX": 0.5000000867358388,
+            "bottom": 0.9531249907135105,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 75.26076316833496,
+          "scaleY": 75.26076316833496,
+          "outer": {
+            "x": 125,
+            "y": 176.796875,
+            "width": 70,
+            "height": 80
+          },
+          "visible": {
+            "left": 137.28217335931802,
+            "top": 180.546874999287,
+            "right": 181.33432660138968,
+            "bottom": 253.0468765202987,
+            "centerX": 160.00000583371488,
+            "width": 44.052153242071654,
+            "height": 72.50000152101168
+          },
+          "expectedCenterX": 160,
+          "expectedBaseline": 253.046875,
+          "centerError": 0.000005833714880054686,
+          "baselineError": 0.0000015202986958229303,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.906250019012646
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 101.91901421585641,
+                "top": 279.392857157524,
+                "right": 168.3914973208412,
+                "bottom": 372.60714381049127,
+                "centerX": 134.99999753709713,
+                "width": 66.4724831049848,
+                "height": 93.21428665296725
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.0000024629028700928757,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.49999997263441254,
+                "bottom": 0.948145613562416,
+                "height": 0.8962912178169927
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 102.89149911291211,
+                "top": 279.5456674635125,
+                "right": 168.14149976998917,
+                "bottom": 372.60714381049127,
+                "centerX": 135.00002513286282,
+                "width": 65.25000065707705,
+                "height": 93.0614763469788
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.00002513286281669025,
+              "baselineError": 9.53348433085921e-7,
+              "normalized": {
+                "centerX": 0.5000002792540313,
+                "bottom": 0.948145613562416,
+                "height": 0.8948218879517191
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 102.41304987171947,
+                "top": 279.85128795265416,
+                "right": 167.81586083478498,
+                "bottom": 372.60714368765593,
+                "centerX": 135.00003233331432,
+                "width": 65.40281096306552,
+                "height": 92.75585573500177
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.000032333314322841034,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.5000003592590481,
+                "bottom": 0.948145612381307,
+                "height": 0.8918832282211709
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 95.81206185477122,
+              "scaleY": 95.81206185477122,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 101.77139941748088,
+                "top": 279.6984776466657,
+                "right": 168.2438825224657,
+                "bottom": 372.60714368765593,
+                "centerX": 134.99998573586365,
+                "width": 66.47248310498482,
+                "height": 92.90866604099023
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.000014264136353858703,
+              "baselineError": 8.305131018460088e-7,
+              "normalized": {
+                "centerX": 0.4999998415095961,
+                "bottom": 0.948145612381307,
+                "height": 0.8933525580864445
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 102.41355045112289,
+                "top": 279.8446224670824,
+                "right": 168.97366991575987,
+                "bottom": 372.6071419019611,
+                "centerX": 135.00000780622548,
+                "width": 66.56011946463698,
+                "height": 92.7625194348787
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.000007806225482909213,
+              "baselineError": -9.551817470310198e-7,
+              "normalized": {
+                "centerX": 0.5000000867358387,
+                "bottom": 0.9481455952111643,
+                "height": 0.891947302258449
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 101.68771395629103,
+                "top": 279.9952112604964,
+                "right": 171.41019203802614,
+                "bottom": 372.607142189799,
+                "centerX": 135.00005640959188,
+                "width": 69.7224780817351,
+                "height": 92.61193092930262
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.00005640959187758199,
+              "baselineError": -6.673438406323839e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9481455979788365,
+                "height": 0.890499335858679
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 103.77923749402541,
+                "top": 279.3928570456889,
+                "right": 168.9840604084775,
+                "bottom": 372.6071419972959,
+                "centerX": 134.99995279719587,
+                "width": 65.20482291445208,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.00004720280412584543,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999994755243986,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 94.41899299621582,
+              "scaleY": 94.41899299621582,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 102.1893243033309,
+                "top": 279.3928570456889,
+                "right": 170.405917329305,
+                "bottom": 372.6071419972959,
+                "centerX": 134.99997869950062,
+                "width": 68.21659302597409,
+                "height": 93.214284951607
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.000021300499383869465,
+              "baselineError": -8.598469207754533e-7,
+              "normalized": {
+                "centerX": 0.4999997633277846,
+                "bottom": 0.9481455961278453,
+                "height": 0.8962912014577596
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 105.7913657476946,
+                "top": 279.39285714194045,
+                "right": 162.42984848750103,
+                "bottom": 372.6071448118126,
+                "centerX": 135.00000750049057,
+                "width": 56.638482739806435,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.0000075004905681907985,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000833387841,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 105.8810304623716,
+                "top": 279.39285714194045,
+                "right": 162.51951320217802,
+                "bottom": 372.6071448118126,
+                "centerX": 134.99992884319173,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.00007115680827496362,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.49999920936879694,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 105.79491545973946,
+                "top": 279.39285714194045,
+                "right": 162.43339819954588,
+                "bottom": 372.6071448118126,
+                "centerX": 135.00000280519848,
+                "width": 56.63848273980642,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": 0.0000028051984770627314,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.5000000311688719,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 96.76383835928782,
+              "scaleY": 96.76383835928782,
+              "outer": {
+                "x": 90,
+                "y": 274,
+                "width": 90,
+                "height": 104
+              },
+              "visible": {
+                "left": 105.79275474879161,
+                "top": 279.39285714194045,
+                "right": 162.43123748859801,
+                "bottom": 372.6071448118126,
+                "centerX": 134.99997590799205,
+                "width": 56.638482739806406,
+                "height": 93.21428766987214
+              },
+              "expectedCenterX": 135,
+              "expectedBaseline": 372.60714285714283,
+              "centerError": -0.000024092007947729144,
+              "baselineError": 0.000001954669755832583,
+              "normalized": {
+                "centerX": 0.4999997323110228,
+                "bottom": 0.9481456231905057,
+                "height": 0.8962912275949244
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "en-1024-short",
+      "locale": "en",
+      "width": 1024,
+      "height": 320,
+      "deviceScaleFactor": 1,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 119.2327880859375,
+          "scaleY": 119.2327880859375,
+          "outer": {
+            "x": 269.328125,
+            "y": 101.59375,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 284.16067602417684,
+            "top": 107.59375001825214,
+            "right": 366.8819883326024,
+            "bottom": 223.5937511863891,
+            "centerX": 325.3281219350542,
+            "width": 82.72131230842558,
+            "height": 116.00000116813698
+          },
+          "expectedCenterX": 325.328125,
+          "expectedBaseline": 223.59375,
+          "centerError": -0.000003064945815367537,
+          "baselineError": 0.0000011863891131724813,
+          "normalized": {
+            "centerX": 0.49999997263441237,
+            "bottom": 0.953125009268665,
+            "height": 0.9062500091260701
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 117.49919128417969,
+          "scaleY": 117.49919128417969,
+          "outer": {
+            "x": 642.65625,
+            "y": 101.59375,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 658.1042238947307,
+            "top": 108.15594684792478,
+            "right": 740.9345947840568,
+            "bottom": 223.59374881132936,
+            "centerX": 698.6562597144139,
+            "width": 82.8303708893261,
+            "height": 115.43780196340458
+          },
+          "expectedCenterX": 698.65625,
+          "expectedBaseline": 223.59375,
+          "centerError": 0.000009714413863548543,
+          "baselineError": -0.0000011886706374752976,
+          "normalized": {
+            "centerX": 0.5000000867358381,
+            "bottom": 0.9531249907135106,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 120.41722106933594,
+          "scaleY": 120.41722106933594,
+          "outer": {
+            "x": 455.984375,
+            "y": 101.59375,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 475.63585237490884,
+            "top": 107.59374999885924,
+            "right": 546.1192975622234,
+            "bottom": 223.5937524324779,
+            "centerX": 511.9843843339438,
+            "width": 70.4834451873146,
+            "height": 116.00000243361868
+          },
+          "expectedCenterX": 511.984375,
+          "expectedBaseline": 223.59375,
+          "centerError": 0.000009333943808087497,
+          "baselineError": 0.0000024324779133166885,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.9062500190126459
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 836.8325510241768,
+                "top": 50.00000001825214,
+                "right": 919.5538633326024,
+                "bottom": 166.0000011863891,
+                "centerX": 877.9999969350542,
+                "width": 82.72131230842558,
+                "height": 116.00000116813698
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.000003064945758524118,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.953125009268665,
+                "height": 0.9062500091260701
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 838.042754451624,
+                "top": 50.190163954593345,
+                "right": 919.2427552693198,
+                "bottom": 166.0000011863891,
+                "centerX": 878.0000312764515,
+                "width": 81.20000081769581,
+                "height": 115.80983723179577
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.00003127645152289915,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.5000002792540315,
+                "bottom": 0.953125009268665,
+                "height": 0.9047643533734044
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 837.4473509514731,
+                "top": 50.5704916744141,
+                "right": 918.8375157055102,
+                "bottom": 166.0000010335274,
+                "centerX": 878.0000402370134,
+                "width": 81.39016475403707,
+                "height": 115.42950935911331
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.00004023701342248387,
+              "baselineError": 0.000001033527411209434,
+              "normalized": {
+                "centerX": 0.5000003592590484,
+                "bottom": 0.9531250080744329,
+                "height": 0.9017930418680727
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 836.6488526084206,
+                "top": 50.38032773807289,
+                "right": 919.3701649168462,
+                "bottom": 166.0000010335274,
+                "centerX": 877.9999822490747,
+                "width": 82.72131230842558,
+                "height": 115.61967329545452
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.000017750925280779484,
+              "baselineError": 0.000001033527411209434,
+              "normalized": {
+                "centerX": 0.4999998415095957,
+                "bottom": 0.9531250080744329,
+                "height": 0.9032786976207384
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 837.4479738947307,
+                "top": 50.562196847924774,
+                "right": 920.2783447840568,
+                "bottom": 165.99999881132936,
+                "centerX": 878.0000097144139,
+                "width": 82.8303708893261,
+                "height": 115.43780196340458
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.000009714413863548543,
+              "baselineError": -0.0000011886706374752976,
+              "normalized": {
+                "centerX": 0.5000000867358381,
+                "bottom": 0.9531249907135106,
+                "height": 0.9018578278390983
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 836.5447107011622,
+                "top": 50.74959623528439,
+                "right": 923.3104612028769,
+                "bottom": 165.99999916952763,
+                "centerX": 878.0000701986032,
+                "width": 86.7657505017147,
+                "height": 115.25040293424323
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.00007019860322543536,
+              "baselineError": -8.30472373536395e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9531249935119346,
+                "height": 0.9003937729237752
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 839.1474955481206,
+                "top": 49.99999987907957,
+                "right": 920.2912751749942,
+                "bottom": 165.99999892996829,
+                "centerX": 877.9999412587326,
+                "width": 81.14377962687365,
+                "height": 115.99999905088872
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.000058741267366713146,
+              "baselineError": -0.0000010700317147893657,
+              "normalized": {
+                "centerX": 0.4999994755243985,
+                "bottom": 0.9531249916403772,
+                "height": 0.9062499925850681
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 837.1689369108118,
+                "top": 49.99999987907957,
+                "right": 922.0606971209129,
+                "bottom": 165.99999892996829,
+                "centerX": 877.9999734927119,
+                "width": 84.8917602101011,
+                "height": 115.99999905088872
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.00002650728811204317,
+              "baselineError": -0.0000010700317147893657,
+              "normalized": {
+                "centerX": 0.49999976332778473,
+                "bottom": 0.9531249916403772,
+                "height": 0.9062499925850681
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 841.6514773749088,
+                "top": 49.99999999885924,
+                "right": 912.1349225622234,
+                "bottom": 166.0000024324779,
+                "centerX": 878.0000093339438,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.000009333943808087497,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.500000083338784,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 841.7630601309513,
+                "top": 49.99999999885924,
+                "right": 912.2465053182659,
+                "bottom": 166.0000024324779,
+                "centerX": 877.9999114493053,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.00008855069472701871,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.4999992093687971,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 841.6558947943424,
+                "top": 49.99999999885924,
+                "right": 912.139339981657,
+                "bottom": 166.0000024324779,
+                "centerX": 878.0000034909136,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": 0.000003490913627501868,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.5000000311688717,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 822,
+                "y": 44,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 841.6532059096073,
+                "top": 49.99999999885924,
+                "right": 912.1366510969219,
+                "bottom": 166.0000024324779,
+                "centerX": 877.9999700188346,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 878,
+              "expectedBaseline": 166,
+              "centerError": -0.00002998116542585194,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.49999973231102296,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "zh-1280-dpr2",
+      "locale": "zh",
+      "width": 1280,
+      "height": 800,
+      "deviceScaleFactor": 2,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 119.2327880859375,
+          "scaleY": 119.2327880859375,
+          "outer": {
+            "x": 397.328125,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 412.16067602417684,
+            "top": 317.79687501825214,
+            "right": 494.8819883326024,
+            "bottom": 433.7968761863891,
+            "centerX": 453.3281219350542,
+            "width": 82.72131230842558,
+            "height": 116.00000116813698
+          },
+          "expectedCenterX": 453.328125,
+          "expectedBaseline": 433.796875,
+          "centerError": -0.000003064945815367537,
+          "baselineError": 0.0000011863891131724813,
+          "normalized": {
+            "centerX": 0.49999997263441237,
+            "bottom": 0.953125009268665,
+            "height": 0.9062500091260701
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 117.49919128417969,
+          "scaleY": 117.49919128417969,
+          "outer": {
+            "x": 770.65625,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 786.1042238947307,
+            "top": 318.3590718479248,
+            "right": 868.9345947840568,
+            "bottom": 433.79687381132936,
+            "centerX": 826.6562597144139,
+            "width": 82.8303708893261,
+            "height": 115.43780196340458
+          },
+          "expectedCenterX": 826.65625,
+          "expectedBaseline": 433.796875,
+          "centerError": 0.000009714413863548543,
+          "baselineError": -0.0000011886706374752976,
+          "normalized": {
+            "centerX": 0.5000000867358381,
+            "bottom": 0.9531249907135106,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 120.41722106933594,
+          "scaleY": 120.41722106933594,
+          "outer": {
+            "x": 583.984375,
+            "y": 311.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 603.6358523749088,
+            "top": 317.79687499885927,
+            "right": 674.1192975622234,
+            "bottom": 433.7968774324779,
+            "centerX": 639.9843843339438,
+            "width": 70.4834451873146,
+            "height": 116.00000243361865
+          },
+          "expectedCenterX": 639.984375,
+          "expectedBaseline": 433.796875,
+          "centerError": 0.000009333943808087497,
+          "baselineError": 0.0000024324779133166885,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.9062500190126457
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.4888010241768,
+                "top": 530.0000000182522,
+                "right": 1131.2101133326023,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562469350542,
+                "width": 82.72131230842547,
+                "height": 116.00000116813692
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000003064945758524118,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.953125009268665,
+                "height": 0.9062500091260697
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.699004451624,
+                "top": 530.1901639545933,
+                "right": 1130.8990052693198,
+                "bottom": 646.0000011863891,
+                "centerX": 1089.6562812764514,
+                "width": 81.20000081769581,
+                "height": 115.80983723179577
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000031276451409212314,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.5000002792540305,
+                "bottom": 0.953125009268665,
+                "height": 0.9047643533734044
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.103600951473,
+                "top": 530.5704916744141,
+                "right": 1130.4937657055102,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562902370133,
+                "width": 81.39016475403719,
+                "height": 115.42950935911324
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00004023701330879703,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.5000003592590474,
+                "bottom": 0.9531250080744327,
+                "height": 0.9017930418680722
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.3051026084206,
+                "top": 530.3803277380729,
+                "right": 1131.026414916846,
+                "bottom": 646.0000010335274,
+                "centerX": 1089.6562322490747,
+                "width": 82.72131230842547,
+                "height": 115.6196732954545
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000017750925280779484,
+              "baselineError": 0.0000010335273827877245,
+              "normalized": {
+                "centerX": 0.4999998415095957,
+                "bottom": 0.9531250080744327,
+                "height": 0.9032786976207383
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1049.1042238947307,
+                "top": 530.5621968479247,
+                "right": 1131.9345947840568,
+                "bottom": 645.9999988113294,
+                "centerX": 1089.6562597144139,
+                "width": 82.8303708893261,
+                "height": 115.4378019634047
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009714413863548543,
+              "baselineError": -0.0000011886705806318787,
+              "normalized": {
+                "centerX": 0.5000000867358381,
+                "bottom": 0.9531249907135111,
+                "height": 0.9018578278390992
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.200960701162,
+                "top": 530.7495962352843,
+                "right": 1134.966711202877,
+                "bottom": 645.9999991695277,
+                "centerX": 1089.6563201986032,
+                "width": 86.76575050171482,
+                "height": 115.25040293424331
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.00007019860322543536,
+              "baselineError": -8.304723451146856e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9531249935119348,
+                "height": 0.9003937729237759
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1050.8037455481206,
+                "top": 529.9999998790796,
+                "right": 1131.947525174994,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.6561912587326,
+                "width": 81.14377962687354,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.000058741267366713146,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.4999994755243985,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1048.8251869108117,
+                "top": 529.9999998790796,
+                "right": 1133.716947120913,
+                "bottom": 645.9999989299683,
+                "centerX": 1089.656223492712,
+                "width": 84.89176021010121,
+                "height": 115.99999905088873
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002650728811204317,
+              "baselineError": -0.0000010700316579459468,
+              "normalized": {
+                "centerX": 0.49999976332778473,
+                "bottom": 0.9531249916403777,
+                "height": 0.9062499925850682
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3077273749088,
+                "top": 529.9999999988593,
+                "right": 1123.7911725622234,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562593339438,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000009333943808087497,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.500000083338784,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.4193101309513,
+                "top": 529.9999999988593,
+                "right": 1123.902755318266,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6561614493053,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00008855069472701871,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.4999992093687971,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3121447943424,
+                "top": 529.9999999988593,
+                "right": 1123.795589981657,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562534909137,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": 0.000003490913741188706,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.5000000311688727,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 1033.65625,
+                "y": 524,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 1053.3094559096073,
+                "top": 529.9999999988593,
+                "right": 1123.792901096922,
+                "bottom": 646.0000024324779,
+                "centerX": 1089.6562200188346,
+                "width": 70.4834451873146,
+                "height": 116.00000243361865
+              },
+              "expectedCenterX": 1089.65625,
+              "expectedBaseline": 646,
+              "centerError": -0.00002998116542585194,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.49999973231102296,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126457
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "id": "en-1024-125pct-equivalent",
+      "locale": "en",
+      "width": 1024,
+      "height": 640,
+      "deviceScaleFactor": 1.25,
+      "zoomEquivalent": 1.25,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "previews": [
+        {
+          "id": "gpt",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 119.2327868852459,
+          "innerHeight": 119.2327868852459,
+          "scaleX": 119.2327880859375,
+          "scaleY": 119.2327880859375,
+          "outer": {
+            "x": 269.328125,
+            "y": 235.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 284.16067602417684,
+            "top": 241.79687501825214,
+            "right": 366.8819883326024,
+            "bottom": 357.7968761863891,
+            "centerX": 325.3281219350542,
+            "width": 82.72131230842558,
+            "height": 116.00000116813698
+          },
+          "expectedCenterX": 325.328125,
+          "expectedBaseline": 357.796875,
+          "centerError": -0.000003064945815367537,
+          "baselineError": 0.0000011863891131724813,
+          "normalized": {
+            "centerX": 0.49999997263441237,
+            "bottom": 0.953125009268665,
+            "height": 0.9062500091260701
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "deepseek",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 117.49919224555735,
+          "innerHeight": 117.49919224555735,
+          "scaleX": 117.49919128417969,
+          "scaleY": 117.49919128417969,
+          "outer": {
+            "x": 642.65625,
+            "y": 235.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 658.1042238947307,
+            "top": 242.35907184792478,
+            "right": 740.9345947840568,
+            "bottom": 357.79687381132936,
+            "centerX": 698.6562597144139,
+            "width": 82.8303708893261,
+            "height": 115.43780196340458
+          },
+          "expectedCenterX": 698.65625,
+          "expectedBaseline": 357.796875,
+          "centerError": 0.000009714413863548543,
+          "baselineError": -0.0000011886706374752976,
+          "normalized": {
+            "centerX": 0.5000000867358381,
+            "bottom": 0.9531249907135106,
+            "height": 0.9018578278390983
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        },
+        {
+          "id": "claude",
+          "frame": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "sourceSize": 1254,
+          "preserveAspectRatio": "xMidYMid meet",
+          "viewBox": "0 0 112 128",
+          "innerWidth": 120.41721854304636,
+          "innerHeight": 120.41721854304636,
+          "scaleX": 120.41722106933594,
+          "scaleY": 120.41722106933594,
+          "outer": {
+            "x": 455.984375,
+            "y": 235.796875,
+            "width": 112,
+            "height": 128
+          },
+          "visible": {
+            "left": 475.63585237490884,
+            "top": 241.79687499885924,
+            "right": 546.1192975622234,
+            "bottom": 357.7968774324779,
+            "centerX": 511.9843843339438,
+            "width": 70.4834451873146,
+            "height": 116.00000243361868
+          },
+          "expectedCenterX": 511.984375,
+          "expectedBaseline": 357.796875,
+          "centerError": 0.000009333943808087497,
+          "baselineError": 0.0000024324779133166885,
+          "normalized": {
+            "centerX": 0.500000083338784,
+            "bottom": 0.9531250190037337,
+            "height": 0.9062500190126459
+          },
+          "viewWidth": 1,
+          "viewHeight": 1
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 732.8325510241768,
+                "top": 58.00000001825214,
+                "right": 815.5538633326024,
+                "bottom": 174.0000011863891,
+                "centerX": 773.9999969350542,
+                "width": 82.72131230842558,
+                "height": 116.00000116813698
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.000003064945758524118,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.49999997263441287,
+                "bottom": 0.953125009268665,
+                "height": 0.9062500091260701
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 734.042754451624,
+                "top": 58.190163954593345,
+                "right": 815.2427552693198,
+                "bottom": 174.0000011863891,
+                "centerX": 774.0000312764515,
+                "width": 81.20000081769581,
+                "height": 115.80983723179577
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.00003127645152289915,
+              "baselineError": 0.0000011863891131724813,
+              "normalized": {
+                "centerX": 0.5000002792540315,
+                "bottom": 0.953125009268665,
+                "height": 0.9047643533734044
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 733.4473509514731,
+                "top": 58.5704916744141,
+                "right": 814.8375157055102,
+                "bottom": 174.0000010335274,
+                "centerX": 774.0000402370134,
+                "width": 81.39016475403707,
+                "height": 115.42950935911331
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.00004023701342248387,
+              "baselineError": 0.000001033527411209434,
+              "normalized": {
+                "centerX": 0.5000003592590484,
+                "bottom": 0.9531250080744329,
+                "height": 0.9017930418680727
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 119.2327868852459,
+              "innerHeight": 119.2327868852459,
+              "scaleX": 119.2327880859375,
+              "scaleY": 119.2327880859375,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 732.6488526084206,
+                "top": 58.38032773807289,
+                "right": 815.3701649168462,
+                "bottom": 174.0000010335274,
+                "centerX": 773.9999822490747,
+                "width": 82.72131230842558,
+                "height": 115.61967329545452
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.000017750925280779484,
+              "baselineError": 0.000001033527411209434,
+              "normalized": {
+                "centerX": 0.4999998415095957,
+                "bottom": 0.9531250080744329,
+                "height": 0.9032786976207384
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 733.4479738947307,
+                "top": 58.562196847924774,
+                "right": 816.2783447840568,
+                "bottom": 173.99999881132936,
+                "centerX": 774.0000097144139,
+                "width": 82.8303708893261,
+                "height": 115.43780196340458
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.000009714413863548543,
+              "baselineError": -0.0000011886706374752976,
+              "normalized": {
+                "centerX": 0.5000000867358381,
+                "bottom": 0.9531249907135106,
+                "height": 0.9018578278390983
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 732.5447107011622,
+                "top": 58.74959623528439,
+                "right": 819.3104612028769,
+                "bottom": 173.99999916952763,
+                "centerX": 774.0000701986032,
+                "width": 86.7657505017147,
+                "height": 115.25040293424323
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.00007019860322543536,
+              "baselineError": -8.30472373536395e-7,
+              "normalized": {
+                "centerX": 0.5000006267732431,
+                "bottom": 0.9531249935119346,
+                "height": 0.9003937729237752
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 735.1474955481206,
+                "top": 57.99999987907957,
+                "right": 816.2912751749942,
+                "bottom": 173.99999892996829,
+                "centerX": 773.9999412587326,
+                "width": 81.14377962687365,
+                "height": 115.99999905088872
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.000058741267366713146,
+              "baselineError": -0.0000010700317147893657,
+              "normalized": {
+                "centerX": 0.4999994755243985,
+                "bottom": 0.9531249916403772,
+                "height": 0.9062499925850681
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 117.49919224555735,
+              "innerHeight": 117.49919224555735,
+              "scaleX": 117.49919128417969,
+              "scaleY": 117.49919128417969,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 733.1689369108118,
+                "top": 57.99999987907957,
+                "right": 818.0606971209129,
+                "bottom": 173.99999892996829,
+                "centerX": 773.9999734927119,
+                "width": 84.8917602101011,
+                "height": 115.99999905088872
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.00002650728811204317,
+              "baselineError": -0.0000010700317147893657,
+              "normalized": {
+                "centerX": 0.49999976332778473,
+                "bottom": 0.9531249916403772,
+                "height": 0.9062499925850681
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          },
+          "expressions": [
+            {
+              "emotion": "idle",
+              "frame": [
+                0,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 737.6514773749088,
+                "top": 57.99999999885924,
+                "right": 808.1349225622234,
+                "bottom": 174.0000024324779,
+                "centerX": 774.0000093339438,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.000009333943808087497,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.500000083338784,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "happy",
+              "frame": [
+                1,
+                0,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 737.7630601309513,
+                "top": 57.99999999885924,
+                "right": 808.2465053182659,
+                "bottom": 174.0000024324779,
+                "centerX": 773.9999114493053,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.00008855069472701871,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.4999992093687971,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "concerned",
+              "frame": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 737.6558947943424,
+                "top": 57.99999999885924,
+                "right": 808.139339981657,
+                "bottom": 174.0000024324779,
+                "centerX": 774.0000034909136,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": 0.000003490913627501868,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.5000000311688717,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            },
+            {
+              "emotion": "thinking",
+              "frame": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "sourceSize": 1254,
+              "preserveAspectRatio": "xMidYMid meet",
+              "viewBox": "0 0 112 128",
+              "innerWidth": 120.41721854304636,
+              "innerHeight": 120.41721854304636,
+              "scaleX": 120.41722106933594,
+              "scaleY": 120.41722106933594,
+              "outer": {
+                "x": 718,
+                "y": 52,
+                "width": 112,
+                "height": 128
+              },
+              "visible": {
+                "left": 737.6532059096073,
+                "top": 57.99999999885924,
+                "right": 808.1366510969219,
+                "bottom": 174.0000024324779,
+                "centerX": 773.9999700188346,
+                "width": 70.4834451873146,
+                "height": 116.00000243361868
+              },
+              "expectedCenterX": 774,
+              "expectedBaseline": 174,
+              "centerError": -0.00002998116542585194,
+              "baselineError": 0.0000024324779133166885,
+              "normalized": {
+                "centerX": 0.49999973231102296,
+                "bottom": 0.9531250190037337,
+                "height": 0.9062500190126459
+              },
+              "viewWidth": 1,
+              "viewHeight": 1
+            }
+          ]
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    }
+  ],
+  "events": [
+    {
+      "scenario": {
+        "id": "en-1280",
+        "locale": "en",
+        "width": 1280,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "standard": true
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 1015.65625,
+        "y": 506,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 960.65625,
+        "y": 441,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 1033.65625,
+        "y": 524,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 1040,
+        "height": 800
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "en-390",
+        "locale": "en",
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 1,
+        "standard": true
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 226,
+        "y": 263,
+        "width": 126,
+        "height": 140
+      },
+      "dragged": {
+        "x": 171,
+        "y": 198,
+        "width": 126,
+        "height": 140
+      },
+      "pet": {
+        "x": 244,
+        "y": 281,
+        "width": 90,
+        "height": 104
+      },
+      "journal": {
+        "x": 48,
+        "y": 0,
+        "width": 342,
+        "height": 844
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "zh-1280",
+        "locale": "zh",
+        "width": 1280,
+        "height": 800,
+        "deviceScaleFactor": 1,
+        "standard": true
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 1015.65625,
+        "y": 506,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 960.65625,
+        "y": 441,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 1033.65625,
+        "y": 524,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 1040,
+        "height": 800
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "zh-390",
+        "locale": "zh",
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 1,
+        "standard": true
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 226,
+        "y": 263,
+        "width": 126,
+        "height": 140
+      },
+      "dragged": {
+        "x": 171,
+        "y": 198,
+        "width": 126,
+        "height": 140
+      },
+      "pet": {
+        "x": 244,
+        "y": 281,
+        "width": 90,
+        "height": 104
+      },
+      "journal": {
+        "x": 48,
+        "y": 0,
+        "width": 342,
+        "height": 844
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "zh-320-short-dpr2",
+        "locale": "zh",
+        "width": 320,
+        "height": 480,
+        "deviceScaleFactor": 2
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 72,
+        "y": 256,
+        "width": 126,
+        "height": 140
+      },
+      "dragged": {
+        "x": 127,
+        "y": 191,
+        "width": 126,
+        "height": 140
+      },
+      "pet": {
+        "x": 90,
+        "y": 274,
+        "width": 90,
+        "height": 104
+      },
+      "journal": {
+        "x": 48,
+        "y": 0,
+        "width": 272,
+        "height": 480
+      },
+      "dx": 55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "en-1024-short",
+        "locale": "en",
+        "width": 1024,
+        "height": 320,
+        "deviceScaleFactor": 1
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 804,
+        "y": 26,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 749,
+        "y": 91,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 822,
+        "y": 44,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 784,
+        "height": 320
+      },
+      "dx": -55,
+      "dy": 65
+    },
+    {
+      "scenario": {
+        "id": "zh-1280-dpr2",
+        "locale": "zh",
+        "width": 1280,
+        "height": 800,
+        "deviceScaleFactor": 2
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 1015.65625,
+        "y": 506,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 960.65625,
+        "y": 441,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 1033.65625,
+        "y": 524,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 1040,
+        "height": 800
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "id": "en-1024-125pct-equivalent",
+        "locale": "en",
+        "width": 1024,
+        "height": 640,
+        "deviceScaleFactor": 1.25,
+        "zoomEquivalent": 1.25
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 700,
+        "y": 34,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 645,
+        "y": 99,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 718,
+        "y": 52,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 784,
+        "height": 640
+      },
+      "dx": -55,
+      "dy": 65
+    }
+  ],
+  "errors": [],
+  "forbidden": [],
+  "screenshots": [
+    "en-1280-gpt.png",
+    "en-1280-deepseek.png",
+    "en-1280-claude.png",
+    "en-1280-chooser.png",
+    "en-390-gpt.png",
+    "en-390-deepseek.png",
+    "en-390-claude.png",
+    "en-390-chooser.png",
+    "zh-1280-gpt.png",
+    "zh-1280-deepseek.png",
+    "zh-1280-claude.png",
+    "zh-1280-chooser.png",
+    "zh-390-gpt.png",
+    "zh-390-deepseek.png",
+    "zh-390-claude.png",
+    "zh-390-chooser.png",
+    "zh-320-short-dpr2-deepseek.png",
+    "zh-320-short-dpr2-chooser.png",
+    "en-1024-short-deepseek.png",
+    "en-1024-short-chooser.png",
+    "zh-1280-dpr2-deepseek.png",
+    "zh-1280-dpr2-chooser.png",
+    "en-1024-125pct-equivalent-deepseek.png",
+    "en-1024-125pct-equivalent-chooser.png"
+  ],
+  "scope": "Real Edge rendering, frozen bilingual demo, optical sprite geometry, short windows, high DPI and 125% zoom-equivalent CSS viewport/DPR, synthetic placement blockers, no model/synchronization/personal data",
+  "spriteSha256": {
+    "gpt": "617c617de38d8442a9a3c0bfdc7821429018b186af360786a78698c51dee8577",
+    "deepseek": "736ad0f2a674698a6b125cb1e7b737cc3eafb70d8bd44e295e6e061ff3fd1f32",
+    "claude": "7cd41386180b9233dc4d38083831e82fa6dc484e14002f5c8959a582a02832e0"
+  },
+  "browserVersion": "158.0.4370.33"
+}

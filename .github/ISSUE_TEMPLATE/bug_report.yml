@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a reproducible VibeDays problem using synthetic evidence.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and expected behavior
+      description: Describe the user scenario and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic records. Do not attach private diaries, raw conversations or credentials.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit and channel
+      placeholder: v0.1.0, stable
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system, architecture and Node version
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized logs, screenshots and checks
+      description: State what was verified and what remains unknown. Security vulnerabilities belong in the private reporting channel.

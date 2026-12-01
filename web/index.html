@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-visual-scheme="classic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>VibeDays</title>
+  <link rel="icon" href="/favicon-light.svg" type="image/svg+xml" sizes="any">
+  <script src="/favicon.js" type="module"></script>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/project-colors.css">
+  <link rel="stylesheet" href="/visual-schemes/classic/style.css">
+  <link rel="stylesheet" href="/visual-schemes.css">
+  <script src="/loading.js" defer></script>
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <main class="page">
+    <div class="workspace">
+      <aside id="sidebar" class="sidebar" aria-label="Project navigation">
+        <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-label="Collapse projects" aria-expanded="true" aria-controls="projects project-search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg></button>
+        <header class="sidebar-head">
+          <h1 id="diary-title">VibeDays</h1>
+          <div class="status" id="status" data-state="idle">
+            <button id="sync" class="sync-button" type="button" aria-label="Sync diary" aria-describedby="status-detail" aria-controls="status-content" aria-expanded="false"><svg class="sync-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 7A7 7 0 0 0 4 4.6L2 7m0-4v4h4m-2.5 6A7 7 0 0 0 16 15.4l2-2.4m0 4v-4h-4"/></svg><span id="status-label">Connecting</span></button>
+            <div class="status-content" id="status-content" role="region" aria-label="Sync status" hidden><p id="status-detail"></p><button id="retry" hidden>Retry reading</button></div>
+          </div>
+        </header>
+        <section id="demo-banner" class="demo-banner" aria-label="Demo mode" hidden><span id="demo-name">Demo mode</span></section>
+        <label id="project-search" class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search" aria-label="Search projects or content" autocomplete="off"></label>
+        <nav id="projects" aria-label="Project list"></nav>
+      </aside>
+      <button id="sidebar-scrim" class="sidebar-scrim" type="button" aria-label="Close projects" tabindex="-1" hidden></button>
+      <section id="journal" class="journal" aria-label="Project diary" aria-busy="true">
+        <div id="loading" role="status" aria-live="polite">
+          <img id="loading-illustration" width="900" height="660" alt="" aria-hidden="true">
+          <span id="loading-label" class="sr-only">Loading…</span>
+        </div>
+        <div id="timeline-scroll" tabindex="0" aria-label="Scroll vertically for dates, horizontally for projects, or drag with the left mouse button"><div id="stage"><svg id="lines" aria-hidden="true"></svg><div id="bubbles"></div><div id="date-rail"></div></div></div>
+        <div class="timeline-overview">
+          <div class="sidebar-view"><h2 id="view-title"></h2><div class="latest-slot"><button id="latest" title="Go to the latest date">Today ↓</button></div></div>
+          <div class="minimap-wrap"><div id="minimap" tabindex="0" role="slider" aria-label="Timeline overview: click or drag to browse dates"><svg id="mini-svg" preserveAspectRatio="none" aria-hidden="true"></svg><div id="mini-shade"></div><time id="mini-from" class="mini-date"></time><time id="mini-to" class="mini-date"></time></div></div>
+        </div>
+        <p id="empty" hidden></p>
+      </section>
+    </div>
+    <p class="sr-only"><span id="range-label"></span><span id="boundary-label">Local time · Published diary dates are preserved</span></p>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+  </main>
+</body>
+</html>

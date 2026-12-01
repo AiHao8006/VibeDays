@@ -1,0 +1,46 @@
+{
+  "scenarios": [
+    {
+      "locale": "zh",
+      "width": 1280,
+      "versionRecovery": true,
+      "httpFailure": true,
+      "retryProgress": true,
+      "githubFailure": true,
+      "anchorPreserved": true,
+      "panelInViewport": true
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "versionRecovery": true,
+      "httpFailure": true,
+      "retryProgress": true,
+      "githubFailure": true,
+      "anchorPreserved": true,
+      "panelInViewport": true
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "versionRecovery": true,
+      "httpFailure": true,
+      "retryProgress": true,
+      "githubFailure": true,
+      "anchorPreserved": true,
+      "panelInViewport": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "versionRecovery": true,
+      "httpFailure": true,
+      "retryProgress": true,
+      "githubFailure": true,
+      "anchorPreserved": true,
+      "panelInViewport": true
+    }
+  ],
+  "errors": [],
+  "forbidden": []
+}

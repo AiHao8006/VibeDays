@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeDays History"
+  short_description: "Read work history for context and project handovers"
+  default_prompt: "Use $vibedays-history to read my recent work and expand relevant project history."

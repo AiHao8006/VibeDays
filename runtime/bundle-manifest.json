@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "node_version": "24.22.2",
+  "platforms": [
+    "win32-x64",
+    "darwin-arm64",
+    "darwin-x64"
+  ],
+  "archives": {
+    "win32-x64": {
+      "file": "node-v24.22.2-win-x64.zip",
+      "sha256": "ca1bff5d8ead13c9f2ea404a176db46bd430704d5b5113734049fa365e7799e2",
+      "member": "node-v24.22.2-win-x64/node.exe",
+      "license": "node-v24.22.2-win-x64/LICENSE"
+    },
+    "darwin-arm64": {
+      "file": "node-v24.22.2-darwin-arm64.tar.gz",
+      "sha256": "aa9549349e47dffaa42dcf95d6e06ade8c4bdafc980979883b88767670df385a",
+      "member": "node-v24.22.2-darwin-arm64/bin/node",
+      "license": "node-v24.22.2-darwin-arm64/LICENSE",
+      "archive_file": {
+        "path": "runtime/archives/node-v24.22.2-darwin-arm64.tar.gz",
+        "bytes": 53068959,
+        "sha256": "aa9549349e47dffaa42dcf95d6e06ade8c4bdafc980979883b88767670df385a"
+      },
+      "binary": {
+        "bytes": 122564432,
+        "sha256": "b6fb419f0f43bb2fbca273700294dd2f3b685a64b60e8417c295f47646a70e4a"
+      },
+      "license_file": {
+        "bytes": 157609,
+        "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+      }
+    },
+    "darwin-x64": {
+      "file": "node-v24.22.2-darwin-x64.tar.gz",
+      "sha256": "d5e336d588c45be0c37dbd52cc29895593009ca4997a77a1fd02815131ed0e52",
+      "member": "node-v24.22.2-darwin-x64/bin/node",
+      "license": "node-v24.22.2-darwin-x64/LICENSE",
+      "archive_file": {
+        "path": "runtime/archives/node-v24.22.2-darwin-x64.tar.gz",
+        "bytes": 54383415,
+        "sha256": "d5e336d588c45be0c37dbd52cc29895593009ca4997a77a1fd02815131ed0e52"
+      },
+      "binary": {
+        "bytes": 125722000,
+        "sha256": "bdcd4500054d48c9ec6058706795d91cac83e3e3eaced218434294d8f2fbf7fa"
+      },
+      "license_file": {
+        "bytes": 157609,
+        "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "runtime/archives/node-v24.22.2-darwin-arm64.tar.gz",
+      "bytes": 53068959,
+      "sha256": "aa9549349e47dffaa42dcf95d6e06ade8c4bdafc980979883b88767670df385a"
+    },
+    {
+      "path": "runtime/LICENSE-darwin-arm64",
+      "bytes": 157609,
+      "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+    },
+    {
+      "path": "runtime/archives/node-v24.22.2-darwin-x64.tar.gz",
+      "bytes": 54383415,
+      "sha256": "d5e336d588c45be0c37dbd52cc29895593009ca4997a77a1fd02815131ed0e52"
+    },
+    {
+      "path": "runtime/LICENSE-darwin-x64",
+      "bytes": 157609,
+      "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+    },
+    {
+      "path": "runtime/node.exe",
+      "bytes": 93922624,
+      "sha256": "1c331340fa6cac5e4294725959070a143fa0507195a78ad77eed7943f719aac9"
+    },
+    {
+      "path": "runtime/LICENSE",
+      "bytes": 160555,
+      "sha256": "ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9"
+    }
+  ]
+}

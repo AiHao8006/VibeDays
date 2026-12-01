@@ -1,0 +1,38 @@
+Use case: stylized-concept.
+Asset: one production transparent PNG sprite sheet, exactly two columns by two rows, four equal square cells.
+
+Input images and priority:
+Images 1 and 2 are the authoritative identity and costume references for the Chinese-community Claude girl originally designed by ZipZipPipe. Follow their actual orange straight hair, black ribbons, cream/black/orange long dress and book. They are NOT generic mood references.
+Image 3 is ONLY a chibi rendering/proportion and 2x2-layout reference. Do NOT copy the dragon girl's clothing, horns, wings, or identity.
+
+Create a faithful chibi adaptation of the Claude girl from Images 1 and 2, at the same 2.5-head-tall small-companion scale as Image 3.
+Identity requirements, kept in every cell:
+Long STRAIGHT copper-orange hair with long straight front locks and pointed bangs; slight natural bends only at the tips, NOT fluffy curls.
+Amber eyes and a composed, reserved, cool noble-lady expression.
+An orange many-petal sunburst flower hair ornament on the image-right side, backed by a clearly visible BLACK ribbon bow with ivory trailing strips.
+Cream high ruffled collar and blouse, black neck ribbon with orange sun-flower brooch.
+Black high corset waist with small gold buttons.
+A full floor-length layered ivory skirt with large BLACK lower side panels and a clearly distinct central ORANGE hanging panel; simplified small warm-orange embroidery. Long skirt reaches ankles. Small cream lace-up boots beneath.
+A CLOSED dark-brown book with a simple orange sunburst emblem, held securely against her chest in all cells. Keep book identical, clearly visible, and separate from hand silhouettes.
+Do not turn her into a brown-dress girl, a schoolgirl, a short-skirt girl, a curly-haired girl, or a generic princess.
+
+Expression and poses by cell:
+Top-left: idle cool reserved expression, book close to chest, free hand relaxed.
+Top-right: happy but restrained small smile, book held with one arm and free hand making a small polite wave.
+Bottom-left: concerned and attentive, gently softened eyebrows, free hand lightly touching the book.
+Bottom-right: thinking with a composed slight frown, one fingertip beneath chin, other arm holding book.
+No floating symbols needed; distinguish using face and hand pose.
+
+Style: polished small chibi anime cel shading, clean warm-brown line art, warm ivory/copper/black palette. Preserve the black/white/orange costume color blocks so identity reads at 90 px.
+Composition: one entire full-body character centered independently in EACH equal square cell; identical size, baseline and outfit across all four. Keep ample completely clear transparent margins on ALL sides of each cell; full hair bow, hands, boots and skirt inside each cell, no overlaps across the vertical or horizontal cell boundary. Same 2.5-head proportions as Image 3.
+Background: genuine alpha transparency. No scenery, no ground, no platform, no opaque shadow, no painted checkerboard, no labels, no letters, no watermark, no borders, no grid lines.
+
+Generated with built-in ImageGen on 2026-11-23 as a new chibi sprite adaptation of the established Chinese-community Claude design. Character design attribution: ZipZipPipe. The full-body and chibi community references were inspected and supplied directly to ImageGen; the GPT sprite was supplied only for rendering style, proportions, and sheet layout.
+
+Original character/source pointers:
+- ZipZipPipe, AI gijinka design collection: https://www.pixiv.net/artworks/148186519 (Claude p02 / third image).
+- ZipZipPipe, The big AIs and little AIs: https://www.bilibili.com/video/BV1tE9XBbErS/ (Claude sample around 00:17).
+
+Community reference inputs: supplied full-body and chibi identity images of the credited Claude design; reference rasters are not redistributed.
+
+This generated derivative sprite is provided under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ . Original character/design rights remain with their respective authors. This derivative notice does not assert a blanket CC licence for every upstream reference; see ../CREDITS.md for the source-specific attribution and reuse evidence. No reference image is included in this character module. This is unofficial fan work with no affiliation or endorsement claim. Selecting this appearance does not select a model backend.

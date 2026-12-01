@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cursor genuine visible-message export v1",
+  "description": "Private input only. JSONL uses the metadata object on line one and one visible message per following line. The importer owns IDs, timezone assignment, fingerprints and coverage validation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "provenance", "messages"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["producer", "export_method", "exported_at", "coverage"],
+      "properties": {
+        "producer": { "const": "cursor" },
+        "export_method": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "exported_at": { "type": "string", "format": "date-time", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?(?:Z|[+-]\\d{2}:\\d{2})$" },
+        "coverage": { "enum": ["partial", "complete"] }
+      }
+    },
+    "messages": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 250000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "session_id", "timestamp", "role", "text", "project"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "maxLength": 500 },
+          "session_id": { "type": "string", "minLength": 1, "maxLength": 500 },
+          "timestamp": { "type": "string", "format": "date-time", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?(?:Z|[+-]\\d{2}:\\d{2})$" },
+          "role": { "enum": ["user", "assistant"] },
+          "text": { "type": "string", "minLength": 1 },
+          "project": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "name"],
+            "properties": {
+              "key": { "type": "string", "minLength": 1, "maxLength": 500 },
+              "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+              "path": { "type": "string", "minLength": 1, "maxLength": 2000 },
+              "repository": { "type": "string", "minLength": 1, "maxLength": 500 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

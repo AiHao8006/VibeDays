@@ -1,0 +1,96 @@
+{
+  "protocol_version": 1,
+  "source": {
+    "source_id": "cursor-example",
+    "kind": "cursor",
+    "label": "示例 Cursor 设备",
+    "writer_id": "example-writer-replace-with-local-writer-id",
+    "timezone": "Asia/Shanghai",
+    "day_boundary_hour": 4,
+    "day_boundary_version": "asia-shanghai-0400-v1"
+  },
+  "projects": [
+    {
+      "id": "project-example",
+      "name": "AIdiary",
+      "paths": [],
+      "repository": "github.com/aihao8006/aidiaryscripts"
+    }
+  ],
+  "days": [
+    {
+      "schema_version": 1,
+      "source_id": "cursor-example",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "day_boundary_hour": 4,
+      "day_boundary_version": "asia-shanghai-0400-v1",
+      "input_hash": "80fceb5fe03dc73513cf3007febd20aa3bd61c5ff34255e242dc205ec2fc02a4",
+      "generated_at": "2026-10-12T02:00:00Z",
+      "model": "producer-selected-model",
+      "reasoning_effort": "high",
+      "provisional": false,
+      "coverage": {
+        "status": "unknown",
+        "errors": []
+      },
+      "summary_version": "daily-facts-5",
+      "schema_hash": "bc73854f233a189326d78015b31c5ce24110cfef410d8b64c2079483b13ecc42",
+      "projects": [
+        {
+          "project_id": "project-example",
+          "project_name": "AIdiary",
+          "brief": "验证来自独立设备的摘要发布。",
+          "work": [
+            "开发来源采集接口"
+          ],
+          "results": [
+            "完成协议样例"
+          ],
+          "blockers": [],
+          "next_steps": [
+            "读取真实历史并概括"
+          ],
+          "source_refs": [
+            "producer-session-example"
+          ]
+        }
+      ]
+    }
+  ],
+  "display": {
+    "protocol_version": 1,
+    "source_id": "cursor-example",
+    "timezone": "Asia/Shanghai",
+    "day_boundary_hour": 4,
+    "day_boundary_version": "asia-shanghai-0400-v1",
+    "projects": [
+      {
+        "project_id": "project-example",
+        "kind": "external",
+        "repository": "github.com/aihao8006/aidiaryscripts",
+        "logical_project_id": "repo:github.com/aihao8006/aidiaryscripts",
+        "membership_status": "unknown",
+        "pinned": false,
+        "pinned_order": null,
+        "latest_activity": null,
+        "order": 0,
+        "codex_project_id": null
+      }
+    ],
+    "anchors": {
+      "2026-10-11": {
+        "project-example": {
+          "summary_hash": "df0a1e69c52128bfa9ad52cbbed3c7caf62d458a08f795d12661add726391335",
+          "input_hash": "80fceb5fe03dc73513cf3007febd20aa3bd61c5ff34255e242dc205ec2fc02a4",
+          "fraction": 0.5,
+          "source": "missing",
+          "approximate": false,
+          "count": 0,
+          "kind": "external",
+          "membership_status": "unknown"
+        }
+      }
+    }
+  }
+}

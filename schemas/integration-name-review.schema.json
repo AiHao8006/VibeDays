@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Focused project identity review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviews"],
+  "properties": {
+    "reviews": {
+      "type": "object", "additionalProperties": false, "required": [], "properties": {}
+    }
+  },
+  "$defs": {
+    "review": {
+        "type": "object", "additionalProperties": false,
+        "required": ["decision", "left_brief", "right_brief", "reason"],
+        "properties": {
+          "decision": {"type": "string", "enum": ["same", "distinct", "uncertain"]},
+          "left_brief": {"type": "integer", "minimum": -1, "maximum": 5},
+          "right_brief": {"type": "integer", "minimum": -1, "maximum": 5},
+          "reason": {"type": "string", "minLength": 1, "maxLength": 400}
+        }
+      }
+  }
+}

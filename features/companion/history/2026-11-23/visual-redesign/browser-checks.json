@@ -1,0 +1,429 @@
+{
+  "checks": [
+    {
+      "locale": "en",
+      "width": 1280,
+      "height": 800,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          }
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          }
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          }
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "height": 844,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          }
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          }
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          }
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "height": 800,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          }
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          }
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          }
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "height": 844,
+      "pngs": [
+        {
+          "id": "gpt",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "claude",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": "deepseek",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "characters": [
+        {
+          "id": "gpt",
+          "persisted": true,
+          "motion": {
+            "motion": "greet",
+            "animation": "companion-greet",
+            "activeAnimations": [
+              "companion-greet"
+            ]
+          }
+        },
+        {
+          "id": "deepseek",
+          "persisted": true,
+          "motion": {
+            "motion": "swim",
+            "animation": "companion-swim",
+            "activeAnimations": [
+              "companion-swim"
+            ]
+          }
+        },
+        {
+          "id": "claude",
+          "persisted": true,
+          "motion": {
+            "motion": "poise",
+            "animation": "companion-poise",
+            "activeAnimations": [
+              "companion-poise"
+            ]
+          }
+        }
+      ],
+      "backgroundAndPetMenu": true,
+      "tabAndEscape": true,
+      "noOverflow": true,
+      "dragPreservedOnPoll": true,
+      "refreshRepositions": true,
+      "resizeRepositions": true,
+      "reloadRepositionsAndDemoResets": true,
+      "demoStorageIsolated": true
+    }
+  ],
+  "events": [
+    {
+      "scenario": {
+        "locale": "en",
+        "width": 1280,
+        "height": 800
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 1015.65625,
+        "y": 506,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 960.65625,
+        "y": 441,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 1033.65625,
+        "y": 524,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 1040,
+        "height": 800
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "locale": "en",
+        "width": 390,
+        "height": 844
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 226,
+        "y": 263,
+        "width": 126,
+        "height": 140
+      },
+      "dragged": {
+        "x": 171,
+        "y": 198,
+        "width": 126,
+        "height": 140
+      },
+      "pet": {
+        "x": 244,
+        "y": 281,
+        "width": 90,
+        "height": 104
+      },
+      "journal": {
+        "x": 48,
+        "y": 0,
+        "width": 342,
+        "height": 844
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "locale": "zh",
+        "width": 1280,
+        "height": 800
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 1015.65625,
+        "y": 506,
+        "width": 148,
+        "height": 164
+      },
+      "dragged": {
+        "x": 960.65625,
+        "y": 441,
+        "width": 148,
+        "height": 164
+      },
+      "pet": {
+        "x": 1033.65625,
+        "y": 524,
+        "width": 112,
+        "height": 128
+      },
+      "journal": {
+        "x": 240,
+        "y": 0,
+        "width": 1040,
+        "height": 800
+      },
+      "dx": -55,
+      "dy": -65
+    },
+    {
+      "scenario": {
+        "locale": "zh",
+        "width": 390,
+        "height": 844
+      },
+      "step": "drag",
+      "beforeDrag": {
+        "x": 226,
+        "y": 263,
+        "width": 126,
+        "height": 140
+      },
+      "dragged": {
+        "x": 171,
+        "y": 198,
+        "width": 126,
+        "height": 140
+      },
+      "pet": {
+        "x": 244,
+        "y": 281,
+        "width": 90,
+        "height": 104
+      },
+      "journal": {
+        "x": 48,
+        "y": 0,
+        "width": 342,
+        "height": 844
+      },
+      "dx": -55,
+      "dy": -65
+    }
+  ],
+  "errors": [],
+  "forbidden": [],
+  "screenshots": [
+    "en-1280-gpt.png",
+    "en-1280-deepseek.png",
+    "en-1280-claude.png",
+    "en-1280-chooser.png",
+    "en-390-gpt.png",
+    "en-390-deepseek.png",
+    "en-390-claude.png",
+    "en-390-chooser.png",
+    "zh-1280-gpt.png",
+    "zh-1280-deepseek.png",
+    "zh-1280-claude.png",
+    "zh-1280-chooser.png",
+    "zh-390-gpt.png",
+    "zh-390-deepseek.png",
+    "zh-390-claude.png",
+    "zh-390-chooser.png"
+  ],
+  "scope": "Real Edge rendering, frozen bilingual demo, synthetic placement blockers, no model/synchronization/personal data",
+  "spriteSha256": {
+    "gpt": "617c617de38d8442a9a3c0bfdc7821429018b186af360786a78698c51dee8577",
+    "deepseek": "736ad0f2a674698a6b125cb1e7b737cc3eafb70d8bd44e295e6e061ff3fd1f32",
+    "claude": "7cd41386180b9233dc4d38083831e82fa6dc484e14002f5c8959a582a02832e0"
+  },
+  "browserVersion": "158.0.4370.33"
+}

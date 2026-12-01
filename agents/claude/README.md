@@ -1,0 +1,35 @@
+# Claude Code record endpoint
+
+This adapter reads ordinary Claude Code JSONL transcripts and supplies selected text to the shared model-free uploader. Claude remains the source platform regardless of the central processor's model. It adds no Claude model configuration, background service, credentials or environment-specific behavior.
+
+New endpoint enrollment requires the user's native-choice answer: last 7 days,
+last 30 days or all available records. Pass `--history 7d|30d|all` and keep the
+selected absolute start fixed on retries; registration time is not the default
+collection boundary. Previously enrolled endpoints can explicitly import
+history through `collector import-history --source <endpoint> --history
+7d|30d|all`, preserving identity and accepted checkpoints. See [initial history
+import](../../docs/INITIAL_HISTORY.md).
+
+## Enroll an actual source
+
+Register platform `claude` and the actual Claude Code configuration directory containing `projects/`, normally `~/.claude` or the user's explicit `CLAUDE_CONFIG_DIR`. The `claude-code` alias resolves to the same canonical platform. Use the public `collector configure --register` command with an absolute `recordRoot`; reuse any existing endpoint and its immutable enrollment baseline. Do not create an empty history directory or use the generic imported-export adapter for native transcripts.
+
+The operating Agent can be Codex or Claude Code: ask it to add the explicitly selected Claude Code endpoint for upload only, then verify the actual local root and submitted 7-day/30-day/all history choice. Opening a Claude conversation is optional. Reuse the established scripts installation and private diary repository; add the Claude endpoint through the shared collector without changing the existing main profile or processor. Do not enroll unrelated roots/accounts or bind Claude records to a Codex main source ID. Follow [the shared onboarding workflow](../../docs/ONBOARDING.md#add-an-agentdevice-to-an-existing-diary).
+
+One installation can upload Cursor, Claude and Codex through the existing main tray and uploader lease. On Windows/macOS all uploads run through that native owner; open/reuse it and follow reported restart requirements, with no external `collector watch`. Linux uses `collector once` or a user-started `collector watch`. A pure uploader needs no main profile, model or full diary clone. The selected central/main processor owns integration; Claude upload-only requires no Claude model/API login. Keep native directories read-only and private state inside the installation.
+
+## Native evidence and coverage
+
+Only `type: user/assistant` envelopes with matching `message.role`, stable native `uuid`/`sessionId` and timezone-qualified `timestamp` are eligible. Human text comes from string content or `text` blocks. Assistant text requires native `message.stop_reason: end_turn`; merely observing a final file row, a later prompt, a quiet file, a model name or a stopped process is insufficient. Missing/unknown completion is deferred without its body; interrupted/limited completion remains unfinished. A later final revision of the same native UUID becomes eligible without a new identity.
+
+Tool calls/results, reasoning blocks, system events, sidechain/subagent transcripts, injected/meta/compact/transcript-only messages, tool-generated user envelopes, known command/hook/notification envelopes and attachments are excluded. When native user-origin metadata is present, `promptSource` must be `typed`, `turnOrigin` must be `human` and structured `origin.kind` must be `human`; absent legacy origin fields do not invalidate otherwise eligible human text. Native injected wrapper bodies are stripped per text block, including wrappers following genuine human text. `cwd` supplies a hashed, path-free project identifier and directory basename; no absolute native path is published. Unsupported or malformed records and incomplete/oversized lines remain a partial source limitation. Native history is always partial account evidence.
+
+The reader streams fixed file snapshots twice with a 4 MiB maximum JSONL line, a fixed 1 MiB duplicate-membership filter, a maximum 100,000 repeated-key last-position entries, a bounded upload-sized candidate map and bounded body-free deferred metadata. Unique backlogs require no full-history identity map. Last native revisions and confirmed messages are resolved before the new-record budget; an older superseded revision cannot repeatedly occupy the prefix and starve newer messages. A backlog drains over subsequent accepted scans. Same-ID revisions retain the native key, and repeated unchanged input adds no messages. Source paths cannot follow links; cancellation interrupts discovery and parsing. There are no native-history writes or collection caches.
+
+The shared uploader rechecks redaction/truncation, queue and shard limits, endpoint ownership and exact accepted remote heads. Enrollment uses the submitted initial-history range and keeps its absolute start fixed; later scheduled scans recover newly available eligible records within that scope. Do not hand-edit a baseline backward or upload synthetic tests to obtain a first success. Use the public history-import action for an explicitly selected wider range on an existing endpoint. A no-new-input result is valid. In Linux guests/containers, use the standard Linux uploader to read local native transcripts directly; VM provisioning and lifecycle management are outside this adapter's contract.
+
+An externally synchronized transcript tree can include an optional `.vibedays-snapshot.json` freshness guard in its configuration root: `{"schema_version":1,"state":"ready","synchronized_at":"2026-11-24T00:00:00Z","expires_at":"2026-11-24T00:03:00Z"}`. The external synchronizer must publish `ready` only after a coherent snapshot and mark it unavailable while replacing files or after failure. Collection validates this bounded ordinary file before and after reading; non-ready/invalid guards fail with `CLAUDE_SNAPSHOT_UNAVAILABLE`, expired/future timestamps fail with `CLAUDE_SNAPSHOT_STALE`, and a changed/removed guard fails with `CLAUDE_SNAPSHOT_CHANGED`. An optional `snapshot_id` must be a lowercase SHA-256 manifest digest identifying the exact transcript content generation; when present, unchanged content may renew freshness timestamps during a scan, while a changed generation is rejected. Without it, the full marker content must remain unchanged. A native root without this marker needs no guard. External bridges, service installation and VM support are outside the adapter's contract.
+
+## Verification
+
+Run `node --test agents/claude/tests/*.test.mjs`, the shared record/Agent contract checks and the project test entrypoint. These isolated synthetic tests establish parser, privacy, bounds and recovery behavior, not native-device acquisition, Claude inference or GitHub acceptance. Verify real upload acceptance and central integration separately when authorized.

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Integrated diary facts with per-item sources",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["projects"],
+  "$defs": {
+    "sourceItems": { "type": "array", "maxItems": 24, "items": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 3, "maxLength": 209 } } },
+    "facts": { "type": "array", "maxItems": 24, "items": { "type": "string", "minLength": 1, "maxLength": 400 } }
+  },
+  "properties": {
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["project_id", "project_name", "brief", "work", "results", "blockers", "next_steps", "source_refs", "item_sources"],
+        "properties": {
+          "project_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+          "project_name": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "brief": { "type": "string", "minLength": 1, "maxLength": 280 },
+          "work": { "$ref": "#/$defs/facts" },
+          "results": { "$ref": "#/$defs/facts" },
+          "blockers": { "$ref": "#/$defs/facts" },
+          "next_steps": { "$ref": "#/$defs/facts" },
+          "source_refs": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1, "maxLength": 128 } },
+          "item_sources": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["brief", "work", "results", "blockers", "next_steps"],
+            "properties": {
+              "brief": { "$ref": "#/$defs/sourceItems" },
+              "work": { "$ref": "#/$defs/sourceItems" },
+              "results": { "$ref": "#/$defs/sourceItems" },
+              "blockers": { "$ref": "#/$defs/sourceItems" },
+              "next_steps": { "$ref": "#/$defs/sourceItems" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

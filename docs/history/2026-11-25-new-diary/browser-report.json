@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "locale": "zh",
+      "width": 1280,
+      "creation": true,
+      "orderedDetails": true,
+      "longFormFooter": true,
+      "keyboardSave": true,
+      "display": true,
+      "editIdentity": true,
+      "search": true,
+      "demoReset": true
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "creation": true,
+      "orderedDetails": true,
+      "longFormFooter": true,
+      "keyboardSave": true,
+      "display": true,
+      "editIdentity": true,
+      "search": true,
+      "demoReset": true
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "creation": true,
+      "orderedDetails": true,
+      "longFormFooter": true,
+      "keyboardSave": true,
+      "display": true,
+      "editIdentity": true,
+      "search": true,
+      "demoReset": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "creation": true,
+      "orderedDetails": true,
+      "longFormFooter": true,
+      "keyboardSave": true,
+      "display": true,
+      "editIdentity": true,
+      "search": true,
+      "demoReset": true
+    }
+  ],
+  "errors": [],
+  "forbidden": []
+}

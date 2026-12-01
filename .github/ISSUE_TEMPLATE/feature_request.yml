@@ -1,0 +1,18 @@
+name: Feature request
+description: Propose a concrete user-facing improvement.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: User scenario and problem
+      description: Describe who needs this and a concrete before/after example.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and tradeoffs
+      description: Include interaction/maintenance cost, alternatives considered and affected modules.
+    validations:
+      required: true

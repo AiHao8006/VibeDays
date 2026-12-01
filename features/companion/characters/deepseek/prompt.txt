@@ -1,0 +1,20 @@
+Use case: stylized-concept.
+Asset type: production transparent PNG sprite sheet for a small draggable Web companion, exactly two columns by two rows, four equal square cells.
+Inputs: image 1 (full body) and image 2 (chibi) are the actual CHARACTER IDENTITY references for the Chinese community DeepSeek whale girl / 蓝色大肥鱼. Image 3 (white-haired dragon girl 2x2 sheet) is ONLY a rendering-style, cute proportions and cell-layout reference. Do not reproduce the dragon girl's hair, horns, wings or clothes.
+Primary request: faithfully redraw the community's blue-haired MAID WHALE GIRL as a 2.5-head chibi humanoid girl, NOT a whale animal. She has a rounded expressive human face and visible human arms, hands, legs and shoes.
+Preserve identity from images 1 and 2: long flowing dark ocean-blue hair grading into pale cyan at the tips; one long curved ahoge; wide blue/aquamarine eyes; a pair of blue-white whale-fin ears at the sides of the head; white ruffled maid headband with a little blue bow; deep navy-and-white long-sleeve maid dress with a white ruffled apron, small blue WHALE PICTOGRAM near the bottom of the apron, restrained gold trim and little bows, dark neck bow with blue oval brooch; white socks and navy round-toed shoes; large dark-blue whale tail rising from BEHIND HER BODY with the full split tail fin always visible beside her. Keep the silhouette and recognisable clothes close to reference 2.
+Style: polished cute 2D anime cel shading with clean dark-blue soft outlines and clear shapes at 90px; match reference 3's sprite quality and chibi scale.
+Composition: square 2x2 sprite sheet. Each quadrant contains exactly one entire full-body same girl at the SAME scale and centered on exactly the same local cell center with comfortable genuine transparent margins. All hair, ahoge, headband, human feet and whale tail fully inside their own cell. Exactly four equal cells, no borders or grid. No separate duplicate character or animal.
+Top-left: idle, calm small smile, holding a SMALL white rice bowl at waist level with both human hands; keep most of apron visible.
+Top-right: happy, bright cheerful expression and human hand waving, other arm relaxed, NO bowl.
+Bottom-left: concerned, gently worried brows, one hand supporting a little rice bowl and the other hand lightly near chest, attentive and caring.
+Bottom-right: thinking, one human fingertip at chin, the other arm loosely folded, thoughtful blue eyes, NO bowl.
+Constraints: genuine transparent alpha background, preserve transparency. No opaque white background, no checkerboard painted into image, no backdrop, no text, no letters, no captions, no watermark, no logo wordmark. Only the small whale pictogram on apron as in identity references. No dragon horns, no dragon wings, no whale-animal body. Every expression retains the full hairstyle, maid outfit, fin ears and large visible whale tail.
+
+Generated with the built-in ImageGen tool on 2026-11-23 after checking the actual Chinese community reference art. This replaces the incorrect whale-animal interpretation with the community's humanoid blue-haired maid whale girl. GPT's existing sprite sheet was used only as a rendering-style and 2x2 layout reference.
+
+Character design credits and sources (community full-body/chibi reference inputs; no reference rasters redistributed):
+- Original whale-girl design / OC 溟月: 上善无形 (Bilibili). Original creator declaration: https://www.bilibili.com/opus/1231977657712771073 ; creator: https://space.bilibili.com/4456176
+- DeepSeek elements and navy-white maid redesign: ZipZipPipe (Bilibili), https://space.bilibili.com/4168597
+
+The source character design is credited above and distributed under CC BY-NC-SA 4.0 according to the original creator declarations. This generated derivative character artwork is shared under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ . Reference rasters remain in ignored local working storage and are not redistributed with this project. This is unofficial community fan artwork with no DeepSeek affiliation or endorsement. Selecting this appearance does not change the model backend.

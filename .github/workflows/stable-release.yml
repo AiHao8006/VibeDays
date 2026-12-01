@@ -1,0 +1,191 @@
+name: Stable release
+run-name: Stable v${{ inputs.version }} from ${{ inputs.candidate }}
+on:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: Full 40-character main commit SHA to validate and release
+        required: true
+        type: string
+      version:
+        description: Stable package.json version without v (for example 0.1.0)
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: stable-release
+  cancel-in-progress: false
+env:
+  RELEASE_CANDIDATE: ${{ inputs.candidate }}
+  RELEASE_VERSION: ${{ inputs.version }}
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    outputs:
+      candidate: ${{ steps.validate.outputs.candidate }}
+      version: ${{ steps.validate.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - name: Scan all reachable history for secrets
+        shell: bash
+        run: bash scripts/check-secrets.sh
+      - name: Delete expired temporary artifacts only
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/release-github.mjs cleanup
+      - id: validate
+        name: Pin candidate, immutable version and bounded storage
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ARTIFACT_BUDGET_BYTES: ${{ vars.ACTIONS_ARTIFACT_BUDGET_BYTES }}
+        run: node scripts/release-github.mjs validate
+  native:
+    needs: validate
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: win32
+            arch: x64
+          - os: macos-26
+            platform: darwin
+            arch: arm64
+          - os: macos-15-intel
+            platform: darwin
+            arch: x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.validate.outputs.candidate }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - name: Verify files users obtain directly from the repository
+        run: node scripts/verify-repository-bundle.mjs
+      - name: Complete discovered synthetic suite on repository binaries
+        run: node scripts/test.mjs --test-concurrency=4
+      - name: Build and smoke-test the final archive from the pinned repository
+        run: node scripts/ci-package.mjs --archive
+      - name: Verify source can rebuild the native launcher
+        run: node scripts/build-desktop.mjs --arch ${{ matrix.platform == 'darwin' && 'universal' || 'x64' }}
+      - name: Verify rebuilt launcher startup and shutdown
+        run: node --test --test-concurrency=1 tests/desktop-native.test.mjs
+      - name: Record architecture-specific verification
+        shell: bash
+        run: |
+          cp .local/distributions/*.verification.json .local/distributions/verification-${{ matrix.platform }}-${{ matrix.arch }}.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: matrix.arch != 'x64' || matrix.platform == 'win32'
+        with:
+          name: release-package-${{ matrix.platform }}-${{ matrix.arch }}
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+          path: |
+            .local/distributions/verification-${{ matrix.platform }}-${{ matrix.arch }}.json
+      - name: Preserve one universal macOS archive and the Windows archive
+        if: matrix.arch != 'x64' || matrix.platform == 'win32'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-package-archive-${{ matrix.platform }}
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+          path: .local/distributions/*.tar.gz
+  macos-final-archive:
+    needs: [validate, native]
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.validate.outputs.candidate }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: release-package-archive-darwin
+          path: .local/mac-release-assets
+      - name: Independently verify the exact Apple Silicon-produced universal archive on Intel
+        run: node scripts/ci-verify-archive.mjs
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-package-darwin-x64
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+          path: .local/mac-release-assets/verification-darwin-x64.json
+  linux:
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.validate.outputs.candidate }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - run: node scripts/check-boundaries.mjs
+      - name: Complete synthetic suite, including uploader and frontend contracts
+        run: node scripts/test.mjs --test-concurrency=4
+      - name: Package and check the clean Linux/WSL upload entrypoint
+        run: node scripts/ci-package.mjs --archive
+      - name: Record Linux verification
+        run: cp .local/distributions/*.verification.json .local/distributions/verification-linux-x64.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-package-linux
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
+          path: |
+            .local/distributions/*.tar.gz
+            .local/distributions/verification-linux-x64.json
+  publish:
+    needs: [validate, native, macos-final-archive, linux]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      # Release control comes from the trusted workflow revision, not an artifact.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.22.2'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: release-package-*
+          merge-multiple: true
+          path: .local/release-assets
+      - name: Verify assets, publish immutable version, then advance stable
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/release-github.mjs publish

@@ -1,0 +1,6 @@
+.heartbeat-decorated { isolation: isolate; }
+.heartbeat-lines { position: absolute; inset: 1px; width: calc(100% - 2px); height: calc(100% - 2px); z-index: -1; pointer-events: none; overflow: hidden; border-radius: inherit; }
+.heartbeat-lines.heartbeat-heading { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.heartbeat-wave-fill { stroke: none; }
+.heartbeat-wave-edge { fill: none; stroke: currentColor; stroke-width: 1px; stroke-opacity: .22; }
+.heartbeat-coverage { flex: none; margin-inline-start: 5px; opacity: .65; font-size: 10px; line-height: 1; cursor: help; }

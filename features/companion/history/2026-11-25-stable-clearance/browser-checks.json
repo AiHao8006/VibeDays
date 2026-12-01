@@ -1,0 +1,51 @@
+{
+  "keyboardScroll": {
+    "before": {
+      "left": "594px",
+      "scroll": 4094.28564453125,
+      "top": "436.286px"
+    },
+    "after": {
+      "left": "594px",
+      "scroll": 3865.142822265625,
+      "top": "436.286px"
+    }
+  },
+  "wheel": {
+    "before": {
+      "left": "348px",
+      "scrollTop": 3962.28564453125,
+      "top": "497px"
+    },
+    "after": {
+      "left": "348px",
+      "scrollTop": 3242.28564453125,
+      "top": "497px"
+    }
+  },
+  "pan": {
+    "before": {
+      "left": "348px",
+      "scrollTop": 3242.28564453125,
+      "top": "497px"
+    },
+    "after": {
+      "left": "348px",
+      "scrollTop": 3102.857177734375,
+      "top": "497px"
+    }
+  },
+  "todoResize": {
+    "before": {
+      "left": "24px",
+      "todoHeight": 132,
+      "top": "589.455px"
+    },
+    "after": {
+      "gap": 193.4553680419922,
+      "left": "24px",
+      "todoHeight": 148,
+      "top": "589.455px"
+    }
+  }
+}

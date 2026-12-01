@@ -1,0 +1,13 @@
+* text=auto eol=lf
+LICENSE -text -whitespace
+shared/*.LICENSE.txt -text -whitespace
+VibeDays.exe -text
+runtime/*.exe -text
+# Keep the official upstream license byte-for-byte, including its CRLF layout.
+runtime/LICENSE -text -whitespace
+scripts/*.sh text eol=lf
+
+VibeDays.app/** -text
+runtime/archives/*.tar.gz -text
+runtime/LICENSE-* -text -whitespace
+desktop/macos/* text eol=lf

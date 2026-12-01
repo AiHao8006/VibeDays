@@ -1,0 +1,168 @@
+/* Canvas: a cool slate workspace, crisp white diaries and one indigo accent.
+   Only shared presentation tokens, colors, edges, corners, shadows and empty
+   backgrounds change here; geometry, typography and content stay shared. */
+:root[data-visual-scheme="canvas"] {
+  --canvas-accent: #4f46e5;
+  --canvas-ring: #6366f13d;
+  --canvas-dot: #b8c0cf73;
+
+  --paper: #f4f6fa;
+  --paper-clear: #f4f6fa00;
+  --ink: #161b26;
+  --muted: #616a7e;
+  --soft: #e9edf4;
+  --edge: #e2e6ee;
+  --focus-ring: #6366f1;
+  --selection: #6366f12e;
+  --control-radius: 10px;
+
+  --sidebar-surface: #ffffff;
+  --sidebar-shadow: 12px 0 40px -16px #0f172a40;
+  --sidebar-handle-ink: #5d6577;
+  --search-edge: #e5e8ef;
+  --search-surface: #f3f5f9;
+  --search-active: #ffffff;
+  --search-shadow: none;
+  --placeholder: #687083;
+  --project-list-ink: #2a3140;
+  --project-list-hover: #f1f3f8;
+  --project-list-selected: #eceefc;
+  --project-list-selected-shadow: inset 0 0 0 1px #6366f114;
+  --sync-hover: #2a3140;
+  --sync-busy: #5b5ef4;
+  --sync-failed: #cf3a44;
+
+  --overview-fade: linear-gradient(90deg, var(--paper-clear), #f4f6faed 30%, var(--paper) 100%);
+  --overview-track: linear-gradient(90deg, transparent 48%, #cfd5e077 49%, #cfd5e077 51%, transparent 52%);
+  --overview-date: #f4f6fae8;
+  --overview-selection: #6366f112;
+  --overview-selection-edge: #6366f152;
+  --date-divider: transparent;
+  --date-ink: #3b4354;
+  --year-ink: #1d2430;
+  --snake-date-ink: #586073;
+  --body-ink: #4a5263;
+
+  --diary-surface: #ffffff;
+  --diary-edge: #e1e5ed;
+  --diary-edge-hover: #c9cdeb;
+  --diary-edge-raised: #d3d9e3;
+  --diary-divider: #edf0f5;
+  --diary-section-edge: #e9ecf2;
+  --diary-radius: 14px;
+  --diary-focus-radius: 10px;
+  --diary-shadow: 0 1px 2px #1018280d, 0 6px 18px -6px #10182817, inset 0 1px 0 #ffffff;
+  --diary-shadow-raised: 0 2px 5px #10182810, 0 16px 36px -10px #1018282e, inset 0 1px 0 #ffffff;
+  --endpoint-hover: #6366f140;
+
+  --floating-ink: #161b26;
+  --floating-muted: #646b7d;
+  --floating-edge: #dde2eacc;
+  --floating-divider: #e6e9f0;
+  --floating-frost: #ffffff29;
+  --floating-glass: #ffffffd4;
+  --floating-menu: #fffffff0;
+  --floating-field: #ffffff;
+  --floating-button: #ffffff;
+  --floating-hover: #0f172a0a;
+  --floating-accent: #4f46e5;
+  --floating-accent-hover: #4338ca;
+  --floating-accent-ink: #ffffff;
+  --floating-focus: #6366f1;
+  --floating-scrollbar: #c3c9d5;
+  --floating-button-edge: #cdd3de;
+  --floating-danger: #cf3a44;
+  --floating-danger-hover: #b3303a;
+  --floating-backdrop: #0f172a2e;
+  --floating-panel-radius: 20px;
+  --floating-short-panel-radius: 16px;
+  --floating-menu-radius: 12px;
+  --floating-popover-radius: 16px;
+  --floating-short-popover-radius: 14px;
+  --floating-field-radius: 10px;
+  --floating-button-radius: 10px;
+  --floating-option-radius: 8px;
+  --floating-blur: blur(20px) saturate(1.6);
+  --floating-field-shadow: 0 1px 2px #1018280a;
+  --floating-button-shadow: 0 1px 2px #1018280d;
+  --floating-accent-shadow: 0 1px 2px #10182833, inset 0 1px 0 #ffffff24;
+  --floating-shadow: 0 0 0 1px #0f172a0a, 0 2px 6px #0f172a0a, 0 18px 44px -12px #0f172a2e, 0 40px 80px -28px #0f172a26, inset 0 1px 0 #ffffffd9;
+  --floating-menu-shadow: 0 0 0 1px #0f172a08, 0 4px 10px -2px #0f172a14, 0 16px 36px -12px #0f172a29, inset 0 1px 0 #fffffff0;
+}
+
+/* The scheme's translucent tokens outrank Classic's fallbacks, so restate them. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root[data-visual-scheme="canvas"] { --floating-frost: #ffffff; --floating-glass: #ffffff; --floating-menu: #ffffff; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root[data-visual-scheme="canvas"] { --floating-frost: #ffffff; --floating-glass: #ffffff; --floating-menu: #ffffff; --floating-blur: none; }
+}
+
+/* A faint dot grid replaces day rules; the date rail, overview and Todo keep plain paper. */
+:root[data-visual-scheme="canvas"] #stage {
+  background: radial-gradient(circle at 1px 1px, var(--canvas-dot) 1px, transparent 1.25px) 11px 11px / 24px 24px, var(--paper);
+}
+
+:root[data-visual-scheme="canvas"] .todo-placement { background-color: var(--paper); }
+:root[data-visual-scheme="canvas"] .todo-document { border-top-color: var(--edge); }
+:root[data-visual-scheme="canvas"] .todo-header { background: #f4f6faed; }
+
+/* White stock with a quiet wash of the project's own color in one corner. */
+:root[data-visual-scheme="canvas"] .bubble {
+  --diary-surface: radial-gradient(120% 95% at 0 0, color-mix(in oklab, var(--project-color, #8b93a7) 7%, #ffffff) 0, #ffffff 58%);
+}
+
+/* The diary title carries a restrained ink-to-accent gradient. */
+:root[data-visual-scheme="canvas"] #diary-title {
+  background: linear-gradient(100deg, var(--ink) 35%, var(--canvas-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:root[data-visual-scheme="canvas"] .date-label.today { color: var(--canvas-accent); }
+:root[data-visual-scheme="canvas"] #latest:hover { color: var(--canvas-accent); }
+
+/* A selected project is tinted with its own color; All projects uses the accent tint. */
+:root[data-visual-scheme="canvas"] #projects button.selected[data-project-id] {
+  background: color-mix(in oklab, var(--project-color) 10%, #ffffff);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--project-color) 12%, transparent);
+}
+
+:root[data-visual-scheme="canvas"] .search:focus-within {
+  border-color: var(--focus-ring);
+  box-shadow: 0 0 0 4px var(--canvas-ring);
+}
+
+/* One accent edge and a translucent halo replace the doubled focus ring. */
+:root[data-visual-scheme="canvas"] .bubble-editor :is(input, textarea):focus-visible {
+  outline: 3px solid var(--canvas-ring);
+  outline-offset: 0;
+}
+
+:root[data-visual-scheme="canvas"] :is(.search input, .bubble-editor input, .bubble-editor textarea) { caret-color: var(--canvas-accent); }
+
+:root[data-visual-scheme="canvas"] :is(.bubble-editor .bubble-save, .project-colors-actions .project-colors-save) {
+  border-color: var(--floating-accent);
+  background: linear-gradient(180deg, #5b54ec, var(--floating-accent));
+  box-shadow: 0 1px 2px #4f46e540, inset 0 1px 0 #ffffff2e;
+}
+
+:root[data-visual-scheme="canvas"] :is(.bubble-editor .bubble-save, .project-colors-actions .project-colors-save):hover:not(:disabled) {
+  border-color: var(--floating-accent-hover);
+  background: linear-gradient(180deg, #4f46e5, var(--floating-accent-hover));
+}
+
+/* Modal backdrops soften the timeline instead of only dimming it. */
+:root[data-visual-scheme="canvas"] :is(.bubble-dialog-backdrop, .project-colors-backdrop) {
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+
+/* Text fill is not a forced property, so the title names the system text color itself. */
+@media (forced-colors: active) {
+  :root[data-visual-scheme="canvas"] #stage { background-image: none; }
+  :root[data-visual-scheme="canvas"] .bubble { --diary-surface: Canvas; }
+  :root[data-visual-scheme="canvas"] #diary-title { background: none; -webkit-text-fill-color: CanvasText; }
+}

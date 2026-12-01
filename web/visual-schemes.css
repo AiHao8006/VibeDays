@@ -1,0 +1,27 @@
+.visual-scheme-dialog { display: flex; flex-direction: column; width: min(860px, 100%); min-height: 0; overflow: hidden; }
+.visual-scheme-dialog > h2, .visual-scheme-dialog > .bubble-editor-state, .visual-scheme-dialog > .bubble-editor-buttons { flex-shrink: 0; }
+.visual-scheme-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 14px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px; margin: -4px; }
+.visual-scheme-options:empty { display: none; }
+.visual-scheme-dialog .visual-scheme-option {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 8px;
+  text-align: start;
+  background: var(--floating-field);
+}
+.visual-scheme-dialog .visual-scheme-option[aria-pressed="true"] {
+  border-color: var(--floating-accent);
+  box-shadow: inset 0 0 0 1px var(--floating-accent);
+}
+.visual-scheme-dialog .visual-scheme-option:hover:not([aria-pressed="true"], [aria-disabled="true"]) { box-shadow: var(--floating-button-shadow); }
+.visual-scheme-dialog .visual-scheme-option[aria-disabled="true"] { cursor: default; }
+.visual-scheme-dialog .visual-scheme-option:focus-visible { outline-offset: 2px; }
+.visual-scheme-preview { display: block; flex-shrink: 0; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: contain; border-radius: 4px; background: var(--paper); box-shadow: 0 0 0 1px var(--floating-divider); }
+.visual-scheme-name { padding: 0 5px 4px; font-weight: 600; overflow-wrap: anywhere; }
+.visual-scheme-dialog .bubble-editor-buttons { justify-content: flex-end; }
+.visual-scheme-dialog .bubble-editor-buttons button { width: auto; flex-basis: auto; }
+@media (max-width: 560px) {
+  .visual-scheme-options { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}

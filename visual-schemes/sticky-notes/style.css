@@ -1,0 +1,161 @@
+:root[data-visual-scheme="sticky-notes"] {
+  --paper: #f7f6f1;
+  --paper-clear: #f7f6f100;
+  --notebook-rule: #91856912;
+  --notebook-rule-feather: 1px;
+  --todo-rule: #91856918;
+  --ink: #302820;
+  --muted: #6d6053;
+  --soft: #eae1d4;
+  --edge: #d9cdbb;
+  --focus-ring: #766047;
+  --selection: #b3925c33;
+  --control-radius: 5px;
+
+  --sidebar-surface: #f8f6f0;
+  --sidebar-shadow: 8px 0 24px -13px #453b2a30;
+  --sidebar-handle-ink: #75644e;
+  --search-edge: #d9d2c3;
+  --search-surface: #fdfbf6;
+  --search-active: #fffdf9;
+  --search-shadow: inset 0 1px 1px #5a46280a;
+  --placeholder: #726354;
+  --project-list-ink: #41362c;
+  --project-list-hover: #f0ece3;
+  --project-list-selected: #ebe5da;
+  --project-list-selected-shadow: inset 0 0 0 1px #8c7a5414;
+  --sync-hover: #5f5142;
+  --sync-busy: #75644e;
+  --sync-failed: #753b32;
+
+  --overview-fade: linear-gradient(90deg, var(--paper-clear), #f7f6f1ed 44%, var(--paper) 100%);
+  --overview-track: linear-gradient(90deg, transparent 48%, #b5a58b55 49%, #b5a58b55 51%, transparent 52%);
+  --overview-date: #f7f6f1ed;
+  --overview-selection: #79644410;
+  --overview-selection-edge: #79644442;
+  --date-divider: transparent;
+  --date-ink: #584838;
+  --year-ink: #514333;
+  --snake-date-ink: #685747;
+  --body-ink: #554738;
+
+  --diary-edge: #8c7a542b;
+  --diary-edge-hover: #77664a64;
+  --diary-edge-raised: #8c7a5447;
+  --diary-divider: #987b4f32;
+  --diary-section-edge: #987b4f32;
+  --diary-radius: 4px 5px 8px 5px;
+  --diary-focus-radius: 3px;
+  --diary-shadow: 0 1px 2px #382e1e16, 1px 6px 11px -7px #382e1e49, inset 0 1px 0 #fff9;
+  --diary-shadow-raised: 0 1px 3px #382e1e24, 1px 9px 18px -10px #382e1e4d, inset 0 1px 0 #fffc;
+  --endpoint-hover: #765c3b42;
+
+  --floating-ink: #32281f;
+  --floating-muted: #6b5b4b;
+  --floating-edge: #d9d2c4;
+  --floating-divider: #ded7ca;
+  --floating-frost: #fbf9f3;
+  --floating-glass: linear-gradient(142deg, #fffdf8, #f8f5ee);
+  --floating-menu: linear-gradient(150deg, #fffdf8, #faf7f0);
+  --floating-field: #fffdf9;
+  --floating-button: #fcfaf5;
+  --floating-hover: #f0ebe1;
+  --floating-accent: #65503a;
+  --floating-accent-hover: #473725;
+  --floating-accent-ink: #fffcf6;
+  --floating-focus: #796047;
+  --floating-scrollbar: #a89984;
+  --floating-button-edge: #ab967b;
+  --floating-danger: #773e35;
+  --floating-danger-hover: #603027;
+  --floating-backdrop: #34271b24;
+  --floating-panel-radius: 10px;
+  --floating-short-panel-radius: 8px;
+  --floating-menu-radius: 7px;
+  --floating-popover-radius: 8px;
+  --floating-short-popover-radius: 7px;
+  --floating-field-radius: 6px;
+  --floating-button-radius: 5px;
+  --floating-option-radius: 4px;
+  --floating-blur: none;
+  --floating-field-shadow: inset 0 1px 1px #5a46280a;
+  --floating-button-shadow: 0 1px 1px #382e1e12;
+  --floating-accent-shadow: 0 1px 2px #382e1e33, inset 0 1px 0 #fff2;
+  --floating-shadow: 0 1px 3px #382e1e1c, 1px 12px 24px -9px #382e1e3e, 2px 24px 45px -24px #382e1e36, inset 0 1px 0 #fff9;
+  --floating-menu-shadow: 0 1px 2px #382e1e22, 1px 7px 16px -6px #382e1e34, inset 0 1px 0 #fffc;
+}
+
+/* Tile one soft rule instead of sampling hard stops across the entire timeline. */
+:root[data-visual-scheme="sticky-notes"] #stage {
+  background:
+    linear-gradient(to bottom,
+      transparent calc(100% - .5px - 2 * var(--notebook-rule-feather)),
+      var(--notebook-rule) calc(100% - .5px - var(--notebook-rule-feather)),
+      transparent calc(100% - .5px)
+    ) left top / 100% 32px repeat-y,
+    var(--paper);
+}
+
+/* Keep the faint band wide enough to sample on zoomed-out displays. */
+@media (max-resolution: .8dppx) {
+  :root[data-visual-scheme="sticky-notes"] { --notebook-rule-feather: 2.5px; }
+}
+
+@media (max-resolution: .4dppx) {
+  :root[data-visual-scheme="sticky-notes"] { --notebook-rule-feather: 4px; }
+}
+
+/* Todo has its own paper and follows the measured height of each entry. */
+:root[data-visual-scheme="sticky-notes"] .todo-placement { background-color: var(--paper); }
+:root[data-visual-scheme="sticky-notes"] .todo-document { border-top-color: var(--todo-rule); }
+:root[data-visual-scheme="sticky-notes"] .todo-row { position: relative; }
+:root[data-visual-scheme="sticky-notes"] .todo-row::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-bottom: 1px solid var(--todo-rule);
+  pointer-events: none;
+}
+
+:root[data-visual-scheme="sticky-notes"] #date-rail::before {
+  background:
+    linear-gradient(90deg, #786c5524, #786c550d 2px, #fff3 4px, transparent 8px),
+    linear-gradient(90deg, #f4f2eb calc(100% - var(--date-fade-width)), var(--paper-clear));
+}
+
+/* The shared project title and track carry the color. The stock keeps a trace of it. */
+:root[data-visual-scheme="sticky-notes"] .bubble {
+  --diary-surface:
+    linear-gradient(164deg, #fffdf7 16%, color-mix(in oklab, #fdfbf6 97%, var(--project-color, #b18c51)));
+}
+
+:root[data-visual-scheme="sticky-notes"] .bubble:not(.expanded)::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 auto;
+  width: 15px;
+  height: 12px;
+  pointer-events: none;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  background: linear-gradient(140deg, #fffdf8 42%, #f1ece1 60%, #9b8b693d 100%);
+}
+
+/* The existing stroke geometry gets a small highlight and contact shadow. */
+:root[data-visual-scheme="sticky-notes"] #lines [data-project-id] {
+  filter: saturate(.8) brightness(.88) drop-shadow(0 .65px .45px #4d3e2c48) drop-shadow(0 -.3px .2px #fff7);
+}
+
+:root[data-visual-scheme="sticky-notes"] #pause-arrow path {
+  stroke: #89765d;
+}
+
+:root[data-visual-scheme="sticky-notes"] .endpoint svg {
+  filter: saturate(.8) brightness(.9) drop-shadow(0 .6px .4px #4d3e2c35);
+}
+
+@media (forced-colors: active) {
+  :root[data-visual-scheme="sticky-notes"] #stage { background-image: none; }
+  :root[data-visual-scheme="sticky-notes"] .todo-row::after { content: none; }
+  :root[data-visual-scheme="sticky-notes"] #lines [data-project-id],
+  :root[data-visual-scheme="sticky-notes"] .endpoint svg { filter: none; }
+}

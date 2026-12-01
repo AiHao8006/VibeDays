@@ -1,0 +1,6 @@
+---
+description: VibeDays Cursor adapter and public diary workflow
+alwaysApply: true
+---
+
+For diary operations, read `.agents/skills/vibedays/SKILL.md` and `agents/cursor/README.md`. Use the public commands and the source's configured processing backend. For authorized code maintenance, follow `AGENTS.md` and `docs/CONTRIBUTING.md`. Framework implementation belongs in `agents/cursor/`; private records and runtime state remain project-local. Historical handovers are evidence, not current configuration defaults.

@@ -1,0 +1,167 @@
+{
+  "evidence": "Headless Edge, frozen demo, Chromium IME protocol; no physical Windows IME or personal data",
+  "cases": [
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "new project to content: first letter enters composition"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "Enter confirmation leaves the same cell ready for another IME replacement"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "ordinary typing still replaces the selected cell"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "horizontal navigation to an existing project accepts first-letter IME"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "F2 preserves caret editing and native text undo"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "vertical navigation keeps the new target ready for IME"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "selected cells retain page undo"
+    },
+    {
+      "locale": "zh",
+      "width": 1280,
+      "name": "Tab focus is IME-ready before the next key"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "new project to content: first letter enters composition"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "Enter confirmation leaves the same cell ready for another IME replacement"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "ordinary typing still replaces the selected cell"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "horizontal navigation to an existing project accepts first-letter IME"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "F2 preserves caret editing and native text undo"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "vertical navigation keeps the new target ready for IME"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "selected cells retain page undo"
+    },
+    {
+      "locale": "zh",
+      "width": 390,
+      "name": "Tab focus is IME-ready before the next key"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "new project to content: first letter enters composition"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "Enter confirmation leaves the same cell ready for another IME replacement"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "ordinary typing still replaces the selected cell"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "horizontal navigation to an existing project accepts first-letter IME"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "F2 preserves caret editing and native text undo"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "vertical navigation keeps the new target ready for IME"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "selected cells retain page undo"
+    },
+    {
+      "locale": "en",
+      "width": 1280,
+      "name": "Tab focus is IME-ready before the next key"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "new project to content: first letter enters composition"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "Enter confirmation leaves the same cell ready for another IME replacement"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "ordinary typing still replaces the selected cell"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "horizontal navigation to an existing project accepts first-letter IME"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "F2 preserves caret editing and native text undo"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "vertical navigation keeps the new target ready for IME"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "selected cells retain page undo"
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "name": "Tab focus is IME-ready before the next key"
+    }
+  ],
+  "errors": [],
+  "passed": 32
+}

@@ -1,0 +1,22 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"AIdiary public integration manifest v1",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","operation","integration_version","version","digest","input_hash","source_digests","model","reasoning_effort","created_by","generated_at","dates","receipt_ids","parent_versions"],
+  "properties":{
+    "schema_version":{"const":1},"operation":{"const":"refresh"},"integration_version":{"enum":["luna-integration-1","grok-integration-1","composer-integration-1"]},
+    "version":{"type":"string","pattern":"^(luna|grok|composer)-[0-9a-f]{24}$"},"digest":{"$ref":"#/$defs/hash"},"input_hash":{"$ref":"#/$defs/hash"},
+    "source_digests":{"type":"object","propertyNames":{"pattern":"^[a-z0-9][a-z0-9-]{0,79}$"},"additionalProperties":{"$ref":"#/$defs/hash"}},
+    "model":{"anyOf":[{"type":"string","pattern":"^gpt-[0-9]+(?:\\.[0-9]+)*-luna(?:-[0-9]{4}-[0-9]{2}-[0-9]{2})?$"},{"enum":["grok-4.7","composer-2.5"]}]},"reasoning_effort":{"enum":["high","low","default"]},"created_by":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]{0,79}$"},
+    "generated_at":{"type":"string","format":"date-time"},
+    "dates":{"type":"array","uniqueItems":true,"items":{"type":"string","format":"date"}},
+    "receipt_ids":{"type":"array","uniqueItems":true,"items":{"type":"string","pattern":"^[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$"}},
+    "parent_versions":{"type":"array","uniqueItems":true,"items":{"type":"string","pattern":"^(luna|grok|composer)-[0-9a-f]{24}$"}}
+  },
+  "oneOf":[
+    {"properties":{"model":{"type":"string","pattern":"^gpt-[0-9]+(?:\\.[0-9]+)*-luna(?:-[0-9]{4}-[0-9]{2}-[0-9]{2})?$"},"reasoning_effort":{"const":"high"},"integration_version":{"const":"luna-integration-1"},"version":{"pattern":"^luna-"}}},
+    {"properties":{"model":{"const":"grok-4.7"},"reasoning_effort":{"const":"low"},"integration_version":{"const":"grok-integration-1"},"version":{"pattern":"^grok-"}}},
+    {"properties":{"model":{"const":"composer-2.5"},"reasoning_effort":{"const":"default"},"integration_version":{"const":"composer-integration-1"},"version":{"pattern":"^composer-"}}}
+  ],
+  "$defs":{"hash":{"type":"string","pattern":"^[0-9a-f]{64}$"}}
+}

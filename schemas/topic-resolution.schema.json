@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Legal semantic destinations for free topic rows",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assignments"
+  ],
+  "properties": {
+    "assignments": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {}
+    }
+  }
+}

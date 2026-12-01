@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">VibeDays 代码架构：一个核心，按契约扩展</title>
+  <desc id="desc">主线由上向下：Web、命令和托盘入口由 app 应用层装配，进入 core 日记核心，负责上传、整合和同步。核心调用 agents 的采集契约，通过 processing 统一入口选择模型后端；features 可选功能按需接入应用宿主，不是主线的必经步骤。visual-schemes 外观模块仅由 Web 加载。连线统一表示调用或加载。各模块细节见配套架构说明。</desc>
+  <defs>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#416bea"/><stop offset="1" stop-color="#7159cc"/></linearGradient>
+    <marker id="main-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#456acb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="module-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#77879d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#20334c;text-anchor:middle}
+      .title{font-size:42px;font-weight:700;text-anchor:start}.lead{font-size:27px;fill:#68778d;text-anchor:start}
+      .name{font-size:31px;font-weight:700}.note{font-size:25px;fill:#69788d}.path{font:25px Consolas,monospace;fill:#69788d}
+      .main{fill:none;stroke:#456acb;stroke-width:4;stroke-linecap:round;marker-end:url(#main-arrow)}
+      .module{fill:none;stroke:#77879d;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#module-arrow)}
+      .icon{fill:none;stroke:#456acb;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1440" height="900" fill="#fcfcfa"/>
+  <text x="60" y="80" class="title">代码架构</text>
+  <text x="60" y="125" class="lead">一个核心，按契约接入独立模块</text>
+  <!-- 唯一纵向主线：入口 → app → core。 -->
+  <path class="main" d="M720 323V340"/>
+  <path class="main" d="M720 444V490"/>
+  <!-- 扩展分支不构成必经流水线。 -->
+  <path class="module" d="M557 650H362"/>
+  <text x="453" y="619" class="note">调用采集</text>
+  <path class="module" d="M883 650H1078"/>
+  <text x="985" y="619" class="note">统一调用</text>
+  <path class="module" d="M875 397C960 397 1020 430 1115 430" stroke-dasharray="7 9"/>
+  <text x="998" y="384" class="note">按需启用</text>
+  <!-- 外观仅连 Web。 -->
+  <path class="module" d="M824 222H1085"/>
+  <text x="952" y="192" class="note">加载外观</text>
+  <g class="icon">
+    <rect x="641" y="171" width="158" height="98" rx="14" fill="#f0f4ff"/>
+    <path d="M641 199h158m-136-14h1m12 0h1m12 0h1M660 219h16v30h-16Zm31 0h87m-87 15h73m-73 15h50"/>
+  </g>
+  <text x="720" y="310" class="name">Web 前端</text>
+  <circle cx="350" cy="222" r="54" fill="#edf0f5"/>
+  <g fill="none" stroke="#77879d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M322 204h56v38h-56Zm11 10 9 9-9 9m18 0h13"/>
+  </g>
+  <text x="350" y="310" class="name">命令 · 托盘</text>
+  <path class="module" d="M416 222C505 222 470 397 555 397"/>
+  <circle cx="1175" cy="222" r="74" fill="#f2ebda"/>
+  <g fill="none" stroke="#ad8952" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M1207 214c0-27-26-43-50-32-28 13-35 54-12 67 14 8 22-4 18-14-6-13 12-19 22-13 13 8 22 3 22-8Z"/>
+    <circle cx="1150" cy="209" r="4"/><circle cx="1165" cy="194" r="4"/><circle cx="1186" cy="197" r="4"/>
+  </g>
+  <text x="1175" y="331" class="name">外观模块</text>
+  <rect x="565" y="349" width="310" height="95" rx="47.5" fill="#edf2fc"/>
+  <text x="720" y="386" class="name">应用装配</text>
+  <text x="720" y="424" class="path">app/</text>
+  <!-- 核心拥有最强视觉权重。 -->
+  <circle cx="720" cy="650" r="163" fill="#e9edfc"/>
+  <circle cx="720" cy="650" r="146" fill="url(#core)"/>
+  <text x="720" y="625" style="font-size:40px;font-weight:700;fill:#fff">日记核心</text>
+  <text x="720" y="670" style="font:28px Consolas,monospace;fill:#fff">core/</text>
+  <text x="720" y="720" style="font-size:25px;fill:#fff">上传 · 整合 · 同步</text>
+  <circle cx="265" cy="650" r="83" fill="#edf2fc"/>
+  <g class="icon">
+    <path d="M224 620h76v48h-40l-19 15v-15h-17Z" fill="#fff"/>
+    <path d="M242 638h40m-40 15h27m23-43h20v49"/>
+  </g>
+  <text x="265" y="779" class="name">来源适配</text>
+  <text x="265" y="817" class="path">agents/</text>
+  <circle cx="1175" cy="650" r="83" fill="#e8f3ef"/>
+  <g fill="none" stroke="#288771" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1156 613v19m38-19v19m-48 0h58v18a29 29 0 0 1-58 0Zm29 47v17m-18 0h36"/>
+  </g>
+  <text x="1175" y="779" class="name">模型后端</text>
+  <text x="1175" y="817" class="path">processing/</text>
+  <circle cx="1175" cy="430" r="48" fill="#efe9f6"/>
+  <path d="M1149 413h15c-8-17 23-17 15 0h19v16c17-8 17 23 0 15v15h-18c8 17-23 17-15 0h-16v-15c-17 8-17-23 0-15Z" fill="none" stroke="#8967ae" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="1175" y="521" class="name">可选功能</text>
+  <text x="1175" y="555" class="path">features/</text>
+</svg>

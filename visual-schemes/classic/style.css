@@ -1,0 +1,93 @@
+/* The default palette and finish are also the fallback for optional schemes. */
+:root {
+  --paper: #fafafa;
+  --paper-clear: #fafafa00;
+  --ink: #292929;
+  --muted: #707070;
+  --soft: #efefef;
+  --edge: #e7e7e7;
+  --focus-ring: #898989;
+  --selection: #2929291f;
+  --control-radius: 9px;
+
+  --sidebar-surface: #ffffff55;
+  --sidebar-shadow: 8px 0 30px -14px #00000030;
+  --sidebar-handle-ink: #777;
+  --search-edge: #e3e3e3;
+  --search-surface: #ffffffb8;
+  --search-shadow: inset 0 1px 1px #00000005;
+  --search-active: white;
+  --placeholder: #737373;
+  --project-list-ink: #393939;
+  --project-list-hover: #0000000a;
+  --project-list-selected: #0000000f;
+  --project-list-selected-shadow: inset 0 0 0 1px #00000005;
+  --sync-hover: #787878;
+  --sync-busy: #8e8e8e;
+  --sync-failed: #333333;
+
+  --overview-fade: linear-gradient(90deg, #fafafa00, #fafafaed 30%, var(--paper) 100%);
+  --overview-track: linear-gradient(90deg, transparent 48%, #dedede55 49%, #dedede55 51%, transparent 52%);
+  --overview-date: #fafafae8;
+  --overview-selection: #9595950c;
+  --overview-selection-edge: #95959528;
+  --date-divider: #e3e3e355;
+  --date-ink: #474747;
+  --year-ink: #555555;
+  --snake-date-ink: #676767;
+  --body-ink: #595959;
+
+  --diary-surface: linear-gradient(145deg, #ffffff, #fdfdfd);
+  --diary-edge: #0000000f;
+  --diary-edge-hover: #0000001a;
+  --diary-edge-raised: #00000017;
+  --diary-divider: #00000008;
+  --diary-section-edge: #ededed;
+  --diary-radius: 16px;
+  --diary-focus-radius: 11px;
+  --diary-shadow: 0 1px 2px #00000007, 0 6px 18px -8px #00000014, inset 0 1px 0 #ffffff;
+  --diary-shadow-raised: 0 2px 4px #00000008, 0 14px 30px -12px #0000001f, inset 0 1px 0 #ffffff;
+  --endpoint-hover: #29292915;
+
+  --floating-ink: #222222;
+  --floating-muted: #666666;
+  --floating-edge: #ffffffc9;
+  --floating-divider: #00000014;
+  --floating-frost: #ffffff14;
+  --floating-glass: #ffffffdc;
+  --floating-menu: #fffffff2;
+  --floating-field: #ffffffd9;
+  --floating-button: #fdfdfdb3;
+  --floating-hover: #0000000a;
+  --floating-accent: #303030;
+  --floating-accent-hover: #171717;
+  --floating-accent-ink: #ffffff;
+  --floating-focus: #777777;
+  --floating-scrollbar: #bcbcbc;
+  --floating-button-edge: #bdbdbd;
+  --floating-danger: #333333;
+  --floating-danger-hover: #565656;
+  --floating-backdrop: #00000014;
+  --floating-panel-radius: 22px;
+  --floating-short-panel-radius: 18px;
+  --floating-menu-radius: 12px;
+  --floating-popover-radius: 16px;
+  --floating-short-popover-radius: 14px;
+  --floating-field-radius: 12px;
+  --floating-button-radius: 9px;
+  --floating-option-radius: 7px;
+  --floating-blur: blur(16px) saturate(0);
+  --floating-field-shadow: inset 0 1px 1px #00000005;
+  --floating-button-shadow: 0 1px 2px #00000008;
+  --floating-accent-shadow: 0 1px 2px #0000001f, inset 0 1px 0 #ffffff1f;
+  --floating-shadow: 0 0 0 1px #00000009, 0 2px 5px #00000008, 0 12px 30px -8px #00000018, 0 28px 56px -18px #0000001c, inset 0 1px 0 #ffffffed;
+  --floating-menu-shadow: 0 0 0 1px #00000008, 0 2px 4px #0000000a, 0 10px 28px -8px #0000001f, inset 0 1px 0 #ffffffd9;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --floating-frost: #ffffff; --floating-glass: #ffffff; --floating-menu: #ffffff; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root { --floating-frost: #ffffff; --floating-glass: #ffffff; --floating-menu: #ffffff; --floating-blur: none; }
+}

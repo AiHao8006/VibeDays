@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"
+     viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">VibeDays — Day Card</title>
+  <desc id="desc">A diary card with an asymmetric daily activity area,
+    suspended on a timeline between a square start node and circular end node.</desc>
+  <!-- Transparent background. Hand-authored vector paths; no embedded raster image.
+       Edit the ink group's stroke, activity-area fill, or the named paths independently. -->
+  <g id="activity-area" fill="#B8B8B6">
+    <path d="M13.5 39.8
+      C16.2 38.2 17.5 35.3 20.2 35.3
+      C23 35.3 24.5 38.6 28.7 38.6
+      C33.2 38.6 35.4 30.4 39.6 30.4
+      C43.7 30.4 46.2 37.2 50.5 38.6
+      V40 Q50.5 42.5 48 42.5
+      H16
+      Q13.5 42.5 13.5 40 Z"/>
+  </g>
+  <g id="ink" fill="none" stroke="#F1F1EF" stroke-width="2.4"
+     stroke-linecap="round" stroke-linejoin="round">
+    <g id="timeline">
+      <path id="timeline-stems" d="M25 12.5 V18 M25 45 V51.5"/>
+      <rect id="day-start" x="21.5" y="5.5" width="7" height="7" rx=".7"/>
+      <circle id="day-end" cx="25" cy="55" r="3.5"/>
+    </g>
+    <path id="diary-card" d="M16 18 H48
+      C51 18 53 20 53 23 V40 C53 43 51 45 48 45
+      H16
+      C13 45 11 43 11 40 V23 C11 20 13 18 16 18 Z"/>
+    <path id="header-line" d="M16.5 23.4 H27.5"/>
+  </g>
+</svg>

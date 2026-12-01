@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="title desc">
+  <title id="title">VibeDays 数据架构：多端汇集，一份日记</title>
+  <desc id="desc">各设备无模型上传聊天文字到同一个私有 GitHub 数据仓库。仓库之外的中央整合调用模型，将原始记录整合为已发布日记，前端读取展示。人的修改独立存入同一仓库，由前端读写，并优先约束后续整合。GitHub 只存储数据，不执行模型。</desc>
+  <defs>
+    <linearGradient id="ai" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#416bea"/><stop offset="1" stop-color="#7159cc"/></linearGradient>
+    <marker id="blue-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#456acb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="green-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 2 10 6 2 10" fill="none" stroke="#248574" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#20334c;text-anchor:middle}
+      .title{font-size:42px;font-weight:700;text-anchor:start}.lead{font-size:27px;fill:#68778d;text-anchor:start}
+      .name{font-size:31px;font-weight:700}.note{font-size:25px;fill:#69788d}.green{fill:#248574}
+      .line{fill:none;stroke:#456acb;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#blue-arrow)}
+      .human{fill:none;stroke:#248574;stroke-width:3;stroke-linecap:round;marker-end:url(#green-arrow)}
+      .icon{fill:none;stroke:#456acb;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1440" height="880" fill="#fcfcfa"/>
+  <text x="60" y="80" class="title">数据架构</text>
+  <text x="60" y="125" class="lead">多端汇集，一份日记</text>
+  <!-- 仓库边界只包围数据，模型位于边界之外。 -->
+  <path d="M414 350H1078C1156 350 1190 403 1190 473V682C1190 752 1147 780 1080 780H425C359 780 330 739 330 680V458C330 386 357 350 414 350Z" fill="#edf3f2"/>
+  <text x="760" y="825" class="name">同一个私有 GitHub 仓库</text>
+  <!-- 主线始终向右：聊天 → 原始记录 → 模型 → 日记 → 前端。 -->
+  <path class="line" d="M235 457H414"/>
+  <text x="321" y="426" class="note">无模型上传</text>
+  <path class="line" d="M500 389C520 290 620 220 690 220"/>
+  <path class="line" d="M870 220C950 220 1045 289 1045 389"/>
+  <path class="line" d="M1120 457H1230"/>
+  <text x="1175" y="426" class="note">读取</text>
+  <g class="icon">
+    <path d="M67 343h104a12 12 0 0 1 12 12v61a12 12 0 0 1-12 12h-64l-24 18v-18H67a12 12 0 0 1-12-12v-61a12 12 0 0 1 12-12Z" fill="#f0f4ff"/>
+    <path d="M103 383h104a12 12 0 0 1 12 12v61a12 12 0 0 1-12 12h-64l-24 18v-18h-16a12 12 0 0 1-12-12v-61a12 12 0 0 1 12-12Z" fill="#f8faff"/>
+    <path d="M139 423h72a12 12 0 0 1 12 12v61a12 12 0 0 1-12 12h-40l-22 17v-17h-10a12 12 0 0 1-12-12v-61a12 12 0 0 1 12-12Z" fill="#fff"/>
+    <path d="M148 449h53m-53 19h37"/>
+  </g>
+  <text x="145" y="573" class="name">各设备的聊天</text>
+  <g class="icon">
+    <path d="M424 420v88c0 17 30 29 67 29s67-12 67-29v-88" fill="#fff"/>
+    <ellipse cx="491" cy="420" rx="67" ry="29" fill="#f7faff"/>
+    <path d="M424 462c0 17 30 29 67 29s67-12 67-29"/>
+  </g>
+  <text x="491" y="584" class="name">原始记录</text>
+  <!-- 模型整合是唯一深色视觉焦点。 -->
+  <circle cx="780" cy="220" r="98" fill="#e9edfc"/>
+  <circle cx="780" cy="220" r="84" fill="url(#ai)"/>
+  <path d="m780 174 11 31 31 11-31 11-11 31-11-31-31-11 31-11Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="780" y="339" class="name">中央整合 · 调用模型</text>
+  <g class="icon">
+    <path d="M996 407h75l28 28v90a12 12 0 0 1-12 12h-91a12 12 0 0 1-12-12V419a12 12 0 0 1 12-12Z" fill="#fff"/>
+    <path d="M1071 407v28h28m-88 28h61m-61 24h61m-61 24h40"/>
+  </g>
+  <text x="1043" y="584" class="name">已发布日记</text>
+  <g class="icon">
+    <rect x="1237" y="389" width="154" height="145" rx="14" fill="#fff"/>
+    <path d="M1237 423h154"/>
+    <path d="M1262 449h54m-54 23h103m-103 23h79" stroke="#a7b8d7"/>
+  </g>
+  <text x="1314" y="584" class="name">Web 前端</text>
+  <!-- 人工修改独立保存，并约束整合；不是改写原始记录。 -->
+  <path class="human" d="M1230 523C1210 523 1205 550 1205 595V610C1205 670 1170 706 1100 706"/>
+  <text x="1305" y="680" class="note green">保存修改</text>
+  <path class="human" d="M1098 669C1160 669 1175 630 1175 579C1175 523 1190 490 1230 490"/>
+  <text x="1305" y="625" class="note green">读取修改</text>
+  <path class="human" d="M990 690H857Q780 690 780 613V365" stroke-dasharray="7 9"/>
+  <text x="780" y="732" class="note green">整合时保留修改</text>
+  <circle cx="1043" cy="690" r="45" fill="#d6ebe3"/>
+  <path d="m1024 699 28-28 10 10-28 28-14 4Zm22-22 10 10" fill="none" stroke="#248574" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="1043" y="762" class="name green">人的修改</text>
+</svg>

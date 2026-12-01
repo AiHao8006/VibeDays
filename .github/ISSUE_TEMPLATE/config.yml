@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security reporting policy
+    url: https://github.com/AiHao8006/VibeDays/security/policy
+    about: Do not disclose vulnerabilities, credentials or personal diary content in a public issue.

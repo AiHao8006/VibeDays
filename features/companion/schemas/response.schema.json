@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["text", "emotion", "references", "handoff_to_codex"],
+  "properties": {
+    "text": { "type": "string", "minLength": 1, "maxLength": 2400 },
+    "emotion": { "type": "string", "enum": ["idle", "happy", "concerned", "thinking"] },
+    "references": {
+      "type": "array", "maxItems": 6,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "label"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "maxLength": 240 },
+          "label": { "type": "string", "minLength": 1, "maxLength": 200 }
+        }
+      }
+    },
+    "handoff_to_codex": { "type": "boolean" }
+  }
+}

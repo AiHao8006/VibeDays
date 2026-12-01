@@ -1,0 +1,100 @@
+{
+  "before": {
+    "desktop": {
+      "bodyHeight": 206,
+      "card": {
+        "bottom": 632.7777709960938,
+        "height": 310,
+        "left": 198.22222900390625,
+        "right": 538.2222290039062,
+        "top": 322.77777099609375,
+        "width": 340,
+        "x": 198.22222900390625,
+        "y": 322.77777099609375
+      },
+      "fontSize": "14px",
+      "lineHeight": "25.9px",
+      "listHeight": 187.375,
+      "paddingBottom": "20px",
+      "paddingTop": "14px",
+      "scrollHeight": 264,
+      "text": "核对导入、恢复、索引和机器输出 (codex)将跨平台磁盘错误留作后续验证 (codex)演示范围已对应到具体代码路径 (codex)极端磁盘故障未覆盖 (codex)后续先补目标系统的文件锁和大文件测量 (codex)当天仍在进行 · 部分来源未能读取 · 1 段对话",
+      "viewport": 1280
+    },
+    "narrow": {
+      "bodyHeight": 206,
+      "fontSize": "13px",
+      "lineHeight": "24.05px",
+      "listHeight": 272.4861145019531,
+      "scrollHeight": 367,
+      "text": "核对导入、恢复、索引和机器输出 (codex)将跨平台磁盘错误留作后续验证 (codex)演示范围已对应到具体代码路径 (codex)极端磁盘故障未覆盖 (codex)后续先补目标系统的文件锁和大文件测量 (codex)当天仍在进行 · 部分来源未能读取 · 1 段对话",
+      "viewport": 390
+    }
+  },
+  "after": {
+    "desktop": {
+      "bodyHeight": 206,
+      "fontSize": "14px",
+      "lineHeight": "21.7px",
+      "listHeight": 146.1666717529297,
+      "paddingBottom": "10px",
+      "paddingTop": "8px",
+      "scrollHeight": 206,
+      "text": "核对导入、恢复、索引和机器输出 (codex)将跨平台磁盘错误留作后续验证 (codex)演示范围已对应到具体代码路径 (codex)极端磁盘故障未覆盖 (codex)后续先补目标系统的文件锁和大文件测量 (codex)当天仍在进行 · 部分来源未能读取 · 1 段对话",
+      "viewport": 1280
+    },
+    "narrow": {
+      "bodyHeight": 206,
+      "card": {
+        "bottom": 822.1111450195312,
+        "height": 310,
+        "left": 109.77777862548828,
+        "right": 318.2777786254883,
+        "top": 512.1111450195312,
+        "width": 208.5,
+        "x": 109.77777862548828,
+        "y": 512.1111450195312
+      },
+      "fontSize": "13px",
+      "items": [
+        {
+          "marginBottom": "0px",
+          "marginTop": "0px",
+          "whiteSpace": "pre-wrap"
+        },
+        {
+          "marginBottom": "0px",
+          "marginTop": "4px",
+          "whiteSpace": "pre-wrap"
+        },
+        {
+          "marginBottom": "0px",
+          "marginTop": "4px",
+          "whiteSpace": "pre-wrap"
+        },
+        {
+          "marginBottom": "0px",
+          "marginTop": "4px",
+          "whiteSpace": "pre-wrap"
+        },
+        {
+          "marginBottom": "0px",
+          "marginTop": "4px",
+          "whiteSpace": "pre-wrap"
+        }
+      ],
+      "lineHeight": "20.15px",
+      "listHeight": 217.4583282470703,
+      "paddingBottom": "10px",
+      "paddingTop": "8px",
+      "scrollHeight": 272,
+      "text": "核对导入、恢复、索引和机器输出 (codex)将跨平台磁盘错误留作后续验证 (codex)演示范围已对应到具体代码路径 (codex)极端磁盘故障未覆盖 (codex)后续先补目标系统的文件锁和大文件测量 (codex)当天仍在进行 · 部分来源未能读取 · 1 段对话",
+      "viewport": 390
+    }
+  },
+  "narrowEnd": {
+    "clientHeight": 206,
+    "scrollHeight": 272,
+    "scrollTop": 66.22222137451172
+  }
+}
