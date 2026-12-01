@@ -4,6 +4,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
+import { gunzipSync } from 'node:zlib';
+import { pathToFileURL } from 'node:url';
 import { createReleaseArchive } from '../scripts/release-archive.mjs';
 import { scriptsRoot } from '../shared/paths.mjs';
 
@@ -15,6 +17,18 @@ async function fixture(t) {
   await fs.mkdir(source); return { root, source, destination };
 }
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+
+function paxPayloads(bytes) {
+  const payloads = [];
+  for (let offset = 0; offset + 512 <= bytes.length;) {
+    const header = bytes.subarray(offset, offset + 512);
+    if (header.every(byte => byte === 0)) break;
+    const size = parseInt(header.subarray(124, 136).toString('ascii').replaceAll('\0', '').trim(), 8) || 0;
+    if (header[156] === 0x78 || header[156] === 0x67) payloads.push(bytes.subarray(offset + 512, offset + 512 + size));
+    offset += 512 + Math.ceil(size / 512) * 512;
+  }
+  return Buffer.concat(payloads);
+}
 
 test('a real release archive extracts with standard platform tar, preserving exact bytes and portable paths', async t => {
   const f = await fixture(t);
@@ -45,6 +59,23 @@ test('an existing archive is never truncated or removed', async t => {
   const f = await fixture(t); await fs.writeFile(f.destination, 'preserve existing archive');
   await assert.rejects(createReleaseArchive(f), { code: 'EEXIST' });
   assert.equal(await fs.readFile(f.destination, 'utf8'), 'preserve existing archive');
+});
+
+test('a Windows archive has exact UTF-8 PAX paths even when its parent and reader use CP1252', { skip: process.platform !== 'win32' }, async t => {
+  const f = await fixture(t), relative = '目录/文件名.txt', contents = Buffer.from('Synthetic Unicode archive regression.\n');
+  await fs.mkdir(path.dirname(path.join(f.source, relative)), { recursive: true });
+  await fs.writeFile(path.join(f.source, relative), contents);
+  const environment = { ...process.env, LANG: 'en_US.CP1252', LC_ALL: 'en_US.CP1252', LC_CTYPE: 'en_US.CP1252' };
+  const helper = pathToFileURL(path.join(scriptsRoot, 'scripts', 'release-archive.mjs')).href;
+  execFileSync(process.execPath, ['--input-type=module', '-e', `import { createReleaseArchive } from ${JSON.stringify(helper)}; await createReleaseArchive({ source: process.argv[1], destination: process.argv[2] });`, f.source, f.destination], { env: environment, windowsHide: true, timeout: 30000 });
+  const headers = paxPayloads(gunzipSync(await fs.readFile(f.destination)));
+  assert.ok(headers.includes(Buffer.from(`path=./${relative}\n`, 'utf8')), 'The producer must store the exact Unicode filename as UTF-8 PAX bytes.');
+  assert.equal(headers.includes(0x18), false, 'A legacy locale must not inject Cygwin filename escape bytes.');
+  const tar = path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'tar.exe');
+  execFileSync(tar, ['-tzf', f.destination], { env: environment, windowsHide: true });
+  const extracted = path.join(f.root, 'extracted under CP1252'); await fs.mkdir(extracted);
+  execFileSync(tar, ['-xzf', f.destination, '-C', extracted], { env: environment, windowsHide: true });
+  assert.equal(digest(await fs.readFile(path.join(extracted, relative))), digest(contents));
 });
 
 test('archive output inside the package is rejected before creating a recursive input', async t => {

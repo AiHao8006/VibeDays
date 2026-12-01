@@ -48,7 +48,9 @@ export async function createReleaseArchive({ source, destination, tarExecutable 
     if (process.platform === 'win32') {
       // Relative member names and cwd avoid MSYS drive-letter/path conversion.
       // Node handles gzip directly; GNU tar has no compression subprocess.
-      child = spawn(executable, ['--format=posix', '--pax-option=delete=atime,delete=ctime', '--owner=0', '--group=0', '--numeric-owner', '-cf', '-', '--', '.'], { cwd: source, shell: false, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
+      // MSYS converts Windows filenames using the locale present at process
+      // startup; legacy code pages would corrupt non-ASCII PAX path records.
+      child = spawn(executable, ['--format=posix', '--pax-option=delete=atime,delete=ctime', '--owner=0', '--group=0', '--numeric-owner', '-cf', '-', '--', '.'], { cwd: source, env: { ...process.env, LANG: 'C.UTF-8', LC_ALL: 'C.UTF-8' }, shell: false, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
       let errors = '';
       child.stderr.on('data', bytes => { errors = (errors + bytes).slice(-16384); });
       completed = new Promise((resolve, reject) => {
