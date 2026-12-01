@@ -38,6 +38,9 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24.22.2'
+      - name: Check the exact release candidate source privacy
+        shell: bash
+        run: node scripts/check-source-privacy.mjs --revision "$RELEASE_CANDIDATE"
       - name: Scan all reachable history for secrets
         shell: bash
         run: bash scripts/check-secrets.sh

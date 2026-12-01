@@ -40,6 +40,8 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24.22.2'
+      - name: Check tracked source privacy
+        run: node scripts/check-source-privacy.mjs
       - name: Scan all reachable history for secrets
         shell: bash
         run: bash scripts/check-secrets.sh
