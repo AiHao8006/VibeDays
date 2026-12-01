@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { releaseIdentity, RELEASE_ARCHIVE_LIMITS } from './ci-package.mjs';
+import { releaseArchiveExtension } from './release-archive.mjs';
 
 const fail = message => Object.assign(new Error(message), { code: 'RELEASE_CONTROL_FAILED' });
 const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -17,8 +18,8 @@ export function cleanupArtifacts(artifacts, { now = Date.now(), currentRun = nul
   return artifacts.filter(item => artifactPrefixes.some(prefix => item.name?.startsWith(prefix)) && String(item.workflow_run?.id) !== String(currentRun) && (item.expired || Date.parse(item.created_at) < now - 7 * 86400000));
 }
 export function verifyAssetSet(files, identity) {
-  const labels = ['windows-x64', 'macos-universal', 'linux-uploader'];
-  const archives = labels.map(label => `vibedays-${identity.tag}-${label}.tar.gz`);
+  const targets = [['win32', 'windows-x64'], ['darwin', 'macos-universal'], ['linux', 'linux-uploader']];
+  const archives = targets.map(([platform, label]) => `vibedays-${identity.tag}-${label}.${releaseArchiveExtension(platform)}`);
   const reports = ['win32-x64', 'darwin-arm64', 'darwin-x64', 'linux-x64'].map(label => `verification-${label}.json`);
   const expected = [...archives, ...reports].sort();
   if (JSON.stringify([...files.keys()].sort()) !== JSON.stringify(expected)) throw fail('Missing, duplicate or unexpected release assets.');
@@ -27,7 +28,8 @@ export function verifyAssetSet(files, identity) {
     const report = JSON.parse(files.get(name));
     if (report.candidate !== identity.candidate || report.version !== identity.version || !report.smoke?.passed || report.smoke.model_calls !== false || report.smoke.uploads !== false || name !== `verification-${report.platform}-${report.arch}.json`) throw fail('Verification does not belong to this candidate: ' + name);
     const label = report.platform === 'win32' ? 'windows-x64' : report.platform === 'darwin' ? 'macos-universal' : 'linux-uploader';
-    if (report.archive_sha256 !== sha(files.get(`vibedays-${identity.tag}-${label}.tar.gz`))) throw fail('Verification does not match the final archive bytes: ' + name);
+    if (report.archive_sha256 !== sha(files.get(`vibedays-${identity.tag}-${label}.${releaseArchiveExtension(report.platform)}`))) throw fail('Verification does not match the final archive bytes: ' + name);
+    if (['win32', 'linux'].includes(report.platform) && (report.archive_verification?.extracted !== true || report.archive_verification?.manifest_hashes !== true || !(report.archive_verification?.verified_files > 0))) throw fail('Windows/Linux must verify their extracted final archive: ' + name);
     if (report.platform === 'darwin' && report.arch === 'x64' && report.exact_downloaded_archive !== true) throw fail('Intel macOS must verify the exact universal release archive.');
   }
   for (const [index, name] of archives.entries()) if (files.get(name).length > RELEASE_ARCHIVE_LIMITS[['win32', 'darwin', 'linux'][index]]) throw fail('Release asset exceeds its platform storage bound.');
