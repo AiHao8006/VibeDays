@@ -34,7 +34,7 @@
         {
           "path": "VibeDays.exe",
           "bytes": 234496,
-          "sha256": "69f9c8af1ccec5e51a98d0aebab5a1509755089b4ad15e5034e666eefce80f8c"
+          "sha256": "eeba0ac14a7bc93b50d25010aa0be1f92df25f2fd2225c5568927ced62d72fdb"
         }
       ]
     },
@@ -43,8 +43,8 @@
       "sources": [
         {
           "path": "desktop/macos/VibeDays.m",
-          "bytes": 18981,
-          "sha256": "e44b420a833754afe380ea2d11364607bfb6ff9925f2c00400eb046929484697"
+          "bytes": 22046,
+          "sha256": "4139c5fcc0d2ba1a206f91691b25765c38bb5e22d385cf8d593046e20e4ced16"
         },
         {
           "path": "desktop/macos/BundledNode.m",
@@ -75,8 +75,8 @@
         },
         {
           "path": "VibeDays.app/Contents/MacOS/VibeDays",
-          "bytes": 271024,
-          "sha256": "6c0b58cc6929218a5863696b044705b67d486a1e7b5b906e16cde3541ab64bca"
+          "bytes": 305312,
+          "sha256": "0d2e5245a0bf620e56d56384c318c5284e76b67102a404ec9a41dfd133dadcab"
         },
         {
           "path": "VibeDays.app/Contents/Resources/tray-template.png",
