@@ -4,8 +4,7 @@ title = "VibeDays secret scanning"
 useDefault = true
 
 [allowlist]
-description = "Ignored private test output and reviewed literal synthetic values"
-paths = ['''(^|[\\/])\.local([\\/]|$)''']
+description = "Reviewed literal synthetic values"
 regexTarget = "secret"
 regexes = [
   '''^vibedays-companion-position-v1$''', # Browser storage key, not a credential.

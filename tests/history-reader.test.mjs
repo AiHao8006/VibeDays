@@ -118,15 +118,20 @@ test('an unrelated provisional project does not mark a finished project provisio
 });
 
 test('navigation buffers piped IDs during loading, reuses a snapshot, retains view after invalid ID, reloads and handles EOF', async t => {
-  const f = await fixture(t), snapshot = await f.load(), project = alpha(snapshot), bubble = bubbleHistoryId(project.project_id, '2026-10-23');
-  const output = sink(), errors = sink(); let loads = 0;
-  const code = await runHistoryCli(['--interactive'], { input: Readable.from([`${project.id}\nmissing-project\n${bubble}\nback\nhelp\nhome\nreload\nquit\n`]), output: output.stream, errorOutput: errors.stream, load: async () => { loads++; await new Promise(resolve => setTimeout(resolve, 20)); return snapshot; } });
-  assert.equal(code, 0); assert.equal(loads, 2, 'only reload rereads files');
-  assert.match(errors.text(), /HISTORY_NOT_FOUND/);
-  assert.match(output.text(), /Known limit/); assert.match(output.text(), /已重新读取/);
-  const eof = sink(); assert.equal(await runHistoryCli(['--interactive'], { input: Readable.from([]), output: eof.stream, load: async () => snapshot }), 0);
-  const one = sink(); assert.equal(await runHistoryCli([bubble, '--json'], { input: Readable.from(['quit\n']), output: one.stream, load: async () => snapshot }), 0);
-  assert.equal(JSON.parse(one.text()).bubble.id, bubble); assert.doesNotMatch(one.text(), /历史>/);
+  const f = await fixture(t), loaded = await f.load(), project = alpha(loaded), bubble = bubbleHistoryId(project.project_id, '2026-10-23');
+  for (const [locale, reloaded] of [['zh', '已重新读取'], ['en', 'Published files reloaded.']]) {
+    // Navigation consumes a resolved snapshot locale. Keep this fixture independent
+    // of the host's installed Chinese fonts while exercising both render paths.
+    const snapshot = { ...loaded, locale };
+    const output = sink(), errors = sink(); let loads = 0;
+    const code = await runHistoryCli(['--interactive'], { input: Readable.from([`${project.id}\nmissing-project\n${bubble}\nback\nhelp\nhome\nreload\nquit\n`]), output: output.stream, errorOutput: errors.stream, load: async () => { loads++; await new Promise(resolve => setTimeout(resolve, 20)); return snapshot; } });
+    assert.equal(code, 0); assert.equal(loads, 2, 'only reload rereads files');
+    assert.match(errors.text(), /HISTORY_NOT_FOUND/);
+    assert.match(output.text(), /Known limit/); assert.ok(output.text().includes(reloaded), `${locale} reload acknowledgement`);
+    const eof = sink(); assert.equal(await runHistoryCli(['--interactive'], { input: Readable.from([]), output: eof.stream, load: async () => snapshot }), 0);
+    const one = sink(); assert.equal(await runHistoryCli([bubble, '--json'], { input: Readable.from(['quit\n']), output: one.stream, load: async () => snapshot }), 0);
+    assert.equal(JSON.parse(one.text()).bubble.id, bubble); assert.doesNotMatch(one.text(), /历史>|History>/);
+  }
 });
 
 test('published reader performs no file writes, network requests or child processes', async t => {

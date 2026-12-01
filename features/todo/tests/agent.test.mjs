@@ -8,12 +8,18 @@ import { copyRuntimeInstall } from '../../../tests/helpers/install.mjs';
 import { fixture, privateConfig } from '../../../tests/helpers/settings.mjs';
 
 test('todo menu number, aliases and saved state expose the matching agent action', () => {
+  const fonts = { chineseFontAvailable: true };
   assert.equal(resolveMenuChoice('8'), 'todo-enable');
   assert.equal(resolveMenuChoice('Enable todo list'), 'todo-enable');
   assert.equal(resolveMenuChoice('关闭 todo list'), 'todo-disable');
-  assert.equal(agentMenu('zh', ['zh'], { todoEnabled: false }).capabilities.find(row => row.number === 8).action, 'todo-enable');
-  assert.equal(agentMenu('en', ['en'], { todoEnabled: true }).capabilities.find(row => row.number === 8).action, 'todo-disable');
-  assert.match(agentMenu('zh', ['zh'], { todoEnabled: true }).menu_text, /8\. 关闭 todo list/);
+  assert.equal(agentMenu('zh', ['zh'], { todoEnabled: false }, {}, fonts).capabilities.find(row => row.number === 8).action, 'todo-enable');
+  assert.equal(agentMenu('en', ['en'], { todoEnabled: true }, {}, fonts).capabilities.find(row => row.number === 8).action, 'todo-disable');
+  const chinese = agentMenu('zh', ['en-US'], { todoEnabled: true }, {}, fonts);
+  const english = agentMenu('en', ['zh-CN'], { todoEnabled: true }, {}, fonts);
+  assert.equal(chinese.ui_language, 'zh');
+  assert.equal(english.ui_language, 'en');
+  assert.match(chinese.menu_text, /8\. 关闭 todo list/);
+  assert.match(english.menu_text, /8\. Disable todo list/);
 });
 
 test('public skill actions toggle the shared todo flag without modifying source identity', async t => {

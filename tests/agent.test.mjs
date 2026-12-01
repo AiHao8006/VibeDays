@@ -11,6 +11,7 @@ import { pathToFileURL } from 'node:url';
 import { capabilities, menuText, agentMenu, resolveMenuChoice, openDefaultBrowser, assertActionComplete, resolveAgentSource, serviceHealth, openDiaryService as openDiary, syncPublished } from '../app/agent.mjs';
 import { APPLICATION_VERSION } from '../core/common.mjs';
 import { fixture as serverFixture } from './helpers/server.mjs';
+import { desktopExecutable } from '../app/desktop-client.mjs';
 
 test('opening hands a server-issued intent to the OS browser without executing refresh or waiting', async () => {
   const f = await serverFixture(); const launched = [];
@@ -216,6 +217,10 @@ test('service transport starts durably and public commands read isolated diaries
   await fs.mkdir(runtime, { recursive: true });
   await fs.mkdir(path.join(root, 'AIdiaryData'), { recursive: true });
   await copyRuntimeInstall(scripts);
+  // The shared Darwin fixture includes a real app for native worker tests.
+  // This HTTP-transport fixture deliberately has no native launcher.
+  const isolatedLauncher = desktopExecutable(scripts);
+  if (isolatedLauncher) await fs.rm(isolatedLauncher, { force: true });
   for (const file of ['cli.mjs', 'agent.mjs']) await fs.copyFile(path.join(import.meta.dirname, '..', file), path.join(scripts, file));
   const configFile = path.join(runtime, 'config.json');
   await fs.writeFile(configFile, JSON.stringify({ sourceId: 'codex-isolated', sourceKind: 'codex', writerId: 'original-writer', processing: { backend: 'codex-cli', model: 'gpt-6-luna', reasoning: 'high' }, port: await availablePort(), syncIntervalMs: 0, dataRemote: 'https://github.com/synthetic-agent-test/diary.git', privateProof: 'retained' }));
@@ -245,7 +250,12 @@ test('service transport starts durably and public commands read isolated diaries
   const lock = JSON.parse(await fs.readFile(path.join(runtime, 'server.lock'), 'utf8')); if (!directService) pid = lock.pid;
   assert.equal(first.ready, true); assert.equal(first.reused, Boolean(directService)); assert.equal(first.browser_requested, false);
   assert.equal((await optionalFeatureSetup(await moduleConfigLoader())).optional_features.state, 'awaiting_first_open');
-  if (['win32', 'darwin'].includes(process.platform)) await assert.rejects(run(['open', '--no-open']), /desktop application is missing/, 'A missing native application cannot silently fall back to a hidden service.');
+  if (isolatedLauncher) {
+    await assert.rejects(fs.access(isolatedLauncher), { code: 'ENOENT' });
+    await assert.rejects(run(['open', '--no-open']), /desktop application is missing/, 'A missing native application cannot silently fall back to a hidden service.');
+    for (const entry of ['desktop-requests', 'desktop-owner.json']) await assert.rejects(fs.access(path.join(runtime, entry)), { code: 'ENOENT' });
+    assert.deepEqual(JSON.parse(await fs.readFile(path.join(runtime, 'server.lock'), 'utf8')), lock, 'A failed public open must preserve the isolated service owner.');
+  }
   const second = await nativeOpen(await moduleConfigLoader(), { openBrowser: false }); assert.equal(second.reused, true); assert.equal(second.url, first.url);
   assert.equal(first.menu_text, (await run(['menu'])).menu_text);
   const firstBrowser = await nativeOpen(await moduleConfigLoader(), { browser: async () => {} });
