@@ -1,8 +1,7 @@
 // Development-only: compose the README overview image,
-// docs/assets/vibedays-overview.{en,zh-CN}.webp. Code-drawn agents, grouped on a
-// desktop and a laptop, and the private repository lead to a real demo screenshot
-// of the organizer's diary (docs/assets/overview-screenshot.{en,zh-CN}.webp).
-// No vendor logos or diary data.
+// docs/assets/vibedays-overview.{en,zh-CN}.webp. Code-drawn agents and the
+// private repository lead to a real demo screenshot of the organizer's diary
+// (docs/assets/overview-screenshot.{en,zh-CN}.webp). No vendor logos or diary data.
 // Set AIDIARY_PLAYWRIGHT_MODULE, AIDIARY_SHARP_MODULE and AIDIARY_BROWSER_CHANNEL
 // as for scripts/capture-demo.mjs when the default modules are unavailable.
 import fs from 'node:fs/promises';
@@ -27,13 +26,13 @@ const COPY = {
     agentsTitle: 'Your agents', agentsSub: 'on any of your computers', uploadOnly: 'Upload only · no AI',
     arrow1: 'sanitized text', repoTitle: 'Private repo', repoSub: 'on your own GitHub', arrow2: 'new chats',
     organizerTitle: 'One organizer writes your diary', organizerSub: 'on a Windows or Mac computer', organize: 'Upload and organize · with AI',
-    chatgpt: 'ChatGPT web',
+    chatgpt: 'ChatGPT web', desktop: 'desktop', laptop: 'laptop',
   },
   zh: {
     agentsTitle: '你的各个 Agent', agentsSub: '可以在不同电脑上', uploadOnly: '只上传 · 不调用 AI',
     arrow1: '脱敏文本', repoTitle: '私有仓库', repoSub: '在你自己的 GitHub 上', arrow2: '新增对话',
     organizerTitle: '一台整理端为你写日记', organizerSub: '在一台 Windows 或 Mac 电脑上', organize: '上传并整理 · AI 写日记',
-    chatgpt: 'ChatGPT 网页',
+    chatgpt: 'ChatGPT 网页', desktop: '台式机', laptop: '笔记本',
   },
 };
 
@@ -67,53 +66,21 @@ function arrow(x1, x2, label) {
 const glyph = value => text(0, 5, value, { 'font-family': MONO, 'font-size': 14, 'font-weight': 700, fill: ACCENT, 'text-anchor': 'middle' });
 const outline = d => tag('path', { d, fill: 'none', stroke: ACCENT, 'stroke-width': 2, 'stroke-linejoin': 'round' });
 
-// Monochrome, presentation-style computers: each screen shows the agents it runs.
-const BEZEL = '#31323f', SCREEN = '#f3f4f9', KEYS = '#b9bac7';
-
-function agentRows(x, y, width, height, agents) {
-  const pad = 9, rowHeight = 42, gap = (height - 2 * pad - agents.length * rowHeight) / (agents.length - 1);
-  return agents.map(([name, icon], index) => group(`translate(${x + pad} ${y + pad + index * (rowHeight + gap)})`, [
-    tag('rect', { x: 0, y: 0, width: width - 2 * pad, height: rowHeight, rx: 9, fill: '#fff', stroke: EDGE }),
-    tag('rect', { x: 6, y: 6, width: 30, height: 30, rx: 8, fill: TINT }),
-    group('translate(21 21)', [icon]),
-    text(46, 27, name, { 'font-family': SANS, 'font-size': 17, 'font-weight': 700, fill: INK }),
+function agentChips(copy) {
+  const chips = [
+    ['Codex', copy.desktop, glyph('>_')],
+    ['Cursor', copy.desktop, outline('M-6 -8 L7 1 L1 2.5 L-1.5 8.5 Z')],
+    ['Claude Code', copy.laptop, glyph('{ }')],
+    [copy.chatgpt, copy.laptop, outline('M-8 -6 h16 a3 3 0 0 1 3 3 v7 a3 3 0 0 1 -3 3 h-8 l-5 4 v-4 h-3 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3 z')],
+  ];
+  const height = 50, gap = 12, top = middle - (chips.length * height + (chips.length - 1) * gap) / 2;
+  return chips.map(([name, device, icon], index) => group(`translate(30 ${top + index * (height + gap)})`, [
+    tag('rect', { x: 0, y: 0, width: 220, height, rx: 12, fill: '#fff', stroke: EDGE, filter: 'url(#shadow)' }),
+    tag('rect', { x: 10, y: 10, width: 30, height: 30, rx: 8, fill: TINT }),
+    group('translate(25 25)', [icon]),
+    text(50, 31, name, { 'font-family': SANS, 'font-size': 17, 'font-weight': 700, fill: INK }),
+    text(208, 30, device, { 'font-family': SANS, 'font-size': 12.5, fill: '#9a9aa6', 'text-anchor': 'end' }),
   ])).join('');
-}
-
-const groundShadow = (cx, y, rx) => tag('ellipse', { cx, cy: y, rx, ry: 4, fill: '#1c1c40', opacity: 0.13, filter: 'url(#blur)' });
-
-function desktop(cx, top, agents) {
-  const width = 224, bezel = 7, chin = 14, screenHeight = 120, x = cx - width / 2, bottom = top + bezel + screenHeight + chin;
-  return groundShadow(cx, bottom + 31, 56)
-    + tag('path', { d: `M${cx - 15} ${bottom - 2} L${cx + 15} ${bottom - 2} L${cx + 19} ${bottom + 25} L${cx - 19} ${bottom + 25} Z`, fill: 'url(#metal)' })
-    + tag('rect', { x: cx - 50, y: bottom + 23, width: 100, height: 8, rx: 4, fill: 'url(#metal)', stroke: '#c3c4cf', 'stroke-width': 0.8 })
-    + tag('rect', { x, y: top, width, height: bottom - top, rx: 12, fill: BEZEL, filter: 'url(#device)' })
-    + tag('rect', { x: x + bezel, y: top + bezel, width: width - 2 * bezel, height: screenHeight, rx: 5, fill: SCREEN })
-    + agentRows(x + bezel, top + bezel, width - 2 * bezel, screenHeight, agents)
-    + tag('circle', { cx, cy: bottom - chin / 2, r: 1.8, fill: '#5d5f73' });
-}
-
-function laptop(cx, top, agents) {
-  const width = 200, bezel = 6, chin = 9, screenHeight = 112, flare = 12, x = cx - width / 2, hinge = top + bezel + screenHeight + chin;
-  const deck = 14, lip = 6, keyRow = (y, inset, height) => tag('line', {
-    x1: x + inset, y1: y, x2: x + width - inset, y2: y, stroke: KEYS, 'stroke-width': height, 'stroke-dasharray': '9 2.6',
-  });
-  return groundShadow(cx, hinge + deck + lip + 1, width / 2 + flare - 10)
-    + tag('rect', { x, y: top, width, height: hinge - top + 2, rx: 11, fill: BEZEL, filter: 'url(#device)' })
-    + tag('rect', { x: x + bezel, y: top + bezel, width: width - 2 * bezel, height: screenHeight, rx: 5, fill: SCREEN })
-    + agentRows(x + bezel, top + bezel, width - 2 * bezel, screenHeight, agents)
-    + tag('circle', { cx, cy: top + bezel / 2, r: 1.4, fill: '#5d5f73' })
-    + tag('path', { d: `M${x + 3} ${hinge} H${x + width - 3} L${x + width + flare} ${hinge + deck} H${x - flare} Z`, fill: 'url(#deck)' })
-    + keyRow(hinge + 4, 8, 2.4) + keyRow(hinge + 9, -1, 3)
-    + tag('path', { d: `M${x - flare} ${hinge + deck} H${x + width + flare} v${lip - 3} a3 3 0 0 1 -3 3 H${x - flare + 3} a3 3 0 0 1 -3 -3 z`, fill: '#c4c5d0' })
-    + tag('rect', { x: cx - 17, y: hinge + deck, width: 34, height: 2.6, rx: 1.3, fill: '#a9aab8' });
-}
-
-function computers(copy) {
-  const codex = ['Codex', glyph('>_')], cursor = ['Cursor', outline('M-6 -8 L7 1 L1 2.5 L-1.5 8.5 Z')];
-  const claude = ['Claude Code', glyph('{ }')];
-  const chatgpt = [copy.chatgpt, outline('M-8 -6 h16 a3 3 0 0 1 3 3 v7 a3 3 0 0 1 -3 3 h-8 l-5 4 v-4 h-3 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3 z')];
-  return desktop(140, SHOT.y, [codex, cursor]) + laptop(140, 332, [claude, chatgpt]);
 }
 
 function repository() {
@@ -140,10 +107,6 @@ function overview(locale, dataUrl) {
   const copy = COPY[locale];
   const defs = '<defs>'
     + '<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#1c1c40" flood-opacity="0.09"/></filter>'
-    + '<filter id="device" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#1c1c40" flood-opacity="0.16"/></filter>'
-    + '<filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>'
-    + '<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e4eb"/><stop offset="1" stop-color="#c9cad5"/></linearGradient>'
-    + '<linearGradient id="deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4d5de"/><stop offset="1" stop-color="#e7e8ee"/></linearGradient>'
     + `<marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="${ARROW}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>`
     + `<clipPath id="shot"><rect x="${SHOT.x}" y="${SHOT.y}" width="${SHOT.width}" height="${SHOT.height}" rx="${SHOT.radius}"/></clipPath>`
     + '</defs>';
@@ -151,7 +114,7 @@ function overview(locale, dataUrl) {
   return tag('svg', { xmlns: 'http://www.w3.org/2000/svg', width: WIDTH, height: HEIGHT, viewBox: `0 0 ${WIDTH} ${HEIGHT}` }, [
     defs,
     tag('rect', { x: 0.5, y: 0.5, width: WIDTH - 1, height: HEIGHT - 1, rx: 22, fill: '#f5f5f8', stroke: '#e5e5eb' }),
-    heading(140, copy.agentsTitle, copy.agentsSub), computers(copy), pill(140, 220, copy.uploadOnly, false),
+    heading(140, copy.agentsTitle, copy.agentsSub), agentChips(copy), pill(140, 220, copy.uploadOnly, false),
     arrow(262, 336, copy.arrow1),
     heading(402, copy.repoTitle, copy.repoSub), repository(),
     arrow(468, 534, copy.arrow2),
