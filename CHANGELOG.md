@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1
+
+- Group agents inside desktop and laptop screens in both README overview illustrations.
+- Clarify that diary organization uses the user's own trusted AI subscription or API.
+- Refresh the contributor links and align the macOS app's release version and build number.
+
+This is a documentation and release-metadata update to 0.1.0. Diary formats, existing configuration and device identities are unchanged; the compatibility notes and known platform limitations below still apply.
+
 ## 0.1.0
 
 Initial stable-release candidate. The corresponding GitHub Release records the exact verified commit, supported platform results, packages and SHA-256 checksums. This entry alone does not establish that a candidate has passed release validation.
