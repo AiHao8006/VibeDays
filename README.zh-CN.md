@@ -8,10 +8,10 @@ VibeDays 把你和各个编程 Agent 的对话，整理成一本按项目和日�
 
 [English](README.md) · [试用演示](#试用演示) · [配置](#配置) · [日常使用](#日常使用) · [参与贡献](#参与贡献)
 
-[![各台电脑上的 Codex、Cursor、Claude Code 和 ChatGPT 网页对话只上传脱敏文本到你的 GitHub 私有仓库，不调用 AI；一台整理端用 AI 写日记，右侧是真实的 VibeDays 时间线和桌宠对话。](docs/assets/vibedays-overview.zh-CN.webp)](docs/assets/vibedays-overview.zh-CN.webp)
+[![台式机中的 Codex、Cursor 与笔记本中的 Claude Code、ChatGPT 网页对话只上传脱敏文本到你的 GitHub 私有仓库，不调用 AI；一台整理端用 AI 写日记，右侧是真实的 VibeDays 时间线和桌宠对话。](docs/assets/vibedays-overview.zh-CN.webp)](docs/assets/vibedays-overview.zh-CN.webp)
 
 - **所有 Agent 共用一本日记。** Codex、Cursor、Claude Code 和网页版 ChatGPT，多台电脑一起汇总。
-- **私密优先。** 只上传经过脱敏的提问和正式回答，存在你自己的 GitHub 私有仓库里。[隐私说明](PRIVACY.zh-CN.md)
+- **私密优先。** 只上传经过脱敏的提问和正式回答，存在你自己的 GitHub 私有仓库里。整理日记时，使用你自己信任的 AI 套餐或 API。[隐私说明](PRIVACY.zh-CN.md)
 - **聊着天就能配置。** 把一段话发给 Agent，它会问你几个问题，剩下的交给它。
 - **日记由你改。** 任何条目都能直接修改，之后的更新会保留你的改动。可选功能和外观按兴趣打开，也欢迎做新的。
 - **把工作上下文带走。** 项目的大部分其实都发生在对话框里。导出已有日记，就能带到别的项目或工具中。本项目还准备了一个能聊天的小桌宠。
