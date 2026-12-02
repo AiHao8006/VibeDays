@@ -132,21 +132,20 @@ test('a published-data transfer keeps the hourly full refresh pending until its 
   await f.c.advance(hour);
   assert.equal(f.requests.length, 0);
   gate.resolve({ state: 'synced', pending: false });
-  const deadline = Date.now() + 2000;
+  // Completion is published before asynchronous diagnostics finish. Wait for
+  // the public owner flag too; the scheduling clock cannot advance disk I/O.
+  // Five real seconds bound slow CI filesystem cleanup without a fixed sleep.
+  const timeoutMs = 5000, deadline = performance.now() + timeoutMs;
   let status;
   do {
     status = await fetch(f.service.url + '/api/status').then(result => result.json());
-    if (status.published_sync.state !== 'running') break;
-    await new Promise(resolve => setTimeout(resolve, 5));
-  } while (Date.now() < deadline);
-  assert.equal(status.published_sync.state, 'completed');
-  // The completed-state write can precede the transfer's diagnostic finalizer.
-  // Keep the overdue request until the actual transfer owner releases it.
-  for (let attempt = 0; !f.requests.length && attempt < 20; attempt++) {
-    await f.c.advance(30000);
-    if (!f.requests.length) await new Promise(resolve => setTimeout(resolve, 5));
-  }
-  assert.equal(f.requests.length, 1);
+    if (status.published_sync?.state === 'failed' || status.published_sync?.state === 'completed' && status.shutdown?.published_sync === false) break;
+    await new Promise(resolve => setTimeout(resolve, 10));
+  } while (performance.now() < deadline);
+  assert.equal(status.published_sync?.state, 'completed', `Published transfer must complete within ${timeoutMs}ms: ${JSON.stringify(status.published_sync)}`);
+  assert.equal(status.shutdown?.published_sync, false, `Transfer owner must release after diagnostic finalization within ${timeoutMs}ms: ${JSON.stringify(status.shutdown)}`);
+  await f.c.advance(30000);
+  assert.equal(f.requests.length, 1, 'The overdue refresh runs exactly once after the transfer owner releases it.');
 });
 
 test('view-only, setup, read-only and rejected-destination services never acquire an hourly timer', async t => {
