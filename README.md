@@ -8,10 +8,10 @@ VibeDays turns your chats with coding agents into one private diary, organized b
 
 [中文](README.zh-CN.md) · [Try the demo](#try-the-demo) · [Set up](#set-up) · [Everyday use](#everyday-use) · [Contribute](#contribute)
 
-[![Codex, Cursor, Claude Code and ChatGPT web chats on any computer upload sanitized text to your private GitHub repo without AI. One organizer computer uses AI to write the diary, shown as a real VibeDays timeline with a pet conversation.](docs/assets/vibedays-overview.en.webp)](docs/assets/vibedays-overview.en.webp)
+[![Codex and Cursor on a desktop, and Claude Code and ChatGPT web on a laptop, upload sanitized text to your private GitHub repo without AI. One organizer computer uses AI to write the diary, shown as a real VibeDays timeline with a pet conversation.](docs/assets/vibedays-overview.en.webp)](docs/assets/vibedays-overview.en.webp)
 
 - **One diary for all your agents.** Codex, Cursor, Claude Code and ChatGPT on the web, across all your computers.
-- **Private by design.** Only sanitized text from your prompts and final answers is uploaded, to your own private GitHub repository. [Privacy](PRIVACY.md)
+- **Private by design.** Only sanitized text from your prompts and final answers is uploaded, to your own private GitHub repository. Your diary is organized using your own AI subscription or API from a provider you trust. [Privacy](PRIVACY.md)
 - **Set up by chatting.** Paste one request into your agent. It asks a few questions and does the rest.
 - **Yours to edit.** Fix any entry and your changes stay. Turn on optional features and themes, or make your own.
 - **Take your context with you.** So much of a project happens in chat anyway. Export your notes to brief another project or tool. There's even a little pet you can chat with.
